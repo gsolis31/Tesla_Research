@@ -1,0 +1,236 @@
+{
+  "categoryKey": "optimus",
+  "date": "2026-12-05",
+  "filed": 2,
+  "skipReason": null,
+  "status": "ok",
+  "searchLog": {
+    "queries": [
+      {
+        "q": "Tesla Optimus production November December 2026",
+        "tool": "web_search",
+        "hits": 8
+      },
+      {
+        "q": "site:teslarati.com Optimus 2026",
+        "tool": "web_search",
+        "hits": 5
+      },
+      {
+        "q": "site:teslanorth.com Optimus December 2026 OR November 2026",
+        "tool": "web_search",
+        "hits": 5
+      },
+      {
+        "q": "site:optimusk.blog Optimus 2026",
+        "tool": "web_search",
+        "hits": 5
+      },
+      {
+        "q": "Tesla Optimus Fremont Giga Texas factory humanoid robot December 2026",
+        "tool": "web_search",
+        "hits": 6
+      },
+      {
+        "q": "Tesla Optimus Humanoids Summit December 2026 Gen 3 shareholder meeting Fremont commissioned",
+        "tool": "web_search",
+        "hits": 8
+      }
+    ],
+    "fetched": [
+      {
+        "url": "https://driveteslacanada.ca/news/tesla-optimus-fremont-production-line-commissioned/",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://teslanorth.com/2026/12/04/tesla-optimus-gen-3-humanoids-summit/",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://www.tikr.com/blog/musk-says-scaling-optimus-is-at-least-10-times-harder-than-designing-it-mass-production-starts-in-q4-2027",
+        "kept": false,
+        "reason": "same Dec 3 meeting; corroboration only"
+      },
+      {
+        "url": "https://www.tikr.com/blog/teslas-fremont-optimus-line-is-installed-commissioned-at-1-million-a-year-but-theres-a-price",
+        "kept": false,
+        "reason": "same meeting; 1M is nameplate, not output"
+      },
+      {
+        "url": "https://teslanorth.com/2026/11/29/tesla-groktimus-diablo-iv-livestream/",
+        "kept": false,
+        "reason": "screen-watching game beta, not hardware or production"
+      },
+      {
+        "url": "https://optimusk.blog/blog/humanoid-robot-companies/",
+        "kept": false,
+        "reason": "Dec 2 roundup of H1 shipment data, not a new Optimus event"
+      },
+      {
+        "url": "https://manufacturingdispatch.com/news/tesla-optimus-fremont-production-line-1-million-robots/",
+        "kept": false,
+        "reason": "secondary rewrite of Drive Tesla and Humanoids Daily"
+      },
+      {
+        "url": "https://optimusk.blog/blog/tesla-optimus-factory-deployment/",
+        "kept": false,
+        "reason": "Dec 2 update still recaps the Nov 27 drone and October production start"
+      },
+      {
+        "url": "https://theroboticsmedia.com/article/tesla-optimus-giga-texas-foundations-second-robot-factory",
+        "kept": false,
+        "reason": "same poured-pad story already filed Nov 27"
+      },
+      {
+        "url": "https://www.humanoidsdaily.com/news/musk-optimus-80-percent-tesla-revenue-shareholder-meeting-2026",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://teslanorth.com/2026/12/03/tesla-2026-shareholder-meeting-transcript-what-elon-musk-said/",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://www.notateslaapp.com/news/5131/2026-tesla-shareholder-meeting-recap-optimus-fsd-cybercab-more",
+        "kept": false,
+        "reason": "meeting recap; Optimus section is a short restatement, other topics are not owned"
+      },
+      {
+        "url": "https://www.tikr.com/blog/musk-sees-optimus-as-probably-80-of-teslas-revenue-its-fremont-line-is-built-for-1-million-a-year",
+        "kept": false,
+        "reason": "same 80% revenue guess; zero Optimus revenue"
+      },
+      {
+        "url": "https://evxnews.com/tesla-2026-shareholder-meeting-optimus-80-percent-cybercab-sale-fsd/",
+        "kept": false,
+        "reason": "page body did not return the article; meeting already covered"
+      },
+      {
+        "url": "https://x.com/Tesla/status/2128604987131605373",
+        "kept": false,
+        "reason": "cited as the commissioned-line post; returned not found"
+      }
+    ],
+    "considered": [
+      {
+        "title": "Fremont Optimus line is being brought up, not run at a million a year",
+        "url": "https://teslanorth.com/2026/12/03/tesla-2026-shareholder-meeting-transcript-what-elon-musk-said",
+        "decision": "file",
+        "reason": "Dec 3 meeting: bring-up, not a million-a-year run-rate; Q4 2027; gear and hand constraints"
+      },
+      {
+        "title": "Optimus Gen 3 stayed under wraps through the December summit",
+        "url": "https://teslanorth.com/2026/12/04/tesla-optimus-gen-3-humanoids-summit",
+        "decision": "file",
+        "reason": "Dec 1-2 summit and Dec 3 meeting produced no Gen 3 reveal, price, or orders"
+      },
+      {
+        "title": "Musk: Optimus will be 80% of Tesla revenue, useful at scale by Q4 2027",
+        "url": "https://humanoidsdaily.com/news/musk-optimus-80-percent-tesla-revenue-shareholder-meeting-2026",
+        "decision": "file",
+        "reason": "corroborates the transcript; used as supporting source, not a second meeting item"
+      },
+      {
+        "title": "Tesla completes Optimus production line at Fremont",
+        "url": "https://driveteslacanada.ca/news/tesla-optimus-fremont-production-line-commissioned",
+        "decision": "file",
+        "reason": "reports the commissioned-line claim; filed only as the reality check against Musk's bring-up language"
+      },
+      {
+        "title": "Elon Musk plans to livestream Diablo IV with Groktimus",
+        "url": "https://teslanorth.com/2026/11/29/tesla-groktimus-diablo-iv-livestream",
+        "decision": "skip",
+        "reason": "undated game-playing software beta; physical timeline is a recap"
+      },
+      {
+        "title": "Humanoid robot companies 2026: who actually ships",
+        "url": "https://optimusk.blog/blog/humanoid-robot-companies",
+        "decision": "skip",
+        "reason": "Dec 2 synthesis of H1 IDC figures, not a new shipment print"
+      },
+      {
+        "title": "Tesla Optimus factory deployment status, updated Dec 2",
+        "url": "https://optimusk.blog/blog/tesla-optimus-factory-deployment",
+        "decision": "skip",
+        "reason": "recap of the Nov 27 drone and Oct 21 production start; meeting still listed as scheduled"
+      },
+      {
+        "title": "Tesla pours Optimus foundations at Giga Texas",
+        "url": "https://theroboticsmedia.com/article/tesla-optimus-giga-texas-foundations-second-robot-factory",
+        "decision": "skip",
+        "reason": "same pads-poured story already filed Nov 27; Dec 5 update adds no new build fact"
+      },
+      {
+        "title": "Tesla aims to bolster Optimus with EMAG acquisition",
+        "url": "https://teslarati.com/tesla-bolster-optimus-company-acquisition-emag-germany",
+        "decision": "skip",
+        "reason": "Nov 27, before the window; same unclosed filing already in recentKeyChanges"
+      },
+      {
+        "title": "Tesla eyes AI5 as an exclusive Optimus trait",
+        "url": "https://teslarati.com/tesla-eyes-ai5-chip-exclusive-optimus-trait-not-needed-self-driving",
+        "decision": "skip",
+        "reason": "Nov 24 and owned by aiChip, not Optimus production"
+      },
+      {
+        "title": "Optimus will be Tesla's best product yet",
+        "url": "https://teslanorth.com/2026/11/22/tesla-optimus-musk-best-product",
+        "decision": "skip",
+        "reason": "Nov 22, outside the date window"
+      },
+      {
+        "title": "Four Giga Press foundations poured",
+        "url": "https://teslanorth.com/2026/11/27/tesla-optimus-factory-giga-press-foundations-poured",
+        "decision": "skip",
+        "reason": "seenUrl and already filed last week"
+      },
+      {
+        "title": "Musk shoots down December Optimus orders",
+        "url": "https://teslanorth.com/2026/10/30/elon-optimus-orders-december",
+        "decision": "skip",
+        "reason": "seenUrl from October; the new fact is that December still did not open orders"
+      },
+      {
+        "title": "Fremont line installed and commissioned at 1 million a year",
+        "url": "https://www.tikr.com/blog/teslas-fremont-optimus-line-is-installed-commissioned-at-1-million-a-year-but-theres-a-price",
+        "decision": "skip",
+        "reason": "duplicate of the Dec 3 meeting; 1 million is nameplate capacity"
+      },
+      {
+        "title": "Cybertruck v2 made using Optimus",
+        "url": "https://teslarati.com/tesla-expands-austin-robotaxi-geofence-to-include-major-suburbs",
+        "decision": "skip",
+        "reason": "speculative abundance line about custom cars; vehicle story, not an Optimus production change"
+      }
+    ],
+    "metricCandidates": [
+      {
+        "series": "optimusProduction",
+        "count": 1000000,
+        "decision": "reject",
+        "reason": "Fremont intended or nameplate capacity, not robots built; Musk said the line is only starting to be brought up"
+      },
+      {
+        "series": "optimusProduction",
+        "count": 10000000,
+        "decision": "reject",
+        "reason": "Texas aspiration; the building still has poured pads and no presses, and Tesla has not confirmed equipment"
+      },
+      {
+        "series": "optimusProduction",
+        "count": 14000000,
+        "decision": "reject",
+        "reason": "shareholder hypothetical for harmonic drives at one million robots, not a Tesla output figure"
+      },
+      {
+        "series": "optimusProduction",
+        "count": 80,
+        "decision": "reject",
+        "reason": "long-term revenue-mix guess; Optimus revenue is zero"
+      }
+    ]
+  }
+}

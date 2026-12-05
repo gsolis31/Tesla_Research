@@ -1,0 +1,196 @@
+{
+  "categoryKey": "battery4680",
+  "date": "2026-12-05",
+  "filed": 0,
+  "skipReason": "No significant 4680 production news in the date range. Searches resurfaced the January dry-electrode letter, the November hiring post, and the unchanged more-than-40 GWh installed figure. The only in-window cell-floor item was unidentified equipment-looking deliveries.",
+  "status": "empty",
+  "searchLog": {
+    "queries": [
+      {
+        "q": "Tesla 4680 battery cell production November December 2026",
+        "tool": "web_search",
+        "hits": 8
+      },
+      {
+        "q": "site:teslarati.com 4680 battery 2026",
+        "tool": "web_search",
+        "hits": 6
+      },
+      {
+        "q": "site:teslanorth.com Tesla 4680 Giga Texas OR Berlin 2026",
+        "tool": "web_search",
+        "hits": 6
+      },
+      {
+        "q": "Tesla dry electrode 4680 yield GWh Giga Berlin December 2026",
+        "tool": "web_search",
+        "hits": 6
+      },
+      {
+        "q": "site:basenor.com Tesla 4680 cell 2026",
+        "tool": "web_search",
+        "hits": 5
+      },
+      {
+        "q": "Tesla 4680 cell manufacturing news November 28 2026 OR December 2026",
+        "tool": "web_search",
+        "hits": 6
+      }
+    ],
+    "fetched": [
+      {
+        "url": "https://www.teslarati.com/tesla-confirms-finally-solved-4680-battery-dry-cathode-process/",
+        "kept": false,
+        "reason": "Body is the Jan 28 2026 Q4 letter and Eggleston post, not a new dry-cathode result"
+      },
+      {
+        "url": "https://www.teslarati.com/tesla-4680-production-ramp-1000-week-cybertruck/",
+        "kept": false,
+        "reason": "Article date is April 24 2024; search date was wrong"
+      },
+      {
+        "url": "https://www.teslarati.com/tesla-4680-battery-cell-pilot-line-giga-berlin-ramp/",
+        "kept": false,
+        "reason": "Published October 22 2020"
+      },
+      {
+        "url": "https://www.teslarati.com/tesla-model-y-4680-all-wheel-drive-inventory/",
+        "kept": false,
+        "reason": "Published January 10 2023"
+      },
+      {
+        "url": "https://www.teslarati.com/tesla-rolling-out-biggest-battery-upgrade-software-update/",
+        "kept": false,
+        "reason": "App preconditioning toggle, not 4680 cell production; cited post is Nov 27"
+      },
+      {
+        "url": "https://www.basenor.com/blogs/news/giga-texas-runs-all-product-lines-as-4680-deliveries-arrive",
+        "kept": false,
+        "reason": "Unidentified orange wraps; Basenor says contents were not confirmed"
+      },
+      {
+        "url": "https://theroboticsmedia.com/article/tesla-giga-berlin-18-gwh-4680-cell-giga-challenge-july-2026",
+        "kept": false,
+        "reason": "July 6 story; Dec 1 stamp adds no new 4680 fact"
+      },
+      {
+        "url": "https://www.silicontosoftware.com/tesla-battery-supply-chain/",
+        "kept": false,
+        "reason": "Restates the Q3 capacity table; no new 4680 output"
+      },
+      {
+        "url": "https://www.silicontosoftware.com/tesla-4680-dry-electrode/",
+        "kept": false,
+        "reason": "Analysis current through Nov 2; yield still undisclosed"
+      },
+      {
+        "url": "https://www.skyisgood.com/tesla-dry-electrode-4680-competitors/",
+        "kept": false,
+        "reason": "Nov 3 notes outside the window; page body did not load"
+      },
+      {
+        "url": "https://teslanorth.com/2026/12/04/tesla-giga-berlin-casting-59-seconds/",
+        "kept": false,
+        "reason": "Model Y casting cycle, not cell production"
+      },
+      {
+        "url": "https://teslanorth.com/2026/12/03/tesla-2026-shareholder-meeting-transcript-what-elon-musk-said/",
+        "kept": false,
+        "reason": "Cathode and LFP restatement; no new 4680 GWh or yield"
+      },
+      {
+        "url": "https://www.tikr.com/blog/teslas-megafactory-texas-builds-200-megapack-3s-week-heres-why-that-matters-for-teslas-margins",
+        "kept": false,
+        "reason": "Megapack and Nevada LFP, owned by productionDelivery"
+      }
+    ],
+    "considered": [
+      {
+        "title": "Giga Texas drone shows unidentified deliveries at the 4680 section",
+        "url": "https://www.basenor.com/blogs/news/giga-texas-runs-all-product-lines-as-4680-deliveries-arrive",
+        "decision": "skip",
+        "reason": "Nov 30 footage; Basenor says the orange wraps were not identified, so this is not a cell, yield, or GWh update"
+      },
+      {
+        "title": "Tesla confirms dry cathode process solved",
+        "url": "https://www.teslarati.com/tesla-confirms-finally-solved-4680-battery-dry-cathode-process/",
+        "decision": "skip",
+        "reason": "Search dated it Nov 28, but the article only repeats the Jan 28 2026 shareholder letter and Bonne Eggleston's same-day post"
+      },
+      {
+        "title": "Dec 3 shareholder meeting mentions cathode and in-house LFP",
+        "url": "https://teslanorth.com/2026/12/03/tesla-2026-shareholder-meeting-transcript-what-elon-musk-said/",
+        "decision": "skip",
+        "reason": "Musk restated the on-site cathode factory and iron-phosphate cells; no new 4680 capacity, yield, or output"
+      },
+      {
+        "title": "Tesla 4680 ramp reaches 1,000 cells a week for Cybertruck",
+        "url": "https://www.teslarati.com/tesla-4680-production-ramp-1000-week-cybertruck/",
+        "decision": "skip",
+        "reason": "Published April 24 2024; the Nov 30 search date is stale"
+      },
+      {
+        "title": "Berlin 4680 target rewritten as 18 GWh",
+        "url": "https://theroboticsmedia.com/article/tesla-giga-berlin-18-gwh-4680-cell-giga-challenge-july-2026",
+        "decision": "skip",
+        "reason": "July 6 report with a Dec 1 update stamp; same 18 GWh and first-half-2027 plan already in the standing record"
+      },
+      {
+        "title": "Giga Texas to be North America's largest cell plant",
+        "url": "https://teslanorth.com/2026/11/10/tesla-giga-texas-4680-largest-cell-plant/",
+        "decision": "skip",
+        "reason": "seenUrl and Nov 10, outside the window; hiring-post claim with no new GWh"
+      },
+      {
+        "title": "Berlin full cell production targeted for mid-2027",
+        "url": "https://teslanorth.com/2026/11/12/tesla-giga-berlin-battery-cell-production-mid-2027/",
+        "decision": "skip",
+        "reason": "Nov 12, outside the window; electrodes-to-Texas route is already the standing status"
+      },
+      {
+        "title": "Megafactory Texas builds 200 Megapack 3s a week",
+        "url": "https://www.tikr.com/blog/teslas-megafactory-texas-builds-200-megapack-3s-week-heres-why-that-matters-for-teslas-margins",
+        "decision": "skip",
+        "reason": "Energy-storage output and Nevada LFP, not 4680 cell production"
+      },
+      {
+        "title": "Giga Berlin casting cycle cut to 59 seconds",
+        "url": "https://teslanorth.com/2026/12/04/tesla-giga-berlin-casting-59-seconds/",
+        "decision": "skip",
+        "reason": "Vehicle casting, not a cell line"
+      },
+      {
+        "title": "Manual battery preconditioning in 2026.44.3.1",
+        "url": "https://www.teslarati.com/tesla-rolling-out-biggest-battery-upgrade-software-update/",
+        "decision": "skip",
+        "reason": "Vehicle charging software, not cell manufacturing"
+      }
+    ],
+    "metricCandidates": [
+      {
+        "series": "battery4680",
+        "count": 40,
+        "decision": "reject",
+        "reason": "Unchanged Q3 installed capacity of more than 40 GWh in Texas, not a new production rate and not re-filed"
+      },
+      {
+        "series": "battery4680",
+        "count": 18,
+        "decision": "reject",
+        "reason": "Berlin 18 GWh is the existing plan, not output, and no new figure landed in this window"
+      },
+      {
+        "series": "battery4680",
+        "count": 10,
+        "decision": "reject",
+        "reason": "Austin cathode 10 GWh early-ramp row is from the already-seen Q3 table, not a new 4680 cell count"
+      },
+      {
+        "series": "battery4680",
+        "count": 50,
+        "decision": "reject",
+        "reason": "About 50 GWh/year is Megapack 3 run-rate from a Dec 3 post, not 4680 cells"
+      }
+    ]
+  }
+}

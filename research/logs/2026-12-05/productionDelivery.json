@@ -1,0 +1,294 @@
+{
+  "categoryKey": "productionDelivery",
+  "date": "2026-12-05",
+  "filed": 8,
+  "skipReason": null,
+  "status": "ok",
+  "searchLog": {
+    "queries": [
+      {
+        "q": "Tesla Q4 2026 deliveries estimate consensus December",
+        "tool": "web_search",
+        "hits": 8
+      },
+      {
+        "q": "Tesla China November 2026 wholesale sales CPCA",
+        "tool": "web_search",
+        "hits": 8
+      },
+      {
+        "q": "Tesla Europe November 2026 registrations deliveries Model Y",
+        "tool": "web_search",
+        "hits": 6
+      },
+      {
+        "q": "Tesla Semi Model 3 Model Y price delivery December 2026 site:teslanorth.com OR site:teslarati.com",
+        "tool": "web_search",
+        "hits": 8
+      },
+      {
+        "q": "Tesla production deliveries December 2026 Argentina Semi Cybertruck",
+        "tool": "web_search",
+        "hits": 6
+      },
+      {
+        "q": "Tesla China November 2026 retail sales exports CPCA domestic",
+        "tool": "web_search",
+        "hits": 10
+      },
+      {
+        "q": "Tesla RoadEx Semi delivery \"10 million\" vehicles built December 2026",
+        "tool": "web_search",
+        "hits": 10
+      }
+    ],
+    "fetched": [
+      {
+        "url": "https://cnevpost.com/2026/12/02/tesla-china-nov-2026-wholesale-sales/",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://teslanorth.com/2026/12/02/tesla-shanghai-november-2026-wholesale/",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://teslanorth.com/2026/12/04/tesla-model-y-l-us-price-increase-63990/",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://evxl.co/2026/12/01/tesla-france-sales-jump-479-percent-norway-falls-30-percent/",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://driveteslacanada.ca/news/tesla-model-y-tops-november-sales-charts-in-three-european-countries/",
+        "kept": false,
+        "reason": "page not found"
+      },
+      {
+        "url": "https://electrek.co/2026/12/01/tesla-semi-delivery-roadex-america-port-drayage/",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://teslanorth.com/category/tesla/semi/",
+        "kept": false,
+        "reason": "section index used only to find the RoadEx article"
+      },
+      {
+        "url": "https://www.autodataar.com/nota/tesla-argentina-patentamientos-2026-solo-4-autos-frente-a-byd",
+        "kept": false,
+        "reason": "pre-launch gray imports; official launch already filed"
+      },
+      {
+        "url": "https://x.com/Tesla/status/2128600450626998699",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://evxl.co/2026/11/30/tesla-model-y-europe-no-2-car-2026-dacia-sandero/",
+        "kept": false,
+        "reason": "October Dataforce ranking republished; ACEA October already filed"
+      },
+      {
+        "url": "https://evxl.co/2026/12/03/tesla-germany-registrations-triple-november-byd-lead-1608/",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://teslanorth.com/2026/12/01/roadex-first-four-tesla-semis/",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://evxl.co/2026/12/05/tesla-model-y-l-63990-cybertruck-order-fee-1000/",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://teslanorth.com/2026/12/03/tesla-2026-shareholder-meeting-transcript-what-elon-musk-said/",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://pfa-auto.fr/2026/12/01/marche-automobile-francais-novembre-2026/",
+        "kept": false,
+        "reason": "HTML has no brand table; France total taken from Reuters"
+      },
+      {
+        "url": "https://teslanorth.com/2026/12/02/tesla-morocco-casablanca-service-delivery-center/",
+        "kept": false,
+        "reason": "service center in a market that opened in February, not a new country launch"
+      },
+      {
+        "url": "https://www.investing.com/news/stock-market-news/tesla-registration-data-shows-mixed-november-sales-in-some-european-markets-5057722",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://www.kba.de/DE/Presse/Pressemitteilungen/Fahrzeugzulassungen/2026/pm48_2026_n_11_26_pm_komplett.html",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://teslanorth.com/2026/12/03/tesla-germany-november-2026-registrations/",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://teslanorth.com/2026/12/04/tesla-cybertruck-order-fee-1000/",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://teslanorth.com/2026/12/02/tesla-australia-50000-sales-model-y-november-2026/",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://evxl.co/2026/12/02/cybertruck-all-time-sales/",
+        "kept": false,
+        "reason": "Cox estimates through September already public; not a new Tesla print"
+      }
+    ],
+    "considered": [
+      {
+        "title": "Shanghai November wholesale falls 1.1% to 85,729, and the China sales split is still missing",
+        "url": "https://cnevpost.com/2026/12/02/tesla-china-nov-2026-wholesale-sales/",
+        "decision": "file",
+        "reason": "New CPCA wholesale print inside the window; domestic split still absent"
+      },
+      {
+        "title": "Early November registrations rise in France, Spain and Italy, and fall 30% in Norway",
+        "url": "https://www.investing.com/news/stock-market-news/tesla-registration-data-shows-mixed-november-sales-in-some-european-markets-5057722",
+        "decision": "file",
+        "reason": "First November country registrations; not the October ACEA print already filed"
+      },
+      {
+        "title": "Germany registrations more than triple to a 2.4% share, and BYD still leads the year",
+        "url": "https://www.kba.de/DE/Presse/Pressemitteilungen/Fahrzeugzulassungen/2026/pm48_2026_n_11_26_pm_komplett.html",
+        "decision": "file",
+        "reason": "KBA November release on December 3, after the Reuters roundup"
+      },
+      {
+        "title": "Australia deliveries pass 51,000 through November, with 5,202 Model Ys in the month",
+        "url": "https://teslanorth.com/2026/12/02/tesla-australia-50000-sales-model-y-november-2026/",
+        "decision": "file",
+        "reason": "EVC delivery count for November; best-seller claim flagged as Tesla's"
+      },
+      {
+        "title": "U.S. Model Y L cash price rises $2,000 to $63,990, with new orders into 2027",
+        "url": "https://teslanorth.com/2026/12/04/tesla-model-y-l-us-price-increase-63990/",
+        "decision": "file",
+        "reason": "Configurator price change on December 4"
+      },
+      {
+        "title": "Cybertruck nonrefundable U.S. order fee quadruples to $1,000",
+        "url": "https://teslanorth.com/2026/12/04/tesla-cybertruck-order-fee-1000/",
+        "decision": "file",
+        "reason": "New order term on a truck already set to wind down in 2027"
+      },
+      {
+        "title": "RoadEx takes four Tesla Semis, and Tesla still gives no truck total",
+        "url": "https://teslanorth.com/2026/12/01/roadex-first-four-tesla-semis/",
+        "decision": "file",
+        "reason": "New customer delivery; distinct from last week's HMD and Oakland items"
+      },
+      {
+        "title": "Tesla says it has built more than 10 million vehicles, without a Q4 rate",
+        "url": "https://teslanorth.com/2026/12/03/tesla-2026-shareholder-meeting-transcript-what-elon-musk-said/",
+        "decision": "file",
+        "reason": "Cumulative production claim at the December 3 meeting; not a quarterly print"
+      },
+      {
+        "title": "Tesla Model Y trails a Dacia for Europe's 2026 sales lead through October",
+        "url": "https://evxl.co/2026/11/30/tesla-model-y-europe-no-2-car-2026-dacia-sandero/",
+        "decision": "skip",
+        "reason": "Republished October Dataforce ranking; October Europe registrations already filed"
+      },
+      {
+        "title": "Tesla Argentina registered 4 cars through November",
+        "url": "https://www.autodataar.com/nota/tesla-argentina-patentamientos-2026-solo-4-autos-frente-a-byd",
+        "decision": "skip",
+        "reason": "Gray imports before the Nov 20 launch already filed; article says first deliveries are March-April 2027 and do not reflect the new channel"
+      },
+      {
+        "title": "Tesla opens a permanent center in Casablanca",
+        "url": "https://teslanorth.com/2026/12/02/tesla-morocco-casablanca-service-delivery-center/",
+        "decision": "skip",
+        "reason": "Delivery and service site in a market that started taking orders in February, not a new country launch"
+      },
+      {
+        "title": "Cybertruck US sales total 70,788 through September",
+        "url": "https://evxl.co/2026/12/02/cybertruck-all-time-sales/",
+        "decision": "skip",
+        "reason": "Cox estimates already public with the November wind-down coverage; no new Tesla figure"
+      },
+      {
+        "title": "Q4 street delivery estimates unchanged around 467,100",
+        "url": "https://x.com/DigitalAssetsUS/status/2126698415677424094",
+        "decision": "skip",
+        "reason": "Social roundup says estimates did not move and Tesla still has no company-compiled Q4 consensus"
+      },
+      {
+        "title": "Polymarket odds on Q4 2026 deliveries",
+        "url": "https://doxa.pro/events/how-many-tesla-deliveries-in-q4-2026",
+        "decision": "skip",
+        "reason": "Prediction-market prices, not a delivery print or sell-side consensus"
+      },
+      {
+        "title": "Tesla China extends 0% financing through December 31",
+        "url": "https://teslanorth.com/2026/11/24/tesla-china-0-percent-financing-december/",
+        "decision": "skip",
+        "reason": "Published November 24, before this window"
+      },
+      {
+        "title": "CPCA October China retail of 8,817",
+        "url": "https://cnevpost.com/2026/11/09/tesla-retail-sales-china-oct-2026/",
+        "decision": "skip",
+        "reason": "October retail already in seenUrls; used only as context for the November wholesale gap"
+      },
+      {
+        "title": "Shareholder remarks on selling a few Cybercabs in December",
+        "url": "https://teslanorth.com/2026/12/03/tesla-2026-shareholder-meeting-transcript-what-elon-musk-said/",
+        "decision": "skip",
+        "reason": "Cybercab unit sales belong to cybercab, not productionDelivery"
+      }
+    ],
+    "metricCandidates": [
+      {
+        "series": "quarterlyData",
+        "count": 85729,
+        "decision": "reject",
+        "reason": "November China wholesale, including exports. Not a Tesla global quarterly production or delivery print."
+      },
+      {
+        "series": "quarterlyData",
+        "count": 467100,
+        "decision": "reject",
+        "reason": "Implied street Q4 figure from a social roundup. Tesla has not posted a company-compiled Q4 consensus, and the post said estimates did not move."
+      },
+      {
+        "series": "quarterlyData",
+        "count": 10000000,
+        "decision": "reject",
+        "reason": "Cumulative vehicles built, stated December 3. Not a quarterly production total."
+      },
+      {
+        "series": "quarterlyData",
+        "count": 51631,
+        "decision": "reject",
+        "reason": "Australia deliveries through November, not a global quarter."
+      },
+      {
+        "series": "quarterlyData",
+        "count": 70788,
+        "decision": "reject",
+        "reason": "Cox US Cybertruck estimate through September 2026, republished from figures already public. Not a new Tesla quarterly figure."
+      }
+    ]
+  }
+}

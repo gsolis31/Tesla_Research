@@ -1,0 +1,231 @@
+{
+  "categoryKey": "fsdv15",
+  "date": "2026-12-05",
+  "filed": 2,
+  "skipReason": null,
+  "status": "ok",
+  "searchLog": {
+    "queries": [
+      {
+        "q": "Tesla FSD v15 December 2026 holiday update",
+        "tool": "web_search",
+        "hits": 8
+      },
+      {
+        "q": "Tesla FSD v15.0.1 OR v15.1 rollout site:notateslaapp.com",
+        "tool": "web_search",
+        "hits": 8
+      },
+      {
+        "q": "Tesla FSD supervised miles December 2026 site:teslanorth.com OR site:teslarati.com",
+        "tool": "web_search",
+        "hits": 6
+      },
+      {
+        "q": "Tesla FSD \"2026.44\" OR \"v14.3\" OR \"v15\" software update December 2026",
+        "tool": "web_search",
+        "hits": 8
+      },
+      {
+        "q": "site:notateslaapp.com FSD v15.0.2 2026.38.6.12 OR parking improvements December",
+        "tool": "web_search",
+        "hits": 8
+      },
+      {
+        "q": "Tesla FSD v15.0.2 OR \"HW3\" transfer OR holiday update site:teslarati.com OR site:teslanorth.com OR site:notateslaapp.com December 2026",
+        "tool": "web_search",
+        "hits": 8
+      }
+    ],
+    "fetched": [
+      {
+        "url": "https://notateslaapp.com/software-updates/version/2026.38.6.12/release-notes",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://notateslaapp.com/news/5115/more-fsd-v15-parking-improvements-coming-in-next-release",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://notateslaapp.com/news/5117/teslas-next-fsd-v15-update-could-arrive-this-weekend-says-musk",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://teslanorth.com/2026/12/02/tesla-fsd-v15-0-2-early-rollout/",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://notateslaapp.com/news/5139/musk-reveals-hw3-bug-that-crippled-performance-whats-next-for-hw3-fsd-owners",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://notateslaapp.com/news/5128/musk-says-fsd-transfers-are-coming-back-for-hw3-owners",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://frunklab.com/news/tesla-fsd-15-0-2-update-2026-38-6-12",
+        "kept": false,
+        "reason": "Secondary recap of the Not a Tesla App notes; not used as a source"
+      },
+      {
+        "url": "https://notateslaapp.com/software-updates/version/2026.44.3.2/release-notes",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://teslanorth.com/2026/12/03/tesla-to-bring-back-fsd-transfers-and-discounts-for-hw3-owners/",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://teslanorth.com/2026/12/01/tesla-says-more-fsd-parking-improvements-are-coming/",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://notateslaapp.com/news/5133/musk-ai4-is-now-10x-more-efficient-ai5-can-wait",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://notateslaapp.com/news/5132/tesla-fsd-v14-finally-starts-rolling-out-in-china",
+        "kept": false,
+        "reason": "China partial approval and v14 rollout belong to fsd"
+      },
+      {
+        "url": "https://notateslaapp.com/software-updates/version/2026.45.3.1/release-notes",
+        "kept": false,
+        "reason": "Release notes unavailable and TeslaFi shows 0 installs"
+      },
+      {
+        "url": "https://notateslaapp.com/software-updates/version/2026.38.6.11/release-notes",
+        "kept": true,
+        "reason": "Seen last week; used only for the December 5 residual count after cars moved to v15.0.2"
+      }
+    ],
+    "considered": [
+      {
+        "title": "FSD v15.0.2 repeats v15.0.1's notes and stays a tiny Model Y wave",
+        "url": "https://notateslaapp.com/software-updates/version/2026.38.6.12/release-notes",
+        "decision": "file",
+        "reason": "New December 2 point release inside the window; notes unchanged and TeslaFi share still under 1%"
+      },
+      {
+        "title": "Tesla's FSD v15.0.2 reaches early testers",
+        "url": "https://teslanorth.com/2026/12/02/tesla-fsd-v15-0-2-early-rollout/",
+        "decision": "file",
+        "reason": "Corroborates the Model Y limit and that the screenshot does not prove new parking behavior"
+      },
+      {
+        "title": "2026.44.3.2 still ships v14.3.13 and v14.3 Lite",
+        "url": "https://notateslaapp.com/software-updates/version/2026.44.3.2/release-notes",
+        "decision": "file",
+        "reason": "Same-day wide branch, folded into the v15.0.2 item rather than filed as a second story"
+      },
+      {
+        "title": "More FSD v15 parking improvements coming in the next release",
+        "url": "https://notateslaapp.com/news/5115/more-fsd-v15-parking-improvements-coming-in-next-release",
+        "decision": "file",
+        "reason": "December 1 Duan comment; the shipped v15.0.2 notes still do not contain the feature"
+      },
+      {
+        "title": "Musk says the next FSD v15 update could arrive this weekend",
+        "url": "https://notateslaapp.com/news/5117/teslas-next-fsd-v15-update-could-arrive-this-weekend-says-musk",
+        "decision": "file",
+        "reason": "December 2 hope, not a ship; folded into the v15.0.2 item"
+      },
+      {
+        "title": "HW3 memory-bandwidth bug keeps v15 off the car; transfer has no terms",
+        "url": "https://notateslaapp.com/news/5139/musk-reveals-hw3-bug-that-crippled-performance-whats-next-for-hw3-fsd-owners",
+        "decision": "file",
+        "reason": "December 3 meeting detail on the HW3 software ceiling, published December 5"
+      },
+      {
+        "title": "Musk says FSD transfers are coming back for HW3 owners",
+        "url": "https://notateslaapp.com/news/5128/musk-says-fsd-transfers-are-coming-back-for-hw3-owners",
+        "decision": "file",
+        "reason": "Same meeting answer; folded into the HW3 ceiling item because there are no terms"
+      },
+      {
+        "title": "Tesla to bring back FSD transfers and discounts for HW3 owners",
+        "url": "https://teslanorth.com/2026/12/03/tesla-to-bring-back-fsd-transfers-and-discounts-for-hw3-owners/",
+        "decision": "file",
+        "reason": "Same-day corroboration of the one-eighth bandwidth gap and the undated yes"
+      },
+      {
+        "title": "Musk: AI4 is now 10x more efficient, AI5 can wait",
+        "url": "https://notateslaapp.com/news/5133/musk-ai4-is-now-10x-more-efficient-ai5-can-wait",
+        "decision": "skip",
+        "reason": "Efficiency remark is inside the HW3 item; AI5 volume timing belongs to aiChip"
+      },
+      {
+        "title": "Tesla FSD v14 finally starts rolling out in China",
+        "url": "https://notateslaapp.com/news/5132/tesla-fsd-v14-finally-starts-rolling-out-in-china",
+        "decision": "skip",
+        "reason": "Partial China approval and market rollout belong to fsd, not the v15 software track"
+      },
+      {
+        "title": "Musk: Tesla has 1.7M FSD customers, EU approval likely this month",
+        "url": "https://notateslaapp.com/news/5126/musk-tesla-has-17m-fsd-customers-eu-approval-this-month",
+        "decision": "skip",
+        "reason": "Europe approval belongs to fsd"
+      },
+      {
+        "title": "Tesla reportedly cancels next-gen AI4.5 FSD computer",
+        "url": "https://notateslaapp.com/news/5124/tesla-reportedly-cancels-next-gen-ai45-fsd-computer",
+        "decision": "skip",
+        "reason": "Chip cancellation belongs to aiChip; mentioned only as context for the missing HW3 retrofit"
+      },
+      {
+        "title": "2026.45.3.1 release notes",
+        "url": "https://notateslaapp.com/software-updates/version/2026.45.3.1/release-notes",
+        "decision": "skip",
+        "reason": "No notes and 0 TeslaFi installs; not a v15 or holiday ship"
+      },
+      {
+        "title": "Tesla FSD live counter passes 18 billion supervised miles",
+        "url": "https://teslanorth.com/2026/11/24/tesla-fsds-live-counter-passes-18-billion-supervised-miles/",
+        "decision": "skip",
+        "reason": "seenUrl; no newer miles figure in this window"
+      },
+      {
+        "title": "FSD v15 wide release in December, Musk says",
+        "url": "https://gettesla.com/articles/tesla-fsd-v15-goes-to-wide-release-in-december-musk-says",
+        "decision": "skip",
+        "reason": "November 21 promise already in last week's context; wide release still has not shipped"
+      },
+      {
+        "title": "Tap to drive is coming in an upcoming v15 update",
+        "url": "https://notateslaapp.com/news/5102/tesla-fsd-v15-to-get-point-to-drive-in-upcoming-update",
+        "decision": "skip",
+        "reason": "seenUrl from November 28; the new fact is that v15.0.2 still does not document it"
+      },
+      {
+        "title": "Tesla reaffirms its next three Robotaxi cities",
+        "url": "https://teslanorth.com/2026/12/03/tesla-robotaxi-next-three-cities-shareholder-meeting/",
+        "decision": "skip",
+        "reason": "Robotaxi cities and fleet ops belong to cybercab"
+      }
+    ],
+    "metricCandidates": [
+      {
+        "series": "fsdInstalls",
+        "count": 65,
+        "decision": "reject",
+        "reason": "TeslaFi connected-car sample for 2026.38.6.12 on 2026-12-05 (0.5%), not production and not cars in service. v15.0.1 residual was 24 cars (0.2%). Not filed as metricUpdate."
+      },
+      {
+        "series": "fsdInstalls",
+        "count": 827,
+        "decision": "reject",
+        "reason": "TeslaFi sample for 2026.44.3.2 (6.7%) is the wide v14.3.13 / v14.3 Lite branch, not a v15 fleet or production total."
+      }
+    ]
+  }
+}

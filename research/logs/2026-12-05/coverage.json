@@ -1,0 +1,195 @@
+{
+  "date": "2026-12-05",
+  "weekOf": "2026-11-30",
+  "dateFrom": "2026-11-28",
+  "dateTo": "2026-12-05",
+  "candidates": [
+    {
+      "title": "China paid Assisted Driving rollout is still hands-on, not unsupervised",
+      "url": "https://www.teslarati.com/tesla-assisted-driving-china-partial-approval-hands-on/",
+      "date": "2026-12-04",
+      "likelyCategory": "fsd",
+      "whyItMightMatter": "¥64,000 one-time option for some AI4 cars only; still Level 2 with hands on the wheel, and full approval is not done"
+    },
+    {
+      "title": "Austin Robotaxi map grows to 689 square miles as the counter passes 10 million miles",
+      "url": "https://www.notateslaapp.com/news/5120/tesla-expands-austin-robotaxi-service-area-by-more-than-50",
+      "date": "2026-12-02",
+      "likelyCategory": "cybercab",
+      "whyItMightMatter": "Service area up 247 square miles to 689, mostly north into Round Rock; fleet counter passed 10 million miles at about 230,400 a day, with no new rider count"
+    },
+    {
+      "title": "Texas roster hits 1,958, and 1,224 Cybercabs are still not a rider count",
+      "url": "https://teslanorth.com/2026/12/03/tesla-texas-robotaxi-registry-1958-cybercabs/",
+      "date": "2026-12-03",
+      "likelyCategory": "cybercab",
+      "whyItMightMatter": "Up 117 from the Nov. 26 roster of 1,841; the add is all Cybercabs (1,224 vs 1,107) while Model Ys stay at 734, and the list is not cars in service"
+    },
+    {
+      "title": "Musk limits December Cybercab sales to a handful until recovery software exists",
+      "url": "https://teslanorth.com/2026/12/03/tesla-plans-to-sell-just-a-few-cybercabs-this-month-heres-why/",
+      "date": "2026-12-03",
+      "likelyCategory": "cybercab",
+      "whyItMightMatter": "Shareholder meeting: owner recovery software expected in a week or two, broader sales sometime in 2027, not a wide December launch"
+    },
+    {
+      "title": "Robotaxi account teases Cybercab rides in Miami on December 10",
+      "url": "https://www.teslarati.com/welcome-to-vice-city-tesla-cybercab-gets-a-miami-launch-date/",
+      "date": "2026-12-01",
+      "likelyCategory": "cybercab",
+      "whyItMightMatter": "First Cybercab city pitched outside Texas; Miami already has unsupervised Model Y rides, and the post is a date teaser, not an open"
+    },
+    {
+      "title": "Report: Tesla scraps AI4.5 after it missed memory-bandwidth targets",
+      "url": "https://www.trendforce.com/news/2026/12/03/news-tesla-reportedly-scraps-ai4-5-over-memory-bottlenecks-eyes-intel-foundry-backup-amid-terafab-delays/",
+      "date": "2026-12-03",
+      "likelyCategory": "aiChip",
+      "whyItMightMatter": "The Information via Reuters says the chip was cancelled, beyond last week's 24GB cut, and no car chip is named to replace it"
+    },
+    {
+      "title": "Report: Terafab's Austin EUV tool slips into early 2027, with Intel as a backup",
+      "url": "https://electrek.co/2026/12/02/tesla-spacex-terafab-merger-delay-asml-intel/",
+      "date": "2026-12-02",
+      "likelyCategory": "terafab",
+      "whyItMightMatter": "ASML tool delayed because the test line is not ready; Tesla reportedly asked Intel to fab chips if Terafab misses its dates"
+    },
+    {
+      "title": "Shareholder meeting sets Optimus at 80% of future revenue and AI5 volume in Q2 2027",
+      "url": "https://www.notateslaapp.com/news/5131/2026-tesla-shareholder-meeting-recap-optimus-fsd-cybercab-more",
+      "date": "2026-12-04",
+      "likelyCategory": "unknown",
+      "whyItMightMatter": "Dec. 3 meeting: useful Optimus at scale around Q4 2027, Fremont line sized for 1M a year but not at that rate; Semi said to be in production; 1.7 million paid FSD users; HW3 transfers promised; cars stay on AI4"
+    },
+    {
+      "title": "Shanghai wholesales 85,729 vehicles in November, still short of last year",
+      "url": "https://teslanorth.com/2026/12/02/tesla-shanghai-november-2026-wholesale/",
+      "date": "2026-12-02",
+      "likelyCategory": "productionDelivery",
+      "whyItMightMatter": "CPCA preliminary wholesale +26.4% from October and −1.1% year over year, with no domestic-versus-export split"
+    },
+    {
+      "title": "Australia deliveries pass 50,000 for the year as Model Y leads Tesla's November",
+      "url": "https://teslanorth.com/2026/12/02/tesla-australia-50000-sales-model-y-november-2026/",
+      "date": "2026-12-02",
+      "likelyCategory": "productionDelivery",
+      "whyItMightMatter": "51,631 delivered through November; Model Y 5,202 in the month, +129% year over year. The all-brand No. 1 claim is Tesla's; the council report is Tesla and Polestar only"
+    },
+    {
+      "title": "NHTSA denies the petition to recall 2.2 million Teslas for unintended acceleration",
+      "url": "https://www.notateslaapp.com/news/5136/nhtsa-rejects-petition-to-recall-22-million-tesla-vehicles",
+      "date": "2026-12-05",
+      "likelyCategory": "fsd",
+      "whyItMightMatter": "Agency closed the 2023 petition as driver error. The Cybercab FMVSS audit and the school-zone speed petition stay open"
+    },
+    {
+      "title": "CPUC allows airport robotaxi trips, and Tesla's California cars still have drivers",
+      "url": "https://www.teslarati.com/tesla-zoox-waymo-get-clear-path-for-robotaxi-airport-pickups-in-california-after-cpuc-vote/",
+      "date": "2026-12-05",
+      "likelyCategory": "fsd",
+      "whyItMightMatter": "Dec. 3 vote on D.26-12-001 lets permitted robotaxis serve airports if the airport agrees. Tesla's California service is still a safety-driver charter, so the new driverless rule does not cover it"
+    },
+    {
+      "title": "Kimbal Musk puts about 700 robotaxis in Austin and 1,000 in Dallas",
+      "url": "https://www.teslarati.com/kimbal-musk-drops-hint-on-tesla-and-spacexs-future-together/",
+      "date": "2026-11-30",
+      "likelyCategory": "cybercab",
+      "whyItMightMatter": "On-the-road figures from a board member, not the Texas registration roster, plus a personal case for a Tesla-SpaceX merger that is not a deal"
+    }
+  ],
+  "searchLog": {
+    "queries": [
+      {
+        "q": "Tesla robotaxi Cybercab FSD Optimus December 2026 site:teslarati.com",
+        "tool": "web_search",
+        "hits": 10
+      },
+      {
+        "q": "Tesla news November 29 December 2026 site:teslanorth.com",
+        "tool": "web_search",
+        "hits": 10
+      },
+      {
+        "q": "Tesla Oracle AI5 4680 Terafab FSD December 2026",
+        "tool": "web_search",
+        "hits": 8
+      },
+      {
+        "q": "NHTSA NTSB Tesla Cybercab FSD recall investigation December 2026",
+        "tool": "web_search",
+        "hits": 8
+      },
+      {
+        "q": "Tesla robotaxi FSD Optimus AI5 4680 deliveries December 1 2026 OR December 2 OR December 3 OR December 4 OR December 5 2026",
+        "tool": "web_search",
+        "hits": 10
+      },
+      {
+        "q": "Tesla November 30 OR December 1 OR December 2 OR December 3 OR December 4 OR December 5 2026 Cybercab OR Optimus OR Terafab OR Model Y OR Semi",
+        "tool": "web_search",
+        "hits": 10
+      }
+    ],
+    "fetched": [
+      {
+        "url": "https://www.teslarati.com/welcome-to-vice-city-tesla-cybercab-gets-a-miami-launch-date/",
+        "kept": true
+      },
+      {
+        "url": "https://teslanorth.com/2026/12/03/tesla-plans-to-sell-just-a-few-cybercabs-this-month-heres-why/",
+        "kept": true
+      },
+      {
+        "url": "https://www.notateslaapp.com/news/5131/2026-tesla-shareholder-meeting-recap-optimus-fsd-cybercab-more",
+        "kept": true
+      },
+      {
+        "url": "https://electrek.co/2026/12/02/tesla-spacex-terafab-merger-delay-asml-intel/",
+        "kept": true
+      },
+      {
+        "url": "https://www.trendforce.com/news/2026/12/03/news-tesla-reportedly-scraps-ai4-5-over-memory-bottlenecks-eyes-intel-foundry-backup-amid-terafab-delays/",
+        "kept": true
+      },
+      {
+        "url": "https://teslanorth.com/2026/12/02/tesla-shanghai-november-2026-wholesale/",
+        "kept": true
+      },
+      {
+        "url": "https://teslanorth.com/2026/12/02/tesla-australia-50000-sales-model-y-november-2026/",
+        "kept": true
+      },
+      {
+        "url": "https://www.reuters.com/business/autos-transportation/us-rejects-petition-seeking-recall-22-million-tesla-vehicles-over-acceleration-2026-12-05/",
+        "kept": false
+      },
+      {
+        "url": "https://www.teslarati.com/kimbal-musk-drops-hint-on-tesla-and-spacexs-future-together/",
+        "kept": true
+      },
+      {
+        "url": "https://www.electronicsweekly.com/news/business/terafab-hitch-sends-tesla-to-intel-for-foundry-talks-2026-12/",
+        "kept": false
+      },
+      {
+        "url": "https://evxnews.com/tesla-2026-shareholder-meeting-optimus-80-percent-cybercab-sale-fsd/",
+        "kept": false
+      },
+      {
+        "url": "https://teslasoftwareupdates.co/tesla-2026-annual-shareholder-meeting/",
+        "kept": false
+      },
+      {
+        "url": "https://www.notateslaapp.com/news/5136/nhtsa-rejects-petition-to-recall-22-million-tesla-vehicles",
+        "kept": true
+      },
+      {
+        "url": "https://teslanorth.com/2026/12/03/tesla-texas-robotaxi-registry-1958-cybercabs/",
+        "kept": true
+      },
+      {
+        "url": "https://www.notateslaapp.com/news/5120/tesla-expands-austin-robotaxi-service-area-by-more-than-50",
+        "kept": true
+      }
+    ]
+  }
+}

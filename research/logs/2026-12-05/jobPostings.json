@@ -1,0 +1,327 @@
+{
+  "categoryKey": "jobPostings",
+  "date": "2026-12-05",
+  "filed": 4,
+  "skipReason": null,
+  "status": "ok",
+  "searchLog": {
+    "queries": [
+      {
+        "q": "Tesla Optimus hiring job postings December 2026",
+        "tool": "web_search",
+        "hits": 8
+      },
+      {
+        "q": "Tesla robotaxi vehicle operator OR fleet supervisor job posting November December 2026",
+        "tool": "web_search",
+        "hits": 6
+      },
+      {
+        "q": "AltIndex Tesla LinkedIn job posts count December 2026",
+        "tool": "web_search",
+        "hits": 5
+      },
+      {
+        "q": "site:robottraining.jobs Tesla Optimus hiring data 2026",
+        "tool": "web_search",
+        "hits": 5
+      },
+      {
+        "q": "Tesla AI FSD Optimus careers hiring November 28 2026 OR December 2026",
+        "tool": "web_search",
+        "hits": 6
+      },
+      {
+        "q": "Tesla Optimus \"Data Collection Operations Lead\" Doral OR \"Training Coordinator\" Palo Alto OR \"Lead Equipment Technician\" Austin hiring",
+        "tool": "web_search",
+        "hits": 10
+      }
+    ],
+    "fetched": [
+      {
+        "url": "https://robottraining.jobs/research/tesla-optimus-hiring-data",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://robottraining.jobs/platforms/tesla-optimus/how-to-apply",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://robottraining.jobs/platforms/tesla-optimus/jobs",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://robottraining.jobs/tesla-optimus-jobs",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://robottraining.jobs/jobs/tesla-optimus/robotaxi-fleet-support-supervisor-night-shift",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://robottraining.jobs/jobs/tesla-optimus/robotaxi-fleet-support-specialist-night-shift",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://robottraining.jobs/jobs/tesla-optimus/si-vehicle-operator-self-driving",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://robottraining.jobs/jobs/tesla-optimus/data-collection-supervisor-self-driving",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://robottraining.jobs/jobs/tesla-optimus/vehicle-operator",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://robottraining.jobs/jobs/tesla-optimus/data-collection-operations-lead-optimus",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://robottraining.jobs/robotaxi-jobs",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://fsdriving.com/",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://teslanorth.com/2026/12/03/tesla-2026-shareholder-meeting-transcript-what-elon-musk-said",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://www.notateslaapp.com/news/5131/2026-tesla-shareholder-meeting-recap-optimus-fsd-cybercab-more",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://x.com/TeslaZoa/status/2126582356970774730",
+        "kept": false,
+        "reason": "Fan post; Doral Optimus lead already about a month old"
+      },
+      {
+        "url": "https://teslanorth.com/2026/12/04/tesla-emag-zerbst-factory-job-offers",
+        "kept": false,
+        "reason": "EMAG acquisition and factory offers belong to optimus"
+      },
+      {
+        "url": "https://teslanorth.com/2026/11/21/tesla-optimus-hardware-hiring",
+        "kept": false,
+        "reason": "21 November TPM call already filed, outside window"
+      },
+      {
+        "url": "https://teslanorth.com/tag/optimus/",
+        "kept": false,
+        "reason": "Tag index, not an article"
+      },
+      {
+        "url": "https://www.hrlens.io/articles/tesla-optimus-jobs-how-to-get-hired",
+        "kept": false,
+        "reason": "22 October career guide, outside window"
+      },
+      {
+        "url": "https://www.tikr.com/blog/teslas-fremont-optimus-line-is-installed-commissioned-at-1-million-a-year-but-theres-a-price",
+        "kept": false,
+        "reason": "Factory capacity narrative, no hiring metric; optimus owns it"
+      },
+      {
+        "url": "https://cryptobriefing.com/musk-tesla-expects-workforce-growth",
+        "kept": false,
+        "reason": "Unsourced 177-opening and Berlin figures; quote taken from the transcript instead"
+      },
+      {
+        "url": "https://ml-jobs.com/usa/tesla/",
+        "kept": false,
+        "reason": "Stock of 53 ML titles on 1 December, no delta versus last week"
+      },
+      {
+        "url": "https://altindex.com/ticker/tsla/job-posts",
+        "kept": false,
+        "reason": "Hero count of 0 conflicts with the same site's other pages"
+      },
+      {
+        "url": "https://altindex.com/ticker/tsla",
+        "kept": false,
+        "reason": "Rounded 5K job-posts figure, not an exact series point"
+      },
+      {
+        "url": "https://altindex.com/ticker/tsla/employees-linkedin",
+        "kept": false,
+        "reason": "4,946 postings stamped 15 December, after this window, and conflicts with the job-posts hero"
+      },
+      {
+        "url": "https://jobdataapi.com/hiring/tesla/",
+        "kept": false,
+        "reason": "Careers-site stock; zero-new claim contradicted by dated reqs"
+      },
+      {
+        "url": "https://jobdataapi.com/hiring/tesla/index.md",
+        "kept": false,
+        "reason": "Same lagged careers feed as the HTML page"
+      },
+      {
+        "url": "https://diversityjobs.com/career/17709895/Supervisor-Robotaxi-Fleet-Support-Night-Shift-Texas-Fort-Worth",
+        "kept": false,
+        "reason": "Fort Worth supervisor dated 17 November, before the window"
+      },
+      {
+        "url": "https://www.azjobconnection.gov/jobs/7667837",
+        "kept": false,
+        "reason": "Phoenix market lead posted 15 November, before the window"
+      },
+      {
+        "url": "https://www.tesla.com/careers/search/job/data-collection-operations-lead-optimus-279358",
+        "kept": false,
+        "reason": "Tesla careers blocked the fetch; RobotTraining already dates Doral at about one month"
+      },
+      {
+        "url": "https://au.linkedin.com/jobs/view/si-vehicle-operator-self-driving-brisbane-at-tesla-4493942867",
+        "kept": false,
+        "reason": "Empty fetch; search snippet dated the Brisbane seat 19 November"
+      },
+      {
+        "url": "https://www.career.com/job/tesla-motors-inc/si-vehicle-operator-self-driving/j202510100916500238828",
+        "kept": false,
+        "reason": "Bot wall; snippet said Orlando operator posted 21 October"
+      }
+    ],
+    "considered": [
+      {
+        "title": "Robot-training listings at 189, net +8, not an Optimus ramp",
+        "url": "https://robottraining.jobs/research/tesla-optimus-hiring-data",
+        "decision": "file",
+        "reason": "Same URL as last week, but the count moved from 181 on 29 November to 189 on 4 December"
+      },
+      {
+        "title": "Five more night-shift robotaxi supervisors, still outside live cities",
+        "url": "https://robottraining.jobs/jobs/tesla-optimus/robotaxi-fleet-support-supervisor-night-shift",
+        "decision": "file",
+        "reason": "New 1 December cities on a seen URL: Tallahassee, Columbia, Savannah, Delray Beach, Raleigh"
+      },
+      {
+        "title": "Safety and data-collection hiring added a few cities, not a wave",
+        "url": "https://robottraining.jobs/jobs/tesla-optimus/data-collection-supervisor-self-driving",
+        "decision": "file",
+        "reason": "New about 1-4 December copies in Olmito, Lubbock, Tyler, Savannah, Columbia, Bernalillo, Cyberjaya, and Fort Lauderdale"
+      },
+      {
+        "title": "Musk says headcount will grow; this week's reqs are still ops copies",
+        "url": "https://teslanorth.com/2026/12/03/tesla-2026-shareholder-meeting-transcript-what-elon-musk-said",
+        "decision": "file",
+        "reason": "3 December meeting quote on headcount, checked against the week's actual requisitions"
+      },
+      {
+        "title": "350 EMAG job offers in Zerbst",
+        "url": "https://teslanorth.com/2026/12/04/tesla-emag-zerbst-factory-job-offers",
+        "decision": "skip",
+        "reason": "Factory acquisition story; optimus owns it. Mayor's 350 offers are unconfirmed by Tesla and are not careers-board reqs"
+      },
+      {
+        "title": "Three new Optimus openings in seven hours",
+        "url": "https://x.com/TeslaZoa/status/2126582356970774730",
+        "decision": "skip",
+        "reason": "Single fan account. Doral Data Collection Operations Lead is listed at about one month, not 28 November"
+      },
+      {
+        "title": "Tesla hardware TPM hiring",
+        "url": "https://teslanorth.com/2026/11/21/tesla-optimus-hardware-hiring",
+        "decision": "skip",
+        "reason": "21 November call already flagged as filed; outside 28 November-5 December"
+      },
+      {
+        "title": "53 US Tesla ML openings",
+        "url": "https://ml-jobs.com/usa/tesla/",
+        "decision": "skip",
+        "reason": "Open-req catalog updated 1 December with no prior-week delta"
+      },
+      {
+        "title": "AltIndex LinkedIn job posts at 0",
+        "url": "https://altindex.com/ticker/tsla/job-posts",
+        "decision": "skip",
+        "reason": "Seen URL and a broken hero: same site also says about 5K and 4,946"
+      },
+      {
+        "title": "jobdata API 2,660 open and zero new in 30 days",
+        "url": "https://jobdataapi.com/hiring/tesla/",
+        "decision": "skip",
+        "reason": "Feed shows no new posts after 19 October while Tesla careers copies this week are dated"
+      },
+      {
+        "title": "Fremont Optimus line installed at 1 million a year",
+        "url": "https://www.tikr.com/blog/teslas-fremont-optimus-line-is-installed-commissioned-at-1-million-a-year-but-theres-a-price",
+        "decision": "skip",
+        "reason": "No hiring metric; factory narrative belongs to optimus"
+      },
+      {
+        "title": "Fort Worth robotaxi supervisor",
+        "url": "https://diversityjobs.com/career/17709895/Supervisor-Robotaxi-Fleet-Support-Night-Shift-Texas-Fort-Worth",
+        "decision": "skip",
+        "reason": "Posted 17 November, before the window"
+      },
+      {
+        "title": "Phoenix robotaxi market lead",
+        "url": "https://www.azjobconnection.gov/jobs/7667837",
+        "decision": "skip",
+        "reason": "Posted 15 November; similar market-lead URLs already seen"
+      }
+    ],
+    "metricCandidates": [
+      {
+        "series": "jobPostings",
+        "count": 189,
+        "decision": "reject",
+        "reason": "Robot-training location count, not the AltIndex LinkedIn company-wide series. Reported in the key change instead."
+      },
+      {
+        "series": "jobPostings",
+        "count": 0,
+        "decision": "reject",
+        "reason": "AltIndex job-posts hero reads 0 with no fresh timestamp. The same site's 5 December ticker page says about 5K and the employees page says 4,946."
+      },
+      {
+        "series": "jobPostings",
+        "count": 4946,
+        "decision": "reject",
+        "reason": "Employees page states 4,946 active postings but stamps Updated 15 December 2026, after this window, and conflicts with the job-posts hero of 0."
+      },
+      {
+        "series": "jobPostings",
+        "count": 5000,
+        "decision": "reject",
+        "reason": "5 December ticker page rounds job posts to 5K and down 37.9% over three months. Not an exact LinkedIn count and not consistent with the hero reading of 0. Last filed point remains 8,185 on 10 October."
+      },
+      {
+        "series": "jobPostings",
+        "count": 2660,
+        "decision": "reject",
+        "reason": "jobdataapi careers-site stock as of 5 December, not LinkedIn. Its claim of zero new posts for four weeks is contradicted by RobotTraining's 59 new listings from 7 November to 4 December and by requisitions dated this week."
+      },
+      {
+        "series": "jobPostings",
+        "count": 51,
+        "decision": "reject",
+        "reason": "FSDriving supervisor-requisition stock on 5 December, not a company-wide job-postings total and not vehicles in service."
+      },
+      {
+        "series": "jobPostings",
+        "count": 158,
+        "decision": "reject",
+        "reason": "FSDriving count of US postings with Robotaxi in the title. Open reqs, not a fleet or LinkedIn total."
+      }
+    ]
+  }
+}

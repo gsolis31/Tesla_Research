@@ -1,0 +1,160 @@
+{
+  "date": "2026-12-05",
+  "weekOf": "2026-11-30",
+  "stage": "curated",
+  "agents": {
+    "cybercab": {
+      "status": "ok",
+      "filed": 10,
+      "queries": 6,
+      "fetched": 23,
+      "considered": 17,
+      "skipped": 7,
+      "lintErrors": 0,
+      "lintWarnings": 1,
+      "skipReason": null,
+      "errorCodes": []
+    },
+    "fsd": {
+      "status": "ok",
+      "filed": 4,
+      "queries": 6,
+      "fetched": 16,
+      "considered": 11,
+      "skipped": 7,
+      "lintErrors": 0,
+      "lintWarnings": 1,
+      "skipReason": null,
+      "errorCodes": []
+    },
+    "optimus": {
+      "status": "ok",
+      "filed": 2,
+      "queries": 6,
+      "fetched": 15,
+      "considered": 15,
+      "skipped": 11,
+      "lintErrors": 0,
+      "lintWarnings": 0,
+      "skipReason": null,
+      "errorCodes": []
+    },
+    "fsdv15": {
+      "status": "ok",
+      "filed": 2,
+      "queries": 6,
+      "fetched": 14,
+      "considered": 17,
+      "skipped": 9,
+      "lintErrors": 0,
+      "lintWarnings": 0,
+      "skipReason": null,
+      "errorCodes": []
+    },
+    "productionDelivery": {
+      "status": "ok",
+      "filed": 8,
+      "queries": 7,
+      "fetched": 22,
+      "considered": 17,
+      "skipped": 9,
+      "lintErrors": 0,
+      "lintWarnings": 1,
+      "skipReason": null,
+      "errorCodes": []
+    },
+    "aiChip": {
+      "status": "ok",
+      "filed": 1,
+      "queries": 6,
+      "fetched": 11,
+      "considered": 10,
+      "skipped": 9,
+      "lintErrors": 0,
+      "lintWarnings": 1,
+      "skipReason": null,
+      "errorCodes": []
+    },
+    "battery4680": {
+      "status": "empty",
+      "filed": 0,
+      "queries": 6,
+      "fetched": 13,
+      "considered": 10,
+      "skipped": 10,
+      "lintErrors": 0,
+      "lintWarnings": 0,
+      "skipReason": "No significant 4680 production news in the date range. Searches resurfaced the January dry-electrode letter, the November hiring post, and the unchanged more-than-40 GWh installed figure. The only in-window cell-floor item was unidentified equipment-looking deliveries.",
+      "errorCodes": []
+    },
+    "terafab": {
+      "status": "ok",
+      "filed": 3,
+      "queries": 6,
+      "fetched": 11,
+      "considered": 13,
+      "skipped": 10,
+      "lintErrors": 0,
+      "lintWarnings": 0,
+      "skipReason": null,
+      "errorCodes": []
+    },
+    "jobPostings": {
+      "status": "ok",
+      "filed": 4,
+      "queries": 6,
+      "fetched": 32,
+      "considered": 13,
+      "skipped": 9,
+      "lintErrors": 0,
+      "lintWarnings": 0,
+      "skipReason": null,
+      "errorCodes": []
+    }
+  },
+  "lint": {
+    "rawErrors": 0,
+    "rawWarnings": 4,
+    "report": "/Users/gonzalosolis/Research/research/logs/2026-12-05/lint-raw.json",
+    "curatedErrors": 0,
+    "curatedWarnings": 0,
+    "curatedReport": "/Users/gonzalosolis/Research/research/logs/2026-12-05/lint-curated.json"
+  },
+  "coverage": {
+    "status": "ok",
+    "candidates": 13,
+    "covered": 10,
+    "ignored": 0,
+    "gapCount": 3,
+    "queries": 6,
+    "gaps": [
+      {
+        "title": "China paid Assisted Driving rollout is still hands-on, not unsupervised",
+        "url": "https://www.teslarati.com/tesla-assisted-driving-china-partial-approval-hands-on/",
+        "likelyCategory": "fsd"
+      },
+      {
+        "title": "Report: Tesla scraps AI4.5 after it missed memory-bandwidth targets",
+        "url": "https://www.trendforce.com/news/2026/12/03/news-tesla-reportedly-scraps-ai4-5-over-memory-bottlenecks-eyes-intel-foundry-backup-amid-terafab-delays/",
+        "likelyCategory": "aiChip"
+      },
+      {
+        "title": "Kimbal Musk puts about 700 robotaxis in Austin and 1,000 in Dallas",
+        "url": "https://www.teslarati.com/kimbal-musk-drops-hint-on-tesla-and-spacexs-future-together/",
+        "likelyCategory": "cybercab"
+      }
+    ]
+  },
+  "curator": {
+    "accepted": 34,
+    "duplicatesRemoved": 0,
+    "sentimentCorrected": 0,
+    "weakClaimsRejected": 0,
+    "totalKeyChanges": 34,
+    "lintErrors": 0,
+    "lintWarnings": 0,
+    "errorCodes": [],
+    "skipReason": null,
+    "trends": 4
+  }
+}

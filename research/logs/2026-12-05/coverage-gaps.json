@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-05",
+  "status": "ok",
+  "candidates": 13,
+  "covered": 10,
+  "ignored": 0,
+  "gapCount": 3,
+  "gaps": [
+    {
+      "title": "China paid Assisted Driving rollout is still hands-on, not unsupervised",
+      "url": "https://www.teslarati.com/tesla-assisted-driving-china-partial-approval-hands-on/",
+      "date": "2026-12-04",
+      "likelyCategory": "fsd",
+      "whyItMightMatter": "\u00a564,000 one-time option for some AI4 cars only; still Level 2 with hands on the wheel, and full approval is not done",
+      "match": "gap"
+    },
+    {
+      "title": "Report: Tesla scraps AI4.5 after it missed memory-bandwidth targets",
+      "url": "https://www.trendforce.com/news/2026/12/03/news-tesla-reportedly-scraps-ai4-5-over-memory-bottlenecks-eyes-intel-foundry-backup-amid-terafab-delays/",
+      "date": "2026-12-03",
+      "likelyCategory": "aiChip",
+      "whyItMightMatter": "The Information via Reuters says the chip was cancelled, beyond last week's 24GB cut, and no car chip is named to replace it",
+      "match": "gap"
+    },
+    {
+      "title": "Kimbal Musk puts about 700 robotaxis in Austin and 1,000 in Dallas",
+      "url": "https://www.teslarati.com/kimbal-musk-drops-hint-on-tesla-and-spacexs-future-together/",
+      "date": "2026-11-30",
+      "likelyCategory": "cybercab",
+      "whyItMightMatter": "On-the-road figures from a board member, not the Texas registration roster, plus a personal case for a Tesla-SpaceX merger that is not a deal",
+      "match": "gap"
+    }
+  ]
+}

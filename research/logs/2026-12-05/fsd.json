@@ -1,0 +1,205 @@
+{
+  "categoryKey": "fsd",
+  "date": "2026-12-05",
+  "filed": 4,
+  "skipReason": null,
+  "status": "ok",
+  "searchLog": {
+    "queries": [
+      {
+        "q": "Tesla FSD Europe TCMV December 15 2026 approval vote",
+        "tool": "web_search",
+        "hits": 8
+      },
+      {
+        "q": "Tesla FSD Supervised country approval OR homologation November OR December 2026",
+        "tool": "web_search",
+        "hits": 8
+      },
+      {
+        "q": "NHTSA OR NTSB Tesla FSD investigation crash December 2026",
+        "tool": "web_search",
+        "hits": 6
+      },
+      {
+        "q": "site:teslarati.com OR site:teslanorth.com Tesla FSD Europe approval regulatory December 2026",
+        "tool": "web_search",
+        "hits": 8
+      },
+      {
+        "q": "Philippe Tabarot Tesla conduite assist\u00e9e communiqu\u00e9 4 d\u00e9cembre 2026 minist\u00e8re transports",
+        "tool": "web_search",
+        "hits": 5
+      },
+      {
+        "q": "Tesla FSD China OR Korea OR Germany OR UK regulatory approval December 2026",
+        "tool": "web_search",
+        "hits": 6
+      }
+    ],
+    "fetched": [
+      {
+        "url": "https://teslanorth.com/2026/12/04/france-tesla-assisted-driving-eu-vote",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://teslanorth.com/2026/12/03/tesla-japan-fsd-approval",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://teslanorth.com/2026/11/30/tesla-fsd-eu-safety-changes-december-vote",
+        "kept": false,
+        "reason": "Letter summary adds a Nov 10 change list and a draft decision, but the agenda was already filed and France's communique is the substantive update"
+      },
+      {
+        "url": "https://tesla-mag.com/en/tesla-fsd-eu-vote-december-15-tcmv",
+        "kept": false,
+        "reason": "24 November agenda already filed last week; France update filed from the ministry"
+      },
+      {
+        "url": "https://itransports.fr/tesla-conduite-assistee-la-france-votera-oui-le-15-decembre",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://etsc.eu/qa-eu-approval-of-tesla-assisted-driving-formerly-tesla-fsd",
+        "kept": false,
+        "reason": "Safety-NGO Q&A, not a government decision"
+      },
+      {
+        "url": "https://ecologie.gouv.fr/presse/systeme-conduite-assistee-tesla-apres-son-adaptation-france-soutient-deploiement",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://tesla-mag.com/en/france-vote-tesla-fsd-december-15-tabarot",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://lefigaro.fr/societes/automobile-la-france-votera-pour-autoriser-le-systeme-de-conduite-assistee-de-tesla-dans-l-ue-20261204",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://asiaone.com/china/tesla-rolls-out-assisted-driving-upgrade-china-regulatory-breakthrough",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://www8.cao.go.jp/kisei-kaikaku/kisei/meeting/wg/2611_05mobility/261203/mobility01_02.pdf",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://electrek.co/2026/12/04/tesla-china-partial-approval-assisted-driving-vs-fsd",
+        "kept": false,
+        "reason": "Tier-2 reading of an unpublished approval scope; Reuters copy used instead"
+      },
+      {
+        "url": "https://x.com/eymeric63974/status/2127352834601439592",
+        "kept": false,
+        "reason": "Recipient summary of a private Commission reply; agenda point already filed"
+      },
+      {
+        "url": "https://notanfsdtracker.com/tesla-fsd-supervised-tad-eu-vote-tcmv-15-december",
+        "kept": false,
+        "reason": "Recap of the already filed 15 December agenda plus the France pledge filed separately"
+      },
+      {
+        "url": "https://notanfsdtracker.com/norway-statens-vegvesen-tesla-assisted-driving-tcmv-15-december",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://vegvesen.no/fag/trafikk/its-portalen/its-i-statens-vegvesen/metr/forerstottesystemer",
+        "kept": true,
+        "reason": null
+      }
+    ],
+    "considered": [
+      {
+        "title": "France Will Vote Yes on Dec. 15, but Assisted Driving Is Still Not Authorized",
+        "url": "https://ecologie.gouv.fr/presse/systeme-conduite-assistee-tesla-apres-son-adaptation-france-soutient-deploiement",
+        "decision": "file",
+        "reason": "New 4 December ministry position inside the window. Not a grant of use."
+      },
+      {
+        "title": "Norway Refuses an Early Approval and Says the EU Vote Text Is Unsettled",
+        "url": "https://vegvesen.no/fag/trafikk/its-portalen/its-i-statens-vegvesen/metr/forerstottesystemer",
+        "decision": "file",
+        "reason": "Road authority refuses early recognition and says the 15 December vote and text are not settled"
+      },
+      {
+        "title": "China Rollout Is a Supervised Urban Upgrade, Not Full FSD Approval",
+        "url": "https://asiaone.com/china/tesla-rolls-out-assisted-driving-upgrade-china-regulatory-breakthrough",
+        "decision": "file",
+        "reason": "Regulatory opening for supervised urban assist. Full approval still unstated."
+      },
+      {
+        "title": "Tesla Asks Japan to Accept Foreign FSD Approvals; Japan Has Not",
+        "url": "https://www8.cao.go.jp/kisei-kaikaku/kisei/meeting/wg/2611_05mobility/261203/mobility01_02.pdf",
+        "decision": "file",
+        "reason": "3 December Cabinet Office request. Slides say Japan was unauthorized on 1 December."
+      },
+      {
+        "title": "EU Moves Assisted-Driving Meeting to Dec. 15 and Still Has Not Set a Vote",
+        "url": "https://electrek.co/2026/11/25/eu-delays-tesla-fsd-vote-december-15-tcmv",
+        "decision": "skip",
+        "reason": "Before the window and already in recentKeyChanges via the Commission date change"
+      },
+      {
+        "title": "Dutch Regulator Hasn't Had to Step In Over Tesla FSD",
+        "url": "https://teslanorth.com/2026/11/28/dutch-regulator-tesla-fsd-safety-monitoring",
+        "decision": "skip",
+        "reason": "Same RDW interview already filed from BNR on 28 November"
+      },
+      {
+        "title": "EU Wants Changes to Tesla Assisted Driving Ahead of Possible Vote",
+        "url": "https://teslanorth.com/2026/11/30/tesla-fsd-eu-safety-changes-december-vote",
+        "decision": "skip",
+        "reason": "Private reply restates the already filed possible vote. France's communique covers the safety changes."
+      },
+      {
+        "title": "Musk says Tesla FSD could win China and EU-wide approval this month",
+        "url": "https://cnevpost.com/2026/12/04/musk-tesla-fsd-could-win-china-eu-approval-dec",
+        "decision": "skip",
+        "reason": "Conditional hope, not a regulatory act. Used only as a negative signal on the China item."
+      },
+      {
+        "title": "NHTSA Rejects Call to Recall 2.2 Million Tesla Vehicles",
+        "url": "https://gurufocus.com/news/9241412/tsla-nhtsa-rejects-call-to-recall-22-million-tesla-vehicles",
+        "decision": "skip",
+        "reason": "Sudden-acceleration petition, not an FSD approval or FSD crash probe"
+      },
+      {
+        "title": "NTSB preliminary report HWY26FH014",
+        "url": "https://ntsb.gov/investigations/Pages/HWY26FH014.aspx",
+        "decision": "skip",
+        "reason": "Preliminary report release date is 15 July 2026, not a new finding this week"
+      },
+      {
+        "title": "Q&A: EU approval of Tesla Assisted Driving",
+        "url": "https://etsc.eu/qa-eu-approval-of-tesla-assisted-driving-formerly-tesla-fsd",
+        "decision": "skip",
+        "reason": "Advocacy briefing. Article 39 revocation risk noted as context, not filed as a decision."
+      }
+    ],
+    "metricCandidates": [
+      {
+        "series": "fsdApprovals",
+        "count": 13,
+        "decision": "reject",
+        "reason": "France has not approved the system. Thirteen is a hypothetical vote bloc, still short of 15 states and 65% of population."
+      },
+      {
+        "series": "fsdApprovals",
+        "count": 12,
+        "decision": "reject",
+        "reason": "Twelve national recognitions were already in last week's critical news. No new country approval this week."
+      }
+    ]
+  }
+}

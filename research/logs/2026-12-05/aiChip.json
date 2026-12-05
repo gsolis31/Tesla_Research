@@ -1,0 +1,161 @@
+{
+  "categoryKey": "aiChip",
+  "date": "2026-12-05",
+  "filed": 1,
+  "skipReason": null,
+  "status": "ok",
+  "searchLog": {
+    "queries": [
+      {
+        "q": "Tesla AI5 AI6 chip November December 2026",
+        "tool": "web_search",
+        "hits": 8
+      },
+      {
+        "q": "site:teslarati.com Tesla AI5 OR AI6 OR Dojo 2026",
+        "tool": "web_search",
+        "hits": 6
+      },
+      {
+        "q": "site:teslanorth.com Tesla AI5 OR AI6 OR Samsung OR TSMC OR Dojo",
+        "tool": "web_search",
+        "hits": 6
+      },
+      {
+        "q": "Tesla Samsung Taylor 2nm AI chip wafer December 2026",
+        "tool": "web_search",
+        "hits": 6
+      },
+      {
+        "q": "Tesla Dojo AI6 tape-out yield TSMC 2026",
+        "tool": "web_search",
+        "hits": 6
+      },
+      {
+        "q": "site:teslaoracle.com Tesla AI5 OR AI6 OR Dojo OR Samsung chip 2026",
+        "tool": "web_search",
+        "hits": 5
+      }
+    ],
+    "fetched": [
+      {
+        "url": "https://teslanorth.com/2026/12/02/tesla-scraps-ai45-self-driving-chip-report",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://theinformation.com/articles/tesla-cancels-ai-chip-vehicles-leaving-gap-hardware-roadmap",
+        "kept": false,
+        "reason": "Paywall. Headline confirms the cancellation claim; body not read. Filed via TeslaNorth."
+      },
+      {
+        "url": "https://reuters.com/business/autos-transportation/tesla-scraps-ai45-chip-over-memory-bandwidth-issues-information-reports-2026-12-03",
+        "kept": false,
+        "reason": "Fetch blocked. Account taken from TeslaNorth, not from the wire text."
+      },
+      {
+        "url": "https://tokenpost.com/news/technology/67895",
+        "kept": false,
+        "reason": "Unsourced echo of the Nov. 22 split plus the AI4.5 cancellation. Not an independent report."
+      },
+      {
+        "url": "https://tikr.com/blog/musk-says-teslas-ai5-chip-hopefully-reaches-volume-production-in-q2-next-year-optimus-gets-it-first",
+        "kept": false,
+        "reason": "Restates the existing Q2 2027 Optimus timeline. Not a tier-1 source and not a new tape-out or volume figure."
+      },
+      {
+        "url": "https://digitaltoday.co.kr/en/view/132282/tesla-ai5-chip-to-reach-optimus-before-cars-mass-vehicle-rollout-may-slip-past-2028",
+        "kept": false,
+        "reason": "Nov. 30 recap of the Nov. 27 GUC/TSMC story already filed."
+      },
+      {
+        "url": "https://cryptobriefing.com/tesla-ai5-chip-optimus-april-2027",
+        "kept": false,
+        "reason": "Nov. 30 recap of the Nov. 22 AI5-to-Optimus comments. Still treats AI4.5 as the plan."
+      },
+      {
+        "url": "https://electrek.co/2026/11/27/tesla-ai5-optimus-real-reason-tsmc-3nm",
+        "kept": false,
+        "reason": "Nov. 27, before the window. Same Commercial Times GUC story already in seenUrls."
+      },
+      {
+        "url": "https://analyticsindiamag.com/ai-news/tsmc-races-ahead-with-14nm-as-samsung-bets-big-on-2nm-in-ai-chip-war",
+        "kept": false,
+        "reason": "Secondary Samsung Taylor recap. No new Tesla yield, sample, or wafer count."
+      },
+      {
+        "url": "https://teslanorth.com/2026/12/02/tesla-intel-terafab-backup-chip-report",
+        "kept": false,
+        "reason": "Terafab schedule and Intel backup. Owned by terafab."
+      },
+      {
+        "url": "https://finance.yahoo.com/technology/article/tesla-discusses-having-intel-make-its-ai-chips-if-spacex-venture-falls-behind-report-says-155338615.html",
+        "kept": false,
+        "reason": "Same Terafab/Intel backup report. Owned by terafab."
+      }
+    ],
+    "considered": [
+      {
+        "title": "Report: Tesla dropped AI4.5 over memory bandwidth, and no car chip is chosen",
+        "url": "https://teslanorth.com/2026/12/02/tesla-scraps-ai45-self-driving-chip-report",
+        "decision": "file",
+        "reason": "New this window. Distinct from the Nov. 22 24GB memory cut: the bridge chip is now described as dropped, with no car design chosen."
+      },
+      {
+        "title": "Tesla Cancels AI Chip for Vehicles, Leaving a Gap in Its Hardware Roadmap",
+        "url": "https://theinformation.com/articles/tesla-cancels-ai-chip-vehicles-leaving-gap-hardware-roadmap",
+        "decision": "skip",
+        "reason": "Originating report, paywalled. Same story filed from the TeslaNorth write-up."
+      },
+      {
+        "title": "Musk Says Tesla's AI5 Chip Hopefully Reaches Volume Production in Q2 Next Year",
+        "url": "https://tikr.com/blog/musk-says-teslas-ai5-chip-hopefully-reaches-volume-production-in-q2-next-year-optimus-gets-it-first",
+        "decision": "skip",
+        "reason": "Dec. 3 shareholder-meeting line repeats the April 2027 / Q2 2027 Optimus target, hedged with hopefully. No new chip metric."
+      },
+      {
+        "title": "Musk Says Tesla's AI5 Chip Will Deliver 10x AI4 Compute",
+        "url": "https://tokenpost.com/news/technology/67895",
+        "decision": "skip",
+        "reason": "Restates Nov. 22 and states the AI4.5 cancellation without its own sourcing."
+      },
+      {
+        "title": "Tesla AI5 chip to reach Optimus before cars, mass vehicle rollout may slip past 2028",
+        "url": "https://digitaltoday.co.kr/en/view/132282/tesla-ai5-chip-to-reach-optimus-before-cars-mass-vehicle-rollout-may-slip-past-2028",
+        "decision": "skip",
+        "reason": "Recap of the Nov. 27 Commercial Times / Electrek GUC allocation story already filed."
+      },
+      {
+        "title": "This might be the real reason Musk is sending Tesla's AI5 chip to Optimus",
+        "url": "https://electrek.co/2026/11/27/tesla-ai5-optimus-real-reason-tsmc-3nm",
+        "decision": "skip",
+        "reason": "Dated Nov. 27, before the window, and the Commercial Times URL is already in seenUrls."
+      },
+      {
+        "title": "Tesla expects AI5 chip volume production by April 2027 as Optimus gets priority",
+        "url": "https://cryptobriefing.com/tesla-ai5-chip-optimus-april-2027",
+        "decision": "skip",
+        "reason": "Nov. 30 rewrite of the Nov. 22 Optimus-first comments. No new production fact."
+      },
+      {
+        "title": "TSMC Races Ahead With 1.4nm as Samsung Bets Big on 2nm in AI Chip War",
+        "url": "https://analyticsindiamag.com/ai-news/tsmc-races-ahead-with-14nm-as-samsung-bets-big-on-2nm-in-ai-chip-war",
+        "decision": "skip",
+        "reason": "Not tier 1. Repeats the known $16.5 billion Taylor deal and a full booking, with no new Tesla yield or volume."
+      },
+      {
+        "title": "Tesla Explores Intel as a Backup for Terafab AI Chips: Report",
+        "url": "https://teslanorth.com/2026/12/02/tesla-intel-terafab-backup-chip-report",
+        "decision": "skip",
+        "reason": "Terafab slip, ASML tool delay, and an Intel backup foundry. Owned by terafab, not aiChip."
+      },
+      {
+        "title": "Tesla eyes AI5 chip as exclusive Optimus trait, not needed for self-driving",
+        "url": "https://teslarati.com/tesla-eyes-ai5-chip-exclusive-optimus-trait-not-needed-self-driving",
+        "decision": "skip",
+        "reason": "Nov. 24 recap of the Nov. 22 post already filed. Outside the window."
+      }
+    ],
+    "metricCandidates": []
+  }
+}

@@ -1,0 +1,179 @@
+{
+  "categoryKey": "terafab",
+  "date": "2026-12-05",
+  "filed": 3,
+  "skipReason": null,
+  "status": "ok",
+  "searchLog": {
+    "queries": [
+      {
+        "q": "Terafab SpaceX Tesla Grimes County November December 2026",
+        "tool": "web_search",
+        "hits": 10
+      },
+      {
+        "q": "Terafab site:teslanorth.com OR site:teslarati.com 2026",
+        "tool": "web_search",
+        "hits": 8
+      },
+      {
+        "q": "Terafab KBTX Grimes County permit construction December 2026",
+        "tool": "web_search",
+        "hits": 8
+      },
+      {
+        "q": "Terafab permit OR water OR JETI OR construction OR concrete plant 2026",
+        "tool": "web_search",
+        "hits": 8
+      },
+      {
+        "q": "SpaceX Terafab Texas North Campus OR Highway 30 OR Anderson-Shiro after November 27 2026",
+        "tool": "web_search",
+        "hits": 6
+      },
+      {
+        "q": "KXXV Grimes County SpaceX Terafab permits December 4 2026 Dione Bumpous",
+        "tool": "web_search",
+        "hits": 5
+      }
+    ],
+    "fetched": [
+      {
+        "url": "https://thetexaslandmark.com/stories/grimes-county-terafab-chip-plant-construction",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://teslanorth.com/2026/12/03/tesla-terafab-first-test-chip-june-2027/",
+        "kept": false,
+        "reason": "Million-wafer and test-chip dates belong to aiChip; not filed as a Terafab production metric"
+      },
+      {
+        "url": "https://teslanorth.com/2026/12/02/tesla-intel-terafab-backup-chip-report",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://teslanorth.com/2026/12/03/tesla-2026-shareholder-meeting-transcript-what-elon-musk-said",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://electrek.co/2026/12/02/tesla-spacex-terafab-merger-delay-asml-intel",
+        "kept": false,
+        "reason": "Tier-2 retelling of the same Information report; merger framing is outside Terafab ownership"
+      },
+      {
+        "url": "https://semiwiki.com/forum/threads/terafab%E2%80%99s-texas-construction-window-runs-through-2028.26348/",
+        "kept": false,
+        "reason": "ChatGPT campaign parameter, and the cited agreement page rendered as a signature page rather than a schedule"
+      },
+      {
+        "url": "https://www.neoteo.com/en/spacex-terafab-permits-grimes-county-review",
+        "kept": false,
+        "reason": "Secondary rewrite used only to locate the KXXV story"
+      },
+      {
+        "url": "https://www.automotiveworld.com/news/terafab-falls-behind-as-asml-delays-first-euv-delivery/",
+        "kept": false,
+        "reason": "Rewrite of the Electrek account, with unrelated automotive boilerplate"
+      },
+      {
+        "url": "https://kxxv.com/news/local-news/in-your-neighborhood/grimes-county/spacex-terafab-breaks-ground-in-grimes-county-as-construction-permits-advance-for-major-project",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://comptroller.texas.gov/economy/development/prop-tax/jeti/application-details.php?id=J0035",
+        "kept": false,
+        "reason": "Index for the August JETI agreement, not a new article"
+      },
+      {
+        "url": "https://assets.comptroller.texas.gov/open-data/jeti/J0035/J0035-terafabai-anderson-shiro-agmt.pdf",
+        "kept": false,
+        "reason": "Scanned agreement; construction-date page was not readable, so the Dec. 1 window is attributed to KXXV only"
+      }
+    ],
+    "considered": [
+      {
+        "title": "Grimes County is still reviewing Terafab permits as the construction clock starts",
+        "url": "https://kxxv.com/news/local-news/in-your-neighborhood/grimes-county/spacex-terafab-breaks-ground-in-grimes-county-as-construction-permits-advance-for-major-project",
+        "decision": "file",
+        "reason": "Dec. 4 local report: construction window open, county permits still in review, concrete plant not at the fire marshal"
+      },
+      {
+        "title": "Terafab's first EUV tool slips into early 2027 because the test line is not ready",
+        "url": "https://teslanorth.com/2026/12/02/tesla-intel-terafab-backup-chip-report",
+        "decision": "file",
+        "reason": "New facility-readiness miss versus a year-end 2026 tool delivery; main volume date not shown as changed"
+      },
+      {
+        "title": "Terafab records fight heads toward a 2027 trial, with no documents released",
+        "url": "https://thetexaslandmark.com/stories/grimes-county-terafab-chip-plant-construction",
+        "decision": "file",
+        "reason": "Nov. 29 lawyer update on the records suit; highway, water, and power sections are recaps and were not filed as new construction"
+      },
+      {
+        "title": "Tesla Lays Out Its Plan to Make a Million Wafers a Month",
+        "url": "https://teslanorth.com/2026/12/03/tesla-terafab-first-test-chip-june-2027/",
+        "decision": "skip",
+        "reason": "Volume-silicon and test-chip dates belong to aiChip"
+      },
+      {
+        "title": "Tesla 2026 Shareholder Meeting Transcript: What Elon Musk Said",
+        "url": "https://teslanorth.com/2026/12/03/tesla-2026-shareholder-meeting-transcript-what-elon-musk-said",
+        "decision": "skip",
+        "reason": "Gibbons Creek quote is evidence in the permit finding; not a separate key change"
+      },
+      {
+        "title": "Terafab, Musk's case for a Tesla-SpaceX merger, is already slipping",
+        "url": "https://electrek.co/2026/12/02/tesla-spacex-terafab-merger-delay-asml-intel",
+        "decision": "skip",
+        "reason": "Tier-2 account of the same Information report; merger talks are not Terafab-owned"
+      },
+      {
+        "title": "Terafab's Texas Construction Window Runs Through 2028",
+        "url": "https://semiwiki.com/forum/threads/terafab%E2%80%99s-texas-construction-window-runs-through-2028.26348/",
+        "decision": "skip",
+        "reason": "Window date is filed from KXXV; this post's agreement citation did not check out on the scanned page"
+      },
+      {
+        "title": "SpaceX Terafab permits: Grimes County review",
+        "url": "https://www.neoteo.com/en/spacex-terafab-permits-grimes-county-review",
+        "decision": "skip",
+        "reason": "Rewrite of KXXV with no permit types of its own"
+      },
+      {
+        "title": "Tesla-SpaceX Merger Talks Have a Christmas Target",
+        "url": "https://teslanorth.com/2026/12/03/tesla-spacex-merger-christmas-report/",
+        "decision": "skip",
+        "reason": "Merger negotiations, not fab construction, permits, or JETI"
+      },
+      {
+        "title": "Terafab's growing footprint comes into view along Highway 30",
+        "url": "https://kbtx.com/2026/11/25/terafabs-growing-footprint-comes-into-view-along-highway-30",
+        "decision": "skip",
+        "reason": "seenUrl and before the Nov. 28 window"
+      },
+      {
+        "title": "SpaceX Files for Concrete Plant at Its Texas Terafab Site",
+        "url": "https://teslanorth.com/2026/11/26/spacex-terafab-texas-concrete-plant-permit",
+        "decision": "skip",
+        "reason": "seenUrl; still the pending application, with no new approval this week"
+      },
+      {
+        "title": "SpaceX, Tesla make Grimes plant official",
+        "url": "https://www.haysfreepress.com/article/26654,spacex-tesla-make-grimes-plant-official",
+        "decision": "skip",
+        "reason": "Page is an Aug. 12, 2026 reprint, not a December development"
+      },
+      {
+        "title": "Why Elon Musk Has To Build Terafab, The World's Largest Factory",
+        "url": "https://www.benzinga.com/watch/why-elon-musk-has-build-terafab-world-s-largest-factory-63837519",
+        "decision": "skip",
+        "reason": "Scale recap tied to the October earnings call, no new permit or site fact"
+      }
+    ],
+    "metricCandidates": []
+  }
+}
