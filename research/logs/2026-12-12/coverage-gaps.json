@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-12",
+  "status": "ok",
+  "candidates": 11,
+  "covered": 7,
+  "ignored": 0,
+  "gapCount": 4,
+  "gaps": [
+    {
+      "title": "Elon Musk debunks Tesla-SpaceX merger rumors: 'Fake news'",
+      "url": "https://www.teslarati.com/elon-musk-debunks-tesla-spacex-merger-rumors-fake-news/",
+      "date": "2026-12-12",
+      "likelyCategory": "unknown",
+      "whyItMightMatter": "Special committees ended the Tesla-SpaceX deal on Dec. 7 over valuation; Musk called a reported 15% Tesla premium fake",
+      "match": "gap"
+    },
+    {
+      "title": "Tesla gets a big win regarding 2.2 million vehicle sudden acceleration recall petition",
+      "url": "https://www.teslarati.com/tesla-big-win-sudden-acceleration-recall-nhtsa/",
+      "date": "2026-12-05",
+      "likelyCategory": "unknown",
+      "whyItMightMatter": "NHTSA denied DP23002, blaming pedal error rather than a defect in about 2.2 million 2013-2023 cars",
+      "match": "gap"
+    },
+    {
+      "title": "Tesla Starts $5 Cybercab Rides in Miami as a Federal Audit Stays Open and Miami-Dade Wants a Say",
+      "url": "https://theautowire.com/2026/12/12/tesla-cybercab-miami-5-rides-nhtsa-audit-miami-dade-preemption/",
+      "date": "2026-12-12",
+      "likelyCategory": "cybercab",
+      "whyItMightMatter": "Paid no-controls rides started while AQ26002 is still open, and Florida law blocks Miami-Dade from regulating them",
+      "match": "gap"
+    },
+    {
+      "title": "Tesla caught running janky Cybercab test with dolls on milk crates",
+      "url": "https://electrek.co/2026/12/11/tesla-cybercab-janky-test-dolls-milk-crates/",
+      "date": "2026-12-11",
+      "likelyCategory": "cybercab",
+      "whyItMightMatter": "Unconfirmed Phoenix roadside child-detection setup while paid Cybercab rides and private sales are already underway",
+      "match": "gap"
+    }
+  ]
+}

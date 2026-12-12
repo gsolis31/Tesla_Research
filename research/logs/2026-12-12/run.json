@@ -1,0 +1,169 @@
+{
+  "date": "2026-12-12",
+  "weekOf": "2026-12-07",
+  "stage": "curated",
+  "agents": {
+    "cybercab": {
+      "status": "ok",
+      "filed": 6,
+      "queries": 6,
+      "fetched": 24,
+      "considered": 13,
+      "skipped": 7,
+      "lintErrors": 0,
+      "lintWarnings": 2,
+      "skipReason": null,
+      "errorCodes": []
+    },
+    "fsd": {
+      "status": "lint_error",
+      "filed": 7,
+      "queries": 6,
+      "fetched": 20,
+      "considered": 14,
+      "skipped": 7,
+      "lintErrors": 1,
+      "lintWarnings": 0,
+      "skipReason": null,
+      "errorCodes": [
+        "OWNERSHIP_TRESPASS"
+      ]
+    },
+    "optimus": {
+      "status": "empty",
+      "filed": 0,
+      "queries": 6,
+      "fetched": 9,
+      "considered": 7,
+      "skipped": 7,
+      "lintErrors": 0,
+      "lintWarnings": 0,
+      "skipReason": "No significant news found in date range",
+      "errorCodes": []
+    },
+    "fsdv15": {
+      "status": "ok",
+      "filed": 3,
+      "queries": 6,
+      "fetched": 14,
+      "considered": 10,
+      "skipped": 7,
+      "lintErrors": 0,
+      "lintWarnings": 0,
+      "skipReason": null,
+      "errorCodes": []
+    },
+    "productionDelivery": {
+      "status": "ok",
+      "filed": 3,
+      "queries": 6,
+      "fetched": 14,
+      "considered": 11,
+      "skipped": 7,
+      "lintErrors": 0,
+      "lintWarnings": 0,
+      "skipReason": null,
+      "errorCodes": []
+    },
+    "aiChip": {
+      "status": "ok",
+      "filed": 1,
+      "queries": 6,
+      "fetched": 10,
+      "considered": 7,
+      "skipped": 6,
+      "lintErrors": 0,
+      "lintWarnings": 0,
+      "skipReason": null,
+      "errorCodes": []
+    },
+    "battery4680": {
+      "status": "ok",
+      "filed": 2,
+      "queries": 6,
+      "fetched": 15,
+      "considered": 9,
+      "skipped": 7,
+      "lintErrors": 0,
+      "lintWarnings": 0,
+      "skipReason": null,
+      "errorCodes": []
+    },
+    "terafab": {
+      "status": "ok",
+      "filed": 1,
+      "queries": 6,
+      "fetched": 13,
+      "considered": 12,
+      "skipped": 9,
+      "lintErrors": 0,
+      "lintWarnings": 0,
+      "skipReason": null,
+      "errorCodes": []
+    },
+    "jobPostings": {
+      "status": "lint_error",
+      "filed": 3,
+      "queries": 6,
+      "fetched": 16,
+      "considered": 9,
+      "skipped": 5,
+      "lintErrors": 1,
+      "lintWarnings": 0,
+      "skipReason": null,
+      "errorCodes": [
+        "NOISE_SOURCE_URL"
+      ]
+    }
+  },
+  "lint": {
+    "rawErrors": 2,
+    "rawWarnings": 2,
+    "report": "/Users/gonzalosolis/Research/research/logs/2026-12-12/lint-raw.json",
+    "curatedErrors": 0,
+    "curatedWarnings": 1,
+    "curatedReport": "/Users/gonzalosolis/Research/research/logs/2026-12-12/lint-curated.json"
+  },
+  "coverage": {
+    "status": "ok",
+    "candidates": 11,
+    "covered": 7,
+    "ignored": 0,
+    "gapCount": 4,
+    "queries": 6,
+    "gaps": [
+      {
+        "title": "Elon Musk debunks Tesla-SpaceX merger rumors: 'Fake news'",
+        "url": "https://www.teslarati.com/elon-musk-debunks-tesla-spacex-merger-rumors-fake-news/",
+        "likelyCategory": "unknown"
+      },
+      {
+        "title": "Tesla gets a big win regarding 2.2 million vehicle sudden acceleration recall petition",
+        "url": "https://www.teslarati.com/tesla-big-win-sudden-acceleration-recall-nhtsa/",
+        "likelyCategory": "unknown"
+      },
+      {
+        "title": "Tesla Starts $5 Cybercab Rides in Miami as a Federal Audit Stays Open and Miami-Dade Wants a Say",
+        "url": "https://theautowire.com/2026/12/12/tesla-cybercab-miami-5-rides-nhtsa-audit-miami-dade-preemption/",
+        "likelyCategory": "cybercab"
+      },
+      {
+        "title": "Tesla caught running janky Cybercab test with dolls on milk crates",
+        "url": "https://electrek.co/2026/12/11/tesla-cybercab-janky-test-dolls-milk-crates/",
+        "likelyCategory": "cybercab"
+      }
+    ]
+  },
+  "curator": {
+    "accepted": 23,
+    "duplicatesRemoved": 1,
+    "sentimentCorrected": 0,
+    "weakClaimsRejected": 0,
+    "totalKeyChanges": 26,
+    "lintErrors": 0,
+    "lintWarnings": 1,
+    "errorCodes": [],
+    "skipReason": null,
+    "trends": 4
+  }
+}

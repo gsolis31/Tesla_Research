@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-12",
+  "errorCount": 0,
+  "warningCount": 1,
+  "file": {
+    "path": "research/findings/2026-12-12.json",
+    "category": "curated",
+    "status": "ok",
+    "filed": 23,
+    "skipReason": null,
+    "errorCount": 0,
+    "warningCount": 1,
+    "issues": [
+      {
+        "level": "warning",
+        "code": "NOISE_URL_IN_CACHE",
+        "message": "urlsSeen contains non-article URL (noise path (/)): https://fsdriving.com",
+        "category": "curated",
+        "path": "research/findings/2026-12-12.json"
+      }
+    ]
+  }
+}

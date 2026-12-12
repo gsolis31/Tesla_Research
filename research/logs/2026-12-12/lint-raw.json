@@ -1,0 +1,132 @@
+{
+  "date": "2026-12-12",
+  "errorCount": 2,
+  "warningCount": 2,
+  "files": [
+    {
+      "path": "/Users/gonzalosolis/Research/research/raw/findings-cybercab.json",
+      "category": "cybercab",
+      "status": "ok",
+      "filed": 6,
+      "skipReason": null,
+      "errorCount": 0,
+      "warningCount": 2,
+      "issues": [
+        {
+          "level": "warning",
+          "code": "COVERAGE_GAP",
+          "message": "scout listed unmatched story: Tesla Starts $5 Cybercab Rides in Miami as a Federal Audit Stays Open and Miami-Dade Wants a Say",
+          "category": "cybercab",
+          "title": "Tesla Starts $5 Cybercab Rides in Miami as a Federal Audit Stays Open and Miami-Dade Wants a Say",
+          "path": "/Users/gonzalosolis/Research/research/raw/findings-cybercab.json"
+        },
+        {
+          "level": "warning",
+          "code": "COVERAGE_GAP",
+          "message": "scout listed unmatched story: Tesla caught running janky Cybercab test with dolls on milk crates",
+          "category": "cybercab",
+          "title": "Tesla caught running janky Cybercab test with dolls on milk crates",
+          "path": "/Users/gonzalosolis/Research/research/raw/findings-cybercab.json"
+        }
+      ]
+    },
+    {
+      "path": "/Users/gonzalosolis/Research/research/raw/findings-fsd.json",
+      "category": "fsd",
+      "status": "lint_error",
+      "filed": 7,
+      "skipReason": null,
+      "errorCount": 1,
+      "warningCount": 0,
+      "issues": [
+        {
+          "level": "error",
+          "code": "OWNERSHIP_TRESPASS",
+          "message": "looks like fsdv15 story filed under fsd (\\b(v14\\.\\d|fsd v15|ota (merge|release)|teslafi|hw3 lite)\\b)",
+          "category": "fsd",
+          "title": "China's New Supervised Feature Ran a Red Light in Its First Public Tests",
+          "path": "/Users/gonzalosolis/Research/research/raw/findings-fsd.json"
+        }
+      ]
+    },
+    {
+      "path": "/Users/gonzalosolis/Research/research/raw/findings-optimus.json",
+      "category": "optimus",
+      "status": "empty",
+      "filed": 0,
+      "skipReason": "No significant news found in date range",
+      "errorCount": 0,
+      "warningCount": 0,
+      "issues": []
+    },
+    {
+      "path": "/Users/gonzalosolis/Research/research/raw/findings-fsdv15.json",
+      "category": "fsdv15",
+      "status": "ok",
+      "filed": 3,
+      "skipReason": null,
+      "errorCount": 0,
+      "warningCount": 0,
+      "issues": []
+    },
+    {
+      "path": "/Users/gonzalosolis/Research/research/raw/findings-productionDelivery.json",
+      "category": "productionDelivery",
+      "status": "ok",
+      "filed": 3,
+      "skipReason": null,
+      "errorCount": 0,
+      "warningCount": 0,
+      "issues": []
+    },
+    {
+      "path": "/Users/gonzalosolis/Research/research/raw/findings-aiChip.json",
+      "category": "aiChip",
+      "status": "ok",
+      "filed": 1,
+      "skipReason": null,
+      "errorCount": 0,
+      "warningCount": 0,
+      "issues": []
+    },
+    {
+      "path": "/Users/gonzalosolis/Research/research/raw/findings-battery4680.json",
+      "category": "battery4680",
+      "status": "ok",
+      "filed": 2,
+      "skipReason": null,
+      "errorCount": 0,
+      "warningCount": 0,
+      "issues": []
+    },
+    {
+      "path": "/Users/gonzalosolis/Research/research/raw/findings-terafab.json",
+      "category": "terafab",
+      "status": "ok",
+      "filed": 1,
+      "skipReason": null,
+      "errorCount": 0,
+      "warningCount": 0,
+      "issues": []
+    },
+    {
+      "path": "/Users/gonzalosolis/Research/research/raw/findings-jobPostings.json",
+      "category": "jobPostings",
+      "status": "lint_error",
+      "filed": 3,
+      "skipReason": null,
+      "errorCount": 1,
+      "warningCount": 0,
+      "issues": [
+        {
+          "level": "error",
+          "code": "NOISE_SOURCE_URL",
+          "message": "source is not a canonical article URL (noise path (/))",
+          "category": "jobPostings",
+          "title": "New Robotaxi ads are night-shift copies, including Bellevue",
+          "path": "/Users/gonzalosolis/Research/research/raw/findings-jobPostings.json"
+        }
+      ]
+    }
+  ]
+}

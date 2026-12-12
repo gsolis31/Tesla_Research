@@ -1,0 +1,243 @@
+{
+  "categoryKey": "fsd",
+  "date": "2026-12-12",
+  "filed": 7,
+  "skipReason": null,
+  "status": "lint_error",
+  "searchLog": {
+    "queries": [
+      {
+        "q": "Tesla FSD Europe EU approval December 2026",
+        "tool": "web_search",
+        "hits": 8
+      },
+      {
+        "q": "Tesla Full Self-Driving NHTSA NTSB investigation December 2026",
+        "tool": "web_search",
+        "hits": 6
+      },
+      {
+        "q": "Tesla FSD China Japan Korea regulatory approval December 2026",
+        "tool": "web_search",
+        "hits": 6
+      },
+      {
+        "q": "site:teslarati.com OR site:teslanorth.com Tesla FSD supervised approval Europe December 2026",
+        "tool": "web_search",
+        "hits": 6
+      },
+      {
+        "q": "Germany Bilger Tesla assisted driving EU vote December 9 2026",
+        "tool": "web_search",
+        "hits": 5
+      },
+      {
+        "q": "Tesla Korea FSD exemption reapplication MOLIT December 2026 European Commission TCMV draft",
+        "tool": "web_search",
+        "hits": 5
+      }
+    ],
+    "fetched": [
+      {
+        "url": "https://ec.europa.eu/transparency/comitology-register/screen/documents/120043/1/consult",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://teslanorth.com/2026/12/09/tesla-fsd-eu-vote-december-15-croatia",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://teslarati.com/tesla-biggest-hint-full-self-driving-get-elusive-eu-approval",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://reuters.com/business/autos-transportation/europeans-split-teslas-self-driving-tech-eu-vote-nears-2026-12-11",
+        "kept": true,
+        "reason": "page blocked; used the search extract plus EVXL's restatement of the same Reuters piece"
+      },
+      {
+        "url": "https://evxl.co/2026/12/11/europeans-split-tesla-fsd-caliber-survey-52-percent-eu-vote",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://evxl.co/2026/12/10/germany-tesla-fsd-good-chance-eu-vote-still-short",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://teslers.it/16106/fsd-svizzera-tesla-assisted-driving-richiesta-ustra",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://notateslakiller.com/en/tesla-switzerland-astra-application-tesla-assisted-driving-exemption",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008882031",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://bloter.net/news/articleView.html?idxno=680598",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://x.com/Tesla_LatAm/status/2131557887994740787",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://driveteslacanada.ca/news/tesla-fsd-v14-employees-latin-america",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://eletric-vehicles.com/tesla/tesla-fsd-runs-red-light-scrapes-guardrail-in-first-china-tests",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://evxl.co/2026/12/07/tesla-fsd-china-red-light-shanghai-42how-driver-responsible",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://fsd-eu-tracker.de/en",
+        "kept": false,
+        "reason": "secondary tracker; official register used for the draft, and France/Norway/China items were already filed"
+      },
+      {
+        "url": "https://carscoops.com/2340765/tesla-nhtsa-unintended-acceleration",
+        "kept": false,
+        "reason": "pedal-misapplication petition, not an FSD or Autopilot probe"
+      },
+      {
+        "url": "https://driving.ca/auto-news/driver-info/tesla-unintended-acceleration-evidence-defect-nhtsa-recall",
+        "kept": false,
+        "reason": "same non-FSD unintended-acceleration denial"
+      },
+      {
+        "url": "https://statesman.com/business/article/tesla-recall-acceleration-federal-probe-22571410.php",
+        "kept": false,
+        "reason": "same non-FSD petition denial"
+      },
+      {
+        "url": "https://eletric-vehicles.com/tesla/tesla-opens-fsd-experience-to-all-its-stores-in-china",
+        "kept": false,
+        "reason": "store demos of the already-filed supervised China rollout, not a new approval"
+      },
+      {
+        "url": "https://evxl.co/2026/12/12/tesla-fsd-south-america-chile-colombia-uruguay-argentina",
+        "kept": false,
+        "reason": "secondary; filed the Tesla Latinoam\u00e9rica post itself"
+      }
+    ],
+    "considered": [
+      {
+        "title": "EU Draft on Tesla Assisted Driving Is Filed, Not Approved",
+        "url": "https://ec.europa.eu/transparency/comitology-register/screen/documents/120043/1/consult",
+        "decision": "file",
+        "reason": "D120043/01 submitted 8 December 2026; draft only, text not public"
+      },
+      {
+        "title": "Germany's 'Good Chance' Is Not a Yes Vote",
+        "url": "https://teslanorth.com/2026/12/09/tesla-fsd-eu-vote-december-15-croatia",
+        "decision": "file",
+        "reason": "Bilger on 9 December did not announce a German vote; agenda still says possible vote"
+      },
+      {
+        "title": "European Support for FSD Is Only a Bare Majority, and Weakest Where It Already Runs",
+        "url": "https://reuters.com/business/autos-transportation/europeans-split-teslas-self-driving-tech-eu-vote-nears-2026-12-11",
+        "decision": "file",
+        "reason": "new Caliber poll on 11 December; does not change the 15-state and 65% bar"
+      },
+      {
+        "title": "Switzerland Has an Application, Not an Approval",
+        "url": "https://teslers.it/16106/fsd-svizzera-tesla-assisted-driving-richiesta-ustra",
+        "decision": "file",
+        "reason": "FEDRO spokesperson confirmed a new exemption filing on 6 December"
+      },
+      {
+        "title": "Korea Refiling Still Omits the U.S. FSD Investigation File",
+        "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008882031",
+        "decision": "file",
+        "reason": "new reapplication after the November incomplete-filing story; still not approved"
+      },
+      {
+        "title": "South America 'Soon' Is a Tesla Post, Not Four Approvals",
+        "url": "https://x.com/Tesla_LatAm/status/2131557887994740787",
+        "decision": "file",
+        "reason": "12 December company announcement with no regulator or date"
+      },
+      {
+        "title": "China's New Supervised Feature Ran a Red Light in Its First Public Tests",
+        "url": "https://eletric-vehicles.com/tesla/tesla-fsd-runs-red-light-scrapes-guardrail-in-first-china-tests",
+        "decision": "file",
+        "reason": "new first-week safety results; not a repeat of the 4 December rollout story"
+      },
+      {
+        "title": "France Will Back Tesla Assisted Driving in a Possible EU Vote",
+        "url": "https://teslanorth.com/2026/12/04/france-tesla-assisted-driving-eu-vote",
+        "decision": "skip",
+        "reason": "4 December, already filed via the French ministry release"
+      },
+      {
+        "title": "Tesla's partial China approval",
+        "url": "https://electrek.co/2026/12/04/tesla-china-partial-approval-assisted-driving-vs-fsd",
+        "decision": "skip",
+        "reason": "4 December supervised rollout already in recentKeyChanges"
+      },
+      {
+        "title": "Musk hopes for China and EU approval this month",
+        "url": "https://cnevpost.com/2026/12/04/musk-tesla-fsd-could-win-china-eu-approval-dec",
+        "decision": "skip",
+        "reason": "3-4 December shareholder comment, before this window and already reflected in criticalNews"
+      },
+      {
+        "title": "NHTSA closes unintended-acceleration petition",
+        "url": "https://driving.ca/auto-news/driver-info/tesla-unintended-acceleration-evidence-defect-nhtsa-recall",
+        "decision": "skip",
+        "reason": "pedal-misapplication defect petition, not an FSD safety probe"
+      },
+      {
+        "title": "Tesla FSD v14.3.13 in Europe",
+        "url": "https://theelectricviking.com/teslas-fsd-v14313-brings-20-faster-reactions-europe-ahead-possible-eu",
+        "decision": "skip",
+        "reason": "software version belongs to fsdv15; the EU vote recap is not a new decision"
+      },
+      {
+        "title": "Tesla opens FSD demos at all China stores",
+        "url": "https://eletric-vehicles.com/tesla/tesla-opens-fsd-experience-to-all-its-stores-in-china",
+        "decision": "skip",
+        "reason": "store test drives, not a regulatory approval"
+      },
+      {
+        "title": "Phantom braking investigation",
+        "url": "https://is.gd/BTyfUZ",
+        "decision": "skip",
+        "reason": "recycled 2021-2022 Autopilot phantom-braking item, not a December 2026 action"
+      }
+    ],
+    "metricCandidates": [
+      {
+        "series": "fsdApprovals",
+        "count": 12,
+        "decision": "reject",
+        "reason": "Restatement of EU national recognitions already on the record before 5 December. No new country was approved this week."
+      },
+      {
+        "series": "fsdApprovals",
+        "count": 4,
+        "decision": "reject",
+        "reason": "Tesla said a South American launch will begin soon. No Chilean, Colombian, Uruguayan or Argentine approval was published."
+      }
+    ]
+  }
+}

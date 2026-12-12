@@ -1,0 +1,151 @@
+{
+  "categoryKey": "optimus",
+  "date": "2026-12-12",
+  "filed": 0,
+  "skipReason": "No significant news found in date range",
+  "status": "empty",
+  "searchLog": {
+    "queries": [
+      {
+        "q": "Tesla Optimus December 2026 production Fremont",
+        "tool": "web_search",
+        "hits": 8
+      },
+      {
+        "q": "Tesla Optimus Gen 3 OR humanoid site:teslarati.com OR site:teslanorth.com December 2026",
+        "tool": "web_search",
+        "hits": 8
+      },
+      {
+        "q": "\"Optimus\" Tesla (Fremont OR \"Giga Texas\" OR \"Gen 3\") after:2026-12-04",
+        "tool": "web_search",
+        "hits": 8
+      },
+      {
+        "q": "Tesla Optimus orders OR production OR factory December 2026",
+        "tool": "web_search",
+        "hits": 8
+      },
+      {
+        "q": "site:teslarati.com Optimus December 2026",
+        "tool": "web_search",
+        "hits": 6
+      },
+      {
+        "q": "Tesla Optimus \"Gen 3\" OR demo OR \"Giga Texas\" OR supplier OR hands December 2026 -shareholder",
+        "tool": "web_search",
+        "hits": 6
+      }
+    ],
+    "fetched": [
+      {
+        "url": "https://teslanorth.com/2026/12/07/musk-tim-pool-singularity-billions-of-robots",
+        "kept": false,
+        "reason": "10-15 year robot forecast; TeslaNorth says no announcement, price, or delivery date"
+      },
+      {
+        "url": "https://tikr.com/blog/teslas-fremont-optimus-line-is-installed-commissioned-at-1-million-a-year-but-theres-a-price",
+        "kept": false,
+        "reason": "Dec 5 recap of the Dec 3 X post and Q4 2027 outside-delivery line already filed"
+      },
+      {
+        "url": "https://tikr.com/blog/musk-says-optimus-robots-will-help-build-optimus-robots-fremonts-line-is-built-for-1-million",
+        "kept": false,
+        "reason": "Shareholder-meeting quotes; page last updated Dec 4, already covered"
+      },
+      {
+        "url": "https://tikr.com/blog/teslas-fremont-built-its-4-millionth-car-its-new-optimus-line-is-rated-for-1-million-robots-a-year",
+        "kept": false,
+        "reason": "Same Dec 3 capacity post; 4 millionth vehicle is not Optimus output"
+      },
+      {
+        "url": "https://tikr.com/blog/musk-says-optimus-will-have-a-great-hand-no-demo-robot-has-optimus-v3-is-already-8-months-late",
+        "kept": false,
+        "reason": "Restates missed Gen 3 reveal and a February hand quote; says the promised video still has not shipped"
+      },
+      {
+        "url": "https://manufacturingdispatch.com/news/tesla-optimus-fremont-production-line-1-million-robots",
+        "kept": false,
+        "reason": "Dec 3 secondary rewrite of the shareholder meeting, not a Dec 11 development"
+      },
+      {
+        "url": "https://theroboticsmedia.com/article/tesla-optimus-giga-texas-foundations-second-robot-factory",
+        "kept": false,
+        "reason": "Nov 25 Giga Press pours already in seenUrls; Dec 12 stamp adds no new fact"
+      },
+      {
+        "url": "https://ai.zhiliao168.com/en/article/2026/12/tesla-optimus-gen3-first-public-demo",
+        "kept": false,
+        "reason": "Dec 2 Eastmoney claim that Gen 3 was shown; outside window and contradicted by the filed TeslaNorth summit report"
+      },
+      {
+        "url": "https://teslarati.com/elon-musk-confirms-tesla-cybertruck-v2-isnt-what-you-think",
+        "kept": false,
+        "reason": "Dec 4 speculative Cybertruck-built-by-Optimus comment, before the window"
+      }
+    ],
+    "considered": [
+      {
+        "title": "Musk tells Tim Pool billions of robots are coming in 10 to 15 years",
+        "url": "https://teslanorth.com/2026/12/07/musk-tim-pool-singularity-billions-of-robots",
+        "decision": "skip",
+        "reason": "In window but only a long-range forecast. No Optimus production rate, price, order window, or design change."
+      },
+      {
+        "title": "Fremont Optimus line installed and commissioned at 1 million a year",
+        "url": "https://tikr.com/blog/teslas-fremont-optimus-line-is-installed-commissioned-at-1-million-a-year-but-theres-a-price",
+        "decision": "skip",
+        "reason": "Commentary on Tesla's Dec 3 post. Same bring-up versus rated-capacity story already filed from the shareholder meeting."
+      },
+      {
+        "title": "Optimus robots will help build Optimus robots",
+        "url": "https://tikr.com/blog/musk-says-optimus-robots-will-help-build-optimus-robots-fremonts-line-is-built-for-1-million",
+        "decision": "skip",
+        "reason": "Annual-meeting recap. Still no public V3 and no new output figure."
+      },
+      {
+        "title": "Optimus V3 is already 8 months late and the hand is still a promise",
+        "url": "https://tikr.com/blog/musk-says-optimus-will-have-a-great-hand-no-demo-robot-has-optimus-v3-is-already-8-months-late",
+        "decision": "skip",
+        "reason": "Confirms the unscripted demo still has not appeared. That is the Dec 4 Gen 3 story, not a new slip this week."
+      },
+      {
+        "title": "Tesla shows Optimus Gen 3 in public for the first time",
+        "url": "https://ai.zhiliao168.com/en/article/2026/12/tesla-optimus-gen3-first-public-demo",
+        "decision": "skip",
+        "reason": "Dated Dec 2. Eastmoney aggregator says a live Gen 3 demo and several hundred a week. TeslaNorth's Dec 4 summit report, already filed, says Gen 3 stayed under wraps. Not used."
+      },
+      {
+        "title": "Giga Texas Optimus Giga Press foundations",
+        "url": "https://theroboticsmedia.com/article/tesla-optimus-giga-texas-foundations-second-robot-factory",
+        "decision": "skip",
+        "reason": "November pour already covered by seen TeslaNorth URLs. Updated Dec 12 does not add a new pour, count, or schedule."
+      },
+      {
+        "title": "Cybertruck v2 made using Optimus",
+        "url": "https://teslarati.com/elon-musk-confirms-tesla-cybertruck-v2-isnt-what-you-think",
+        "decision": "skip",
+        "reason": "Dec 4 abundance comment, before Dec 5. Not a production or sales plan."
+      }
+    ],
+    "metricCandidates": [
+      {
+        "series": "optimusProduction",
+        "count": 1000000,
+        "decision": "reject",
+        "reason": "Fremont rated capacity from the Dec 3 post, not robots built. Already reflected in last week's bring-up item. No weekly output was published this week."
+      },
+      {
+        "series": "optimusProduction",
+        "count": 10000000,
+        "decision": "reject",
+        "reason": "Texas 10 million a year is a design target still described as in progress, not output."
+      },
+      {
+        "series": "optimusWeeklyOutput",
+        "decision": "reject",
+        "reason": "Eastmoney's 'several hundred a week' has no Tesla source, is dated Dec 2, and conflicts with the filed report that Gen 3 was not shown."
+      }
+    ]
+  }
+}

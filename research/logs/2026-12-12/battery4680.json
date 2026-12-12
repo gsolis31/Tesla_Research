@@ -1,0 +1,194 @@
+{
+  "categoryKey": "battery4680",
+  "date": "2026-12-12",
+  "filed": 2,
+  "skipReason": null,
+  "status": "ok",
+  "searchLog": {
+    "queries": [
+      {
+        "q": "Tesla 4680 battery cell December 2026 yield GWh dry electrode",
+        "tool": "web_search",
+        "hits": 8
+      },
+      {
+        "q": "site:teslarati.com 4680 2026",
+        "tool": "web_search",
+        "hits": 6
+      },
+      {
+        "q": "site:teslanorth.com Tesla 4680 Giga Texas OR Berlin December 2026",
+        "tool": "web_search",
+        "hits": 6
+      },
+      {
+        "q": "Tesla Berlin Gr\u00fcnheide 4680 cell production December 2026",
+        "tool": "web_search",
+        "hits": 6
+      },
+      {
+        "q": "site:basenor.com Tesla 4680 cell 2026",
+        "tool": "web_search",
+        "hits": 5
+      },
+      {
+        "q": "\"4680\" Tesla (cathode OR \"dry electrode\" OR \"cell production\" OR \"Giga Texas\") after:2026-12-04",
+        "tool": "web_search",
+        "hits": 8
+      }
+    ],
+    "fetched": [
+      {
+        "url": "https://www.bloomberg.com/news/articles/2026-12-07/tesla-s-battery-production-chief-exits-amid-push-to-boost-output",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://www.ttnews.com/articles/tesla-battery-chief-exits",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://electrek.co/2026/12/08/tesla-4680-battery-chief-bonne-eggleston-leaves/",
+        "kept": false,
+        "reason": "Tier-2 corroboration of the Bloomberg exit; not a second story and not the filed source"
+      },
+      {
+        "url": "https://www.automotiveworld.com/news/teslas-4680-battery-production-chief-leaves-the-company/",
+        "kept": false,
+        "reason": "States a team dissolution and scrap-rate claim that Bloomberg does not support"
+      },
+      {
+        "url": "https://eletric-vehicles.com/tesla/tesla-folds-4680-battery-unit-into-manufacturing-engineering-teams-report/",
+        "kept": false,
+        "reason": "Unconfirmed and conflicting reorg accounts; not filed as a separate change"
+      },
+      {
+        "url": "https://www.learnmyev.com/post/tesla-4680-battery-chief-bonne-eggleston-leaves",
+        "kept": false,
+        "reason": "Secondary recap of the same Bloomberg exit"
+      },
+      {
+        "url": "https://evxl.co/2026/12/08/tesla-4680-battery-chief-bonne-eggleston-leaves/",
+        "kept": false,
+        "reason": "Same Bloomberg exit, no new output number"
+      },
+      {
+        "url": "https://www.sec.gov/Archives/edgar/data/63296/000006329626000158/matw-20261209.htm",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://teslanorth.com/2026/12/10/tesla-matthews-dry-battery-settlement/",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://www.basenor.com/blogs/news/tesla-settles-dry-electrode-battery-lawsuit-with-matthews-international",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://www.skyisgood.com/tesla-dry-electrode-4680-competitors/",
+        "kept": false,
+        "reason": "Roundup used only to locate the Matthews 8-K; no new yield"
+      },
+      {
+        "url": "https://teslanorth.com/2026/12/10/tesla-giga-berlin-north-hall-permit/",
+        "kept": false,
+        "reason": "Vehicle-hall site prep, not a new cell line or output figure"
+      },
+      {
+        "url": "https://teslhub.com/en/giga-berlino-permesso-capannone-nord/",
+        "kept": false,
+        "reason": "Same north-hall site-prep filing"
+      },
+      {
+        "url": "https://lfu.brandenburg.de/lfu/de/aktuelles/oeffentliche-bekanntmachungen/detail/~09-12-2026-ost-g-30-2026-140-wesentliche-aenderung-einer-anlage-fuer-den-bau-und-die-montage-von-e",
+        "kept": false,
+        "reason": "Official notice is ground clearing only; 50-to-100 GWh is the October 2024 project envelope"
+      },
+      {
+        "url": "https://theroboticsmedia.com/article/tesla-giga-berlin-18-gwh-4680-cell-giga-challenge-july-2026",
+        "kept": false,
+        "reason": "July 6, 2026 plan; December 12 date is a CMS stamp, not new output"
+      }
+    ],
+    "considered": [
+      {
+        "title": "4680 chief Eggleston left with no new output figure",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-07/tesla-s-battery-production-chief-exits-amid-push-to-boost-output",
+        "decision": "file",
+        "reason": "December 7 Bloomberg report of the 4680 manufacturing VP leaving, with no successor and no new output"
+      },
+      {
+        "title": "Matthews dry-electrode settlement is a paid license, not a ramp",
+        "url": "https://www.sec.gov/Archives/edgar/data/63296/000006329626000158/matw-20261209.htm",
+        "decision": "file",
+        "reason": "December 9 SEC 8-K ends the DBE case without a yield or GWh figure"
+      },
+      {
+        "title": "Tesla folds 4680 team into manufacturing, no successor",
+        "url": "https://eletric-vehicles.com/tesla/tesla-folds-4680-battery-unit-into-manufacturing-engineering-teams-report/",
+        "decision": "skip",
+        "reason": "Jipian Lab says the team was abolished; Grace Kay says Scott Kohn now leads under Moravy. Bloomberg does not confirm either, so it stays context on the exit"
+      },
+      {
+        "title": "Tesla files to prep Giga Berlin for a second production hall",
+        "url": "https://teslanorth.com/2026/12/10/tesla-giga-berlin-north-hall-permit/",
+        "decision": "skip",
+        "reason": "December 10 review is vegetation clearing for a vehicle hall, not cell construction. The 50-to-100 GWh line is the overall project already assessed on October 15, 2024, with commissioning aimed at January 2029. Not a new 4680 output or an approval to finish cells in Berlin"
+      },
+      {
+        "title": "Tesla doubles Giga Berlin 4680 cell target to 18 GWh",
+        "url": "https://theroboticsmedia.com/article/tesla-giga-berlin-18-gwh-4680-cell-giga-challenge-july-2026",
+        "decision": "skip",
+        "reason": "July 6 story of the existing 18 GWh and mid-2027 plan. The December 12 label is an update stamp, not a new development"
+      },
+      {
+        "title": "Giga Texas orange-wrapped deliveries into the 4680 section",
+        "url": "https://www.basenor.com/blogs/news/giga-texas-runs-all-product-lines-as-4680-deliveries-arrive",
+        "decision": "skip",
+        "reason": "Published December 1, before the December 5 window, and the footage does not identify the equipment or a cell count"
+      },
+      {
+        "title": "Tesla confirms dry cathode process solved",
+        "url": "https://www.teslarati.com/tesla-confirms-finally-solved-4680-battery-dry-cathode-process/",
+        "decision": "skip",
+        "reason": "January 30, 2026 disclosure, outside the window and already the basis for the Austin dry-electrode status"
+      },
+      {
+        "title": "Giga Texas 4680 expansion to become North America's largest cell plant",
+        "url": "https://teslanorth.com/2026/11/10/tesla-giga-texas-4680-largest-cell-plant",
+        "decision": "skip",
+        "reason": "November 10 hiring post already in seenUrls; not a new output figure this week"
+      },
+      {
+        "title": "Tesla 4680 production reaches an estimated 50 GWh run rate",
+        "url": "https://tesorb.com/tesla-4680-battery-cell-manufacturing-promise/",
+        "decision": "skip",
+        "reason": "September 25 roundup. Its Nevada 4680 line and above-90 percent yield contradict Tesla's own Q3 table, which lists Nevada as LFP and Texas as the only 4680 line in production"
+      }
+    ],
+    "metricCandidates": [
+      {
+        "series": "battery4680",
+        "count": 40,
+        "decision": "reject",
+        "reason": "Unchanged Texas installed capacity of more than 40 GWh from the Q3 2026 table. Not a new run rate and not cells produced."
+      },
+      {
+        "series": "battery4680",
+        "count": 100,
+        "decision": "reject",
+        "reason": "Brandenburg's December 8 notice restates the October 15, 2024 overall project envelope of 50 to 100 GWh. This week's application is site clearing only."
+      },
+      {
+        "series": "battery4680",
+        "count": 18,
+        "decision": "reject",
+        "reason": "Berlin's 18 GWh and first-half-2027 cell start is a prior plan. No new output was disclosed this week."
+      }
+    ]
+  }
+}

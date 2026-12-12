@@ -1,0 +1,189 @@
+{
+  "categoryKey": "fsdv15",
+  "date": "2026-12-12",
+  "filed": 3,
+  "skipReason": null,
+  "status": "ok",
+  "searchLog": {
+    "queries": [
+      {
+        "q": "Tesla FSD v15 software update December 2026",
+        "tool": "web_search",
+        "hits": 10
+      },
+      {
+        "q": "FSD v15 OR \"v15.0\" OR \"2026.38\" OR \"2026.44\" site:notateslaapp.com",
+        "tool": "web_search",
+        "hits": 8
+      },
+      {
+        "q": "Tesla FSD billion miles December 2026 site:teslanorth.com OR site:teslarati.com OR site:notateslaapp.com",
+        "tool": "web_search",
+        "hits": 6
+      },
+      {
+        "q": "Tesla HW3 FSD Lite OR \"v14.3\" OR \"v15.0.3\" December 2026",
+        "tool": "web_search",
+        "hits": 6
+      },
+      {
+        "q": "FSD \"v15.0.3\" OR \"2026.38.6.13\" OR \"v15.1\" site:notateslaapp.com OR site:teslaoracle.com OR site:teslarati.com",
+        "tool": "web_search",
+        "hits": 8
+      },
+      {
+        "q": "Tesla 2026 Holiday Update FSD v15 site:teslarati.com OR site:teslanorth.com OR site:notateslaapp.com",
+        "tool": "web_search",
+        "hits": 5
+      }
+    ],
+    "fetched": [
+      {
+        "url": "https://www.notateslaapp.com/news/5156/tesla-announces-2026-holiday-update-fsd-v15-grok-on-intel-car-decals-more",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://www.notateslaapp.com/news/5166/tesla-starts-rolling-out-fsd-v151-to-employees-adds-support-for-other-models",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://www.teslarati.com/tesla-fsd-v15-t-bone-intersection-crash-safety/",
+        "kept": false,
+        "reason": "Single dashcam save plus reply anecdotes; EU vote belongs to fsd. Wide-rollout claim is filed from the Teslarati rollout piece instead."
+      },
+      {
+        "url": "https://teslanorth.com/2026/12/10/tesla-2026-passport-recharged-free-supercharging/",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://theelectricviking.com/tesla-starts-broad-us-release-fsd-v15-new-live-reality-view/",
+        "kept": false,
+        "reason": "Fetch failed. Headline 'broad release' conflicts with tier-1 limited-penetration reporting and was not used."
+      },
+      {
+        "url": "https://www.teslaoracle.com/2026/12/03/tesla-begins-the-rollout-of-fsd-v15-0-2-official-release-notes-first-impressions/",
+        "kept": false,
+        "reason": "3 December v15.0.2 story already filed last week; fetch returned site chrome rather than the article."
+      },
+      {
+        "url": "https://www.notateslaapp.com/software-updates/version/2026.38.6.13/release-notes",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://superchargeddaily.com/updates.html",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://www.notateslaapp.com/news/5175/teslas-2026-passport-is-like-spotify-wrapped-for-your-car-video",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://www.teslaoracle.com/2026/12/08/tesla-starts-the-rollout-of-fsd-v15-0-3-2026-38-6-13-its-still-a-limited-release/",
+        "kept": false,
+        "reason": "Fetch returned site navigation, not the article body. Limited-release fact is taken from TeslaNorth and the release notes."
+      },
+      {
+        "url": "https://teslanorth.com/2026/12/07/tesla-fsd-v15-0-3-reaches-early-testers-as-owners-wait-for-wider-rollout/",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://www.teslarati.com/tesla-full-self-driving-v15-reality-view-begins-wide-u-s-rollout/",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://teslanorth.com/2026/12/08/tesla-unveils-its-2026-holiday-update-fsd-v15-and-big-grok-upgrades/",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://www.notateslaapp.com/news/5169/teslas-2026-holiday-update-additional-features-tesla-didnt-mention",
+        "kept": true,
+        "reason": null
+      }
+    ],
+    "considered": [
+      {
+        "title": "FSD v15.0.3 repeats v15.0.2's notes and is still a New Model Y wave",
+        "url": "https://www.notateslaapp.com/software-updates/version/2026.38.6.13/release-notes",
+        "decision": "file",
+        "reason": "New 7 December point release in the window. Same notes, HW4 New Model Y only, tracker sample is not a wide release."
+      },
+      {
+        "title": "Holiday Update has not shipped v15 to owners; v15.1 is an employee build",
+        "url": "https://www.notateslaapp.com/news/5166/tesla-starts-rolling-out-fsd-v151-to-employees-adds-support-for-other-models",
+        "decision": "file",
+        "reason": "9 December employee v15.1 on Model 3 and Cybertruck. Customer holiday wide release still not out by 12 December."
+      },
+      {
+        "title": "Tesla's 2026 recap says 11 billion supervised FSD miles, not a new cumulative record",
+        "url": "https://www.notateslaapp.com/news/5175/teslas-2026-passport-is-like-spotify-wrapped-for-your-car-video",
+        "decision": "file",
+        "reason": "Official 2026 supervised-mile total. Distinct from the 18 billion cumulative counter already filed in November."
+      },
+      {
+        "title": "Musk reveals HW3 bug that crippled performance",
+        "url": "https://www.notateslaapp.com/news/5139/musk-reveals-hw3-bug-that-crippled-performance-whats-next-for-hw3-fsd-owners",
+        "decision": "skip",
+        "reason": "seenUrl and last week's keyChange. No new HW3 software build this week."
+      },
+      {
+        "title": "FSD v15.0.2 release notes in 2026.38.6.12",
+        "url": "https://www.frunklab.com/news/tesla-fsd-15-0-2-update-2026-38-6-12",
+        "decision": "skip",
+        "reason": "3 December, before the window, and already filed as last week's v15.0.2 keyChange."
+      },
+      {
+        "title": "Watch Tesla FSD v15 dodge a T-bone crash",
+        "url": "https://www.teslarati.com/tesla-fsd-v15-t-bone-intersection-crash-safety/",
+        "decision": "skip",
+        "reason": "One owner clip is not a version or miles milestone. EU 15 December vote belongs to fsd."
+      },
+      {
+        "title": "Tesla announces FSD Supervised for four South American countries",
+        "url": "https://www.notateslaapp.com/news/5179/tesla-announces-its-launching-fsd-in-four-south-american-countries",
+        "decision": "skip",
+        "reason": "Country launch. Owned by fsd, not fsdv15."
+      },
+      {
+        "title": "Tesla starts testing FSD v14 with employees in Latin America",
+        "url": "https://teslanorth.com/2026/12/10/tesla-fsd-v14-employees-latin-america/",
+        "decision": "skip",
+        "reason": "Country rollout of existing v14, not a new v15 or Lite changelog. Owned by fsd."
+      },
+      {
+        "title": "Tesla Robotaxi counter passes 12 million estimated miles",
+        "url": "https://teslanorth.com/2026/12/10/teslas-robotaxi-counter-passes-12-million-estimated-miles/",
+        "decision": "skip",
+        "reason": "Robotaxi ops miles belong to cybercab, not supervised FSD software."
+      },
+      {
+        "title": "FSD live counter passes 18 billion supervised miles",
+        "url": "https://teslanorth.com/2026/11/24/tesla-fsds-live-counter-passes-18-billion-supervised-miles/",
+        "decision": "skip",
+        "reason": "seenUrl from 24 November. No newer cumulative counter crossing found this week."
+      }
+    ],
+    "metricCandidates": [
+      {
+        "series": "fsdV15FleetShare",
+        "count": 8,
+        "decision": "reject",
+        "reason": "Not a Tesla App labels 2026.38.6.13 as 8% and 983 cars. Supercharged Daily on 12 December says that is 8% of a 12,263-car TeslaFi sample, not the Tesla fleet. Teslascope's separate sample was 388 cars, 10.8% of 3,586. Not filed as a fleet metric."
+      },
+      {
+        "series": "fsdSupervisedMiles",
+        "count": 11000000000,
+        "decision": "reject",
+        "reason": "Calendar-2026 supervised miles from the Passport recap. The live cumulative counter was already above 18 billion on 24 November 2026. Filing 11 billion as metricUpdate would look like a cumulative drop. Narrative only; category metrics list is empty."
+      }
+    ]
+  }
+}

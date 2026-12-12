@@ -1,0 +1,138 @@
+{
+  "categoryKey": "aiChip",
+  "date": "2026-12-12",
+  "filed": 1,
+  "skipReason": null,
+  "status": "ok",
+  "searchLog": {
+    "queries": [
+      {
+        "q": "Tesla AI5 OR AI6 OR AI4.5 OR Dojo chip Samsung TSMC December 2026",
+        "tool": "web_search",
+        "hits": 10
+      },
+      {
+        "q": "Tesla AI5 AI6 tape-out OR yield OR \"2nm\" OR Dojo site:teslarati.com OR site:teslanorth.com OR site:teslaoracle.com",
+        "tool": "web_search",
+        "hits": 8
+      },
+      {
+        "q": "\"Tesla\" (\"AI5\" OR \"AI6\" OR \"AI4.5\" OR \"Dojo 3\") (chip OR foundry) after:2026-12-04",
+        "tool": "web_search",
+        "hits": 8
+      },
+      {
+        "q": "Tesla Samsung Taylor AI chip OR \"AI5\" production December 2026",
+        "tool": "web_search",
+        "hits": 8
+      },
+      {
+        "q": "Synopsys earnings Tesla \"system-on-chip\" OR \"test chip\" December 8 2026",
+        "tool": "web_search",
+        "hits": 6
+      },
+      {
+        "q": "Tesla AI5 OR AI6 OR \"Dojo 3\" OR \"AI4\" chip (Samsung OR TSMC OR yield OR tape-out) December 2026 -AI4.5",
+        "tool": "web_search",
+        "hits": 6
+      }
+    ],
+    "fetched": [
+      {
+        "url": "https://teslanorth.com/2026/12/09/spacex-starlink-custom-chips-synopsys",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://www.fool.com/earnings/call-transcripts/2026/12/09/synopsys-snps-q4-2026-earnings-call-transcript/",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://news.alphastreet.com/synopsys-inc-snps-q4-2026-earnings-call-transcript/",
+        "kept": false,
+        "reason": "same Dec. 8 call; corroborates the quote, not a second development"
+      },
+      {
+        "url": "https://www.notateslaapp.com/news/5154/tesla-weighs-intel-as-a-backup-for-ai-chip-production-if-terafab-runs-late",
+        "kept": false,
+        "reason": "Dec. 8 recap of pre-window Information report; no announced foundry deal"
+      },
+      {
+        "url": "https://teslanorth.com/2026/12/11/tesla-terafab-samsung-taylor-chip-hiring/",
+        "kept": false,
+        "reason": "Terafab hiring; Samsung 2027 schedule not shown to have changed"
+      },
+      {
+        "url": "https://www.tikr.com/blog/teslas-chip-fab-targets-a-first-test-chip-around-june-volume-production-still-waits-for-late-2028",
+        "kept": false,
+        "reason": "Terafab dates from Dec. 3, owned by terafab"
+      },
+      {
+        "url": "https://www.fool.com/investing/2026/12/11/elon-musk-is-saving-teslas-best-chip-for-optimus-heres-the-supplier-that-wins/",
+        "kept": false,
+        "reason": "investor recap of known AI5-to-Optimus priority"
+      },
+      {
+        "url": "https://shattered.io/musk-tesla-ai5-chip-optimus-first-tsmc-volume-q2-2027-dec-11/",
+        "kept": false,
+        "reason": "page body did not load; snippet is a Dec. 3 meeting recap"
+      },
+      {
+        "url": "https://www.electronicsweekly.com/news/business/terafab-hitch-sends-tesla-to-intel-for-foundry-talks-2026-12/",
+        "kept": false,
+        "reason": "Dec. 3, before the window"
+      },
+      {
+        "url": "https://dailysynapse.com/news/tesla-completes-artificial-intelligence-5-chip-revives-dojo-3-intel-packaging/",
+        "kept": false,
+        "reason": "Jan. 21, 2026 story republished; not a December development"
+      }
+    ],
+    "considered": [
+      {
+        "title": "Synopsys says Tesla reached an unnamed final SoC milestone, with no production change",
+        "url": "https://teslanorth.com/2026/12/09/spacex-starlink-custom-chips-synopsys",
+        "decision": "file",
+        "reason": "Dec. 8 earnings-call disclosure in the window; chip design, not Starlink"
+      },
+      {
+        "title": "Tesla weighs Intel as a backup for AI chip production if Terafab runs late",
+        "url": "https://www.notateslaapp.com/news/5154/tesla-weighs-intel-as-a-backup-for-ai-chip-production-if-terafab-runs-late",
+        "decision": "skip",
+        "reason": "Republishes The Information talks that broke Dec. 2-3; talks still preliminary and the fab delay is terafab"
+      },
+      {
+        "title": "Tesla is recruiting Samsung chip talent for Terafab",
+        "url": "https://teslanorth.com/2026/12/11/tesla-terafab-samsung-taylor-chip-hiring",
+        "decision": "skip",
+        "reason": "Terafab staffing. Report did not establish a Samsung AI5/AI6 schedule change"
+      },
+      {
+        "title": "Tesla chip fab targets a first test chip around June",
+        "url": "https://www.tikr.com/blog/teslas-chip-fab-targets-a-first-test-chip-around-june-volume-production-still-waits-for-late-2028",
+        "decision": "skip",
+        "reason": "Dec. 12 recap of the Dec. 3 Terafab timeline; construction and site dates belong to terafab"
+      },
+      {
+        "title": "Elon Musk is saving Tesla's best chip for Optimus",
+        "url": "https://www.fool.com/investing/2026/12/11/elon-musk-is-saving-teslas-best-chip-for-optimus-heres-the-supplier-that-wins/",
+        "decision": "skip",
+        "reason": "No new tape-out, yield, or foundry fact; restates AI5 to Optimus first"
+      },
+      {
+        "title": "Tesla reportedly kills AI4.5 chip",
+        "url": "https://electrek.co/2026/12/03/tesla-ai4-5-chip-cancelled-no-next-car-computer/",
+        "decision": "skip",
+        "reason": "Dec. 3 and already filed last week via the TeslaNorth AI4.5 report"
+      },
+      {
+        "title": "Tesla completes AI5 chip and revives Dojo 3 with Intel packaging",
+        "url": "https://dailysynapse.com/news/tesla-completes-artificial-intelligence-5-chip-revives-dojo-3-intel-packaging/",
+        "decision": "skip",
+        "reason": "Stale January 2026 TechPowerUp recap, not a new December event"
+      }
+    ],
+    "metricCandidates": []
+  }
+}

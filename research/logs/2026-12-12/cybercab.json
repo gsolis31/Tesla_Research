@@ -1,0 +1,341 @@
+{
+  "categoryKey": "cybercab",
+  "date": "2026-12-12",
+  "filed": 6,
+  "skipReason": null,
+  "status": "ok",
+  "searchLog": {
+    "queries": [
+      {
+        "q": "Tesla Cybercab OR robotaxi December 2026 site:teslanorth.com",
+        "tool": "web_search",
+        "hits": 8
+      },
+      {
+        "q": "Tesla Cybercab OR robotaxi December 2026 site:teslarati.com",
+        "tool": "web_search",
+        "hits": 8
+      },
+      {
+        "q": "Tesla Miami Cybercab December 10 2026 robotaxi launch",
+        "tool": "web_search",
+        "hits": 8
+      },
+      {
+        "q": "Tesla robotaxi Texas registry OR Austin fleet OR Cybercab production December 2026",
+        "tool": "web_search",
+        "hits": 8
+      },
+      {
+        "q": "Tesla Cybercab robotaxi December 2026 site:teslaoracle.com OR site:notateslaapp.com OR site:robotaxitracker.com",
+        "tool": "web_search",
+        "hits": 8
+      },
+      {
+        "q": "Tesla robotaxi highway Austin OR Dallas OR Houston Cybercab week of December 7 2026",
+        "tool": "web_search",
+        "hits": 6
+      }
+    ],
+    "fetched": [
+      {
+        "url": "https://teslanorth.com/2026/12/10/tesla-confirms-5-cybercab-rides-across-its-miami-service-area",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://teslanorth.com/2026/12/10/tesla-cybercab-miami-rides-start-time",
+        "kept": false,
+        "reason": "same Miami opening as the $5 fare article"
+      },
+      {
+        "url": "https://teslanorth.com/2026/12/11/tesla-cybercab-giga-texas-december-11-footage",
+        "kept": false,
+        "reason": "drone footage of hundreds of cars with no production rate or shipment count"
+      },
+      {
+        "url": "https://teslanorth.com/2026/12/11/robotaxi-app-26-12-0-code-points-to-cybercab-wi-fi",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://teslanorth.com/2026/12/10/teslas-robotaxi-counter-passes-12-million-estimated-miles",
+        "kept": false,
+        "reason": "same estimated counter as last week's 10 million item; safety window still ends Oct 18"
+      },
+      {
+        "url": "https://teslanorth.com/2026/12/11/tesla-robotaxi-app-store-no-1-miami-cybercab",
+        "kept": false,
+        "reason": "App Store rank folded into the Miami launch; not a trip count"
+      },
+      {
+        "url": "https://teslarati.com/tesla-cybercab-deliveries-nearing-fine-print-says",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://teslarati.com/tesla-cybercabs-hidden-starlink-feature-is-coming-to-riders",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://www.notateslaapp.com/news/5177/tesla-launches-cybercab-rides-in-miami-for-just-5",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://www.notateslaapp.com/news/5148/tesla-doubles-miami-robotaxi-area-now-covers-miami-beach",
+        "kept": false,
+        "reason": "corroborates the Dec 7 map; TeslaNorth and Robotaxi Tracker are the citations"
+      },
+      {
+        "url": "https://www.nbcmiami.com/news/local/tesla-launches-cybercab-service-in-miami-with-5-rides/3899184",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://www.cbsnews.com/miami/news/tesla-cybercab-launch-miami-third-city-robotaxi-riders-county-officials-waymo",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://evxl.co/2026/12/12/tesla-texas-robotaxi-fleet-2295-record-337-cybercabs-one-day",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://cybercabtrackr.com/news/texas-cybercab-registrations-2090",
+        "kept": false,
+        "reason": "same Dec 11 roster total already taken from Robotaxi Tracker's Texas feed"
+      },
+      {
+        "url": "https://robotaxitracker.com/government",
+        "kept": false,
+        "reason": "page shell did not render; roster taken from the permits feed the page uses"
+      },
+      {
+        "url": "https://robotaxitracker.com/updates",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://robotaxitracker.com/permits/texas",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://evxl.co/2026/12/12/tesla-cybercab-buyers-app-prepare-for-delivery-no-date",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://www.teslaoracle.com/2026/12/12/cybercab-is-10-times-more-profitable-than-the-cybertruck-elon-musk-at-the-2026-tesla-shareholder-meeting",
+        "kept": false,
+        "reason": "shareholder-meeting recap already covered; Cybertruck production end is not this category"
+      },
+      {
+        "url": "https://robotaxitracker.com/news/tesla-robotaxi-expands-miami-to-miami-beach",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://eletric-vehicles.com/tesla/tesla-testing-driverless-robotaxi-on-austin-highways-days-after-musks-tease",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://teslanorth.com/2026/12/07/tesla-robotaxi-expands-to-miami-beach-ahead-of-cybercab-debut",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://teslarati.com/tesla-expands-driverless-cybercab-robotaxi-miami",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://cybercabtrackr.com/news/miami-cybercab-waits-busier-than-usual",
+        "kept": true,
+        "reason": null
+      }
+    ],
+    "considered": [
+      {
+        "title": "Miami Cybercab rides opened at $5, then day-two waits passed an hour",
+        "url": "https://teslanorth.com/2026/12/10/tesla-confirms-5-cybercab-rides-across-its-miami-service-area",
+        "decision": "file",
+        "reason": "Dec 10 teaser became an actual opening, with day-two waits still over an hour"
+      },
+      {
+        "title": "Miami Robotaxi map grew to about 125 square miles, still without terminal pickups",
+        "url": "https://teslanorth.com/2026/12/07/tesla-robotaxi-expands-to-miami-beach-ahead-of-cybercab-debut",
+        "decision": "file",
+        "reason": "new Dec 7 geofence, measured by the tracker, separate from the vehicle launch"
+      },
+      {
+        "title": "Texas roster hits 2,295, and the added 337 are all Cybercab authorizations",
+        "url": "https://robotaxitracker.com/permits/texas",
+        "decision": "file",
+        "reason": "roster moved from 1,958 to 2,295 on Dec 11; still authorizations"
+      },
+      {
+        "title": "Buyer paperwork shows a personal Cybercab still cannot join the robotaxi network",
+        "url": "https://teslarati.com/tesla-cybercab-deliveries-nearing-fine-print-says",
+        "decision": "file",
+        "reason": "new contract limits and no delivery date, beyond last week's handful-of-sales item"
+      },
+      {
+        "title": "Austin highway clip is the old two-mile I-35 stretch, not open highway service",
+        "url": "https://eletric-vehicles.com/tesla/tesla-testing-driverless-robotaxi-on-austin-highways-days-after-musks-tease",
+        "decision": "file",
+        "reason": "new video was walked back inside the same report; highways still not bookable"
+      },
+      {
+        "title": "Cybercab passenger Wi-Fi is in the app code, not in the car",
+        "url": "https://teslanorth.com/2026/12/11/robotaxi-app-26-12-0-code-points-to-cybercab-wi-fi",
+        "decision": "file",
+        "reason": "Musk post plus app strings, explicitly not shipped"
+      },
+      {
+        "title": "Robotaxi counter passes 12 million estimated miles",
+        "url": "https://teslanorth.com/2026/12/10/teslas-robotaxi-counter-passes-12-million-estimated-miles",
+        "decision": "skip",
+        "reason": "same pace estimate as the Dec 2 10 million item; audited window still ends Oct 18 at the prior figure"
+      },
+      {
+        "title": "Robotaxi app No. 1 on the U.S. Travel chart",
+        "url": "https://teslanorth.com/2026/12/11/tesla-robotaxi-app-store-no-1-miami-cybercab",
+        "decision": "skip",
+        "reason": "chart rank only; folded as a non-trip signal inside the Miami launch"
+      },
+      {
+        "title": "Giga Texas footage shows Cybercabs filling the lots",
+        "url": "https://teslanorth.com/2026/12/11/tesla-cybercab-giga-texas-december-11-footage",
+        "decision": "skip",
+        "reason": "no unique-car count, build rate, or delivery date"
+      },
+      {
+        "title": "Las Vegas and Arizona robotaxi soon",
+        "url": "https://www.notateslaapp.com/news/5149/tesla-to-launch-robotaxi-in-las-vegas-and-arizona-soon",
+        "decision": "skip",
+        "reason": "restates the Dec 3 shareholder list of next cities with no dates"
+      },
+      {
+        "title": "Cybercab ten times Cybertruck profit",
+        "url": "https://www.teslaoracle.com/2026/12/12/cybercab-is-10-times-more-profitable-than-the-cybertruck-elon-musk-at-the-2026-tesla-shareholder-meeting",
+        "decision": "skip",
+        "reason": "Dec 3 meeting recap; Cybertruck production decision is not Cybercab ops"
+      },
+      {
+        "title": "California airport CPUC vote",
+        "url": "https://teslarati.com/tesla-zoox-waymo-get-clear-path-for-robotaxi-airport-pickups-in-california-after-cpuc-vote",
+        "decision": "skip",
+        "reason": "seenUrl and already filed last week"
+      },
+      {
+        "title": "Basenor calls the 2,295 roster an Austin fleet",
+        "url": "https://www.basenor.com/blogs/news/tesla-austin-robotaxi-fleet-hits-2-295-with-335-cybercabs-added",
+        "decision": "skip",
+        "reason": "statewide authorization mislabeled as the Austin in-service fleet"
+      }
+    ],
+    "metricCandidates": [
+      {
+        "series": "robotaxiRegistered",
+        "count": 2295,
+        "decision": "file",
+        "reason": "Texas DMV roster changed from 1,958 to 2,295 on Dec 11; 1,561 Cybercab and 734 Model Y"
+      },
+      {
+        "series": "cityFleet",
+        "count": 523,
+        "decision": "file",
+        "reason": "Austin 30-day distinct sightings changed from 687 on Dec 5; 424 Cybercab and 99 Model Y"
+      },
+      {
+        "series": "cityFleet",
+        "count": 199,
+        "decision": "file",
+        "reason": "Dallas 30-day distinct sightings changed from 186; 98 Cybercab and 101 Model Y"
+      },
+      {
+        "series": "cityFleet",
+        "count": 118,
+        "decision": "file",
+        "reason": "Houston 30-day Model Y sighting floor changed from 76"
+      },
+      {
+        "series": "cityFleet",
+        "count": 56,
+        "decision": "file",
+        "reason": "Bay Area 30-day Model Y sighting floor is 56 versus the Oct 16 chart point of 721; logging floor, safety monitor still on"
+      },
+      {
+        "series": "cityFleet",
+        "count": 56,
+        "decision": "file",
+        "reason": "San Antonio 30-day Model Y sighting floor changed from 11 on Nov 14"
+      },
+      {
+        "series": "cityFleet",
+        "count": 17,
+        "decision": "file",
+        "reason": "Tampa 30-day Model Y sighting floor changed from 16 on Nov 14"
+      },
+      {
+        "series": "cityFleet",
+        "count": 230,
+        "decision": "file",
+        "reason": "Miami had no activeVehicles; 30-day floor is 213 Cybercab and 17 Model Y"
+      },
+      {
+        "series": "cityFleet",
+        "count": 5,
+        "decision": "file",
+        "reason": "Orlando had no activeVehicles; 30-day Model Y sighting floor is 5"
+      },
+      {
+        "series": "cityFleet",
+        "count": 35,
+        "decision": "reject",
+        "reason": "Fort Worth 30-day Model Y sighting floor is still 35, unchanged versus Nov 14"
+      },
+      {
+        "series": "cityFleet",
+        "count": 200,
+        "decision": "reject",
+        "reason": "Eric Earley's about 200 Miami Cybercabs is a launch-party Cybercab slice, not the city sighting floor and not exact"
+      },
+      {
+        "series": "cityFleet",
+        "count": 1097,
+        "decision": "reject",
+        "reason": "Tesla vehicle-info lists 1,097 Austin VINs; that is a region assignment of the roster, not a 30-day sighting floor"
+      },
+      {
+        "series": "robotaxiFleet",
+        "count": 2295,
+        "decision": "reject",
+        "reason": "Texas authorization total, not a network in-service count"
+      },
+      {
+        "series": "robotaxiFleet",
+        "count": 918,
+        "decision": "reject",
+        "reason": "Tracker matched_active_count is roster VINs with a recent community match, not a Tesla in-service total"
+      },
+      {
+        "series": "robotaxiFleet",
+        "count": 1252,
+        "decision": "reject",
+        "reason": "Sum of 30-day city sighting floors, not a company network-wide in-service total"
+      },
+      {
+        "series": "cybercab",
+        "count": 2172,
+        "decision": "reject",
+        "reason": "No new production or VIN-floor count this week; August VIN floor unchanged and Giga Texas footage has no rate"
+      }
+    ]
+  }
+}

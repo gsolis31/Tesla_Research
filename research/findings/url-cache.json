@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-12-05",
+  "lastUpdated": "2026-12-12",
   "urls": {
     "https://electrek.co/2026/07/06/tesla-cybercab-production-before-autonomy": {
       "originalUrl": "https://electrek.co/2026/07/06/tesla-cybercab-production-before-autonomy/",
@@ -1671,7 +1671,7 @@
     "https://altindex.com/ticker/tsla/job-posts": {
       "originalUrl": "https://altindex.com/ticker/tsla/job-posts",
       "firstSeen": "2026-09-16",
-      "lastSeen": "2026-11-07",
+      "lastSeen": "2026-12-12",
       "category": "Job Postings",
       "title": "Tesla LinkedIn US job index jumps to 7,000+ in mid-September \u2014 bulk driven by service/sales, not AI/robotics"
     },
@@ -3431,23 +3431,177 @@
       "lastSeen": "2026-12-05",
       "category": "Job Postings",
       "title": "Safety and data-collection hiring added a few cities, not a wave"
+    },
+    "https://teslanorth.com/2026/12/10/tesla-confirms-5-cybercab-rides-across-its-miami-service-area": {
+      "originalUrl": "https://teslanorth.com/2026/12/10/tesla-confirms-5-cybercab-rides-across-its-miami-service-area",
+      "firstSeen": "2026-12-12",
+      "lastSeen": "2026-12-12",
+      "category": "Cybercab Production",
+      "title": "Miami Cybercab rides opened at $5, then day-two waits passed an hour"
+    },
+    "https://teslanorth.com/2026/12/07/tesla-robotaxi-expands-to-miami-beach-ahead-of-cybercab-debut": {
+      "originalUrl": "https://teslanorth.com/2026/12/07/tesla-robotaxi-expands-to-miami-beach-ahead-of-cybercab-debut",
+      "firstSeen": "2026-12-12",
+      "lastSeen": "2026-12-12",
+      "category": "Cybercab Production",
+      "title": "Miami Robotaxi map grew to about 125 square miles, still without terminal pickups"
+    },
+    "https://robotaxitracker.com/permits/texas": {
+      "originalUrl": "https://robotaxitracker.com/permits/texas",
+      "firstSeen": "2026-12-12",
+      "lastSeen": "2026-12-12",
+      "category": "Cybercab Production",
+      "title": "Texas roster hits 2,295, and the added 337 are all Cybercab authorizations"
+    },
+    "https://teslarati.com/tesla-cybercab-deliveries-nearing-fine-print-says": {
+      "originalUrl": "https://teslarati.com/tesla-cybercab-deliveries-nearing-fine-print-says",
+      "firstSeen": "2026-12-12",
+      "lastSeen": "2026-12-12",
+      "category": "Cybercab Production",
+      "title": "Buyer paperwork shows a personal Cybercab still cannot join the robotaxi network"
+    },
+    "https://eletric-vehicles.com/tesla/tesla-testing-driverless-robotaxi-on-austin-highways-days-after-musks-tease": {
+      "originalUrl": "https://eletric-vehicles.com/tesla/tesla-testing-driverless-robotaxi-on-austin-highways-days-after-musks-tease",
+      "firstSeen": "2026-12-12",
+      "lastSeen": "2026-12-12",
+      "category": "Cybercab Production",
+      "title": "Austin highway clip is the old two-mile I-35 stretch, not open highway service"
+    },
+    "https://teslanorth.com/2026/12/11/robotaxi-app-26-12-0-code-points-to-cybercab-wi-fi": {
+      "originalUrl": "https://teslanorth.com/2026/12/11/robotaxi-app-26-12-0-code-points-to-cybercab-wi-fi",
+      "firstSeen": "2026-12-12",
+      "lastSeen": "2026-12-12",
+      "category": "Cybercab Production",
+      "title": "Cybercab passenger Wi-Fi is in the app code, not in the car"
+    },
+    "https://ec.europa.eu/transparency/comitology-register/screen/documents/120043/1/consult": {
+      "originalUrl": "https://ec.europa.eu/transparency/comitology-register/screen/documents/120043/1/consult",
+      "firstSeen": "2026-12-12",
+      "lastSeen": "2026-12-12",
+      "category": "FSD Country Approvals",
+      "title": "EU Draft on Tesla Assisted Driving Is Filed, Not Approved"
+    },
+    "https://teslanorth.com/2026/12/09/tesla-fsd-eu-vote-december-15-croatia": {
+      "originalUrl": "https://teslanorth.com/2026/12/09/tesla-fsd-eu-vote-december-15-croatia",
+      "firstSeen": "2026-12-12",
+      "lastSeen": "2026-12-12",
+      "category": "FSD Country Approvals",
+      "title": "Germany's 'Good Chance' Is Not a Yes Vote"
+    },
+    "https://reuters.com/business/autos-transportation/europeans-split-teslas-self-driving-tech-eu-vote-nears-2026-12-11": {
+      "originalUrl": "https://reuters.com/business/autos-transportation/europeans-split-teslas-self-driving-tech-eu-vote-nears-2026-12-11",
+      "firstSeen": "2026-12-12",
+      "lastSeen": "2026-12-12",
+      "category": "FSD Country Approvals",
+      "title": "European Support for FSD Is Only a Bare Majority, and Weakest Where It Already Runs"
+    },
+    "https://teslers.it/16106/fsd-svizzera-tesla-assisted-driving-richiesta-ustra": {
+      "originalUrl": "https://teslers.it/16106/fsd-svizzera-tesla-assisted-driving-richiesta-ustra",
+      "firstSeen": "2026-12-12",
+      "lastSeen": "2026-12-12",
+      "category": "FSD Country Approvals",
+      "title": "Switzerland Has an Application, Not an Approval"
+    },
+    "https://news.sbs.co.kr/english/article.do": {
+      "originalUrl": "https://news.sbs.co.kr/english/article.do?news_id=N1008882031",
+      "firstSeen": "2026-12-12",
+      "lastSeen": "2026-12-12",
+      "category": "FSD Country Approvals",
+      "title": "Korea Refiling Still Omits the U.S. FSD Investigation File"
+    },
+    "https://x.com/Tesla_LatAm/status/2131557887994740787": {
+      "originalUrl": "https://x.com/Tesla_LatAm/status/2131557887994740787",
+      "firstSeen": "2026-12-12",
+      "lastSeen": "2026-12-12",
+      "category": "FSD Country Approvals",
+      "title": "South America 'Soon' Is a Tesla Post, Not Four Approvals"
+    },
+    "https://www.notateslaapp.com/software-updates/version/2026.38.6.13/release-notes": {
+      "originalUrl": "https://www.notateslaapp.com/software-updates/version/2026.38.6.13/release-notes",
+      "firstSeen": "2026-12-12",
+      "lastSeen": "2026-12-12",
+      "category": "FSD v15 Software",
+      "title": "FSD v15.0.3 repeats v15.0.2's notes and is still a New Model Y wave"
+    },
+    "https://www.notateslaapp.com/news/5166/tesla-starts-rolling-out-fsd-v151-to-employees-adds-support-for-other-models": {
+      "originalUrl": "https://www.notateslaapp.com/news/5166/tesla-starts-rolling-out-fsd-v151-to-employees-adds-support-for-other-models",
+      "firstSeen": "2026-12-12",
+      "lastSeen": "2026-12-12",
+      "category": "FSD v15 Software",
+      "title": "Holiday Update has not shipped v15 to owners; v15.1 is an employee build"
+    },
+    "https://www.notateslaapp.com/news/5175/teslas-2026-passport-is-like-spotify-wrapped-for-your-car-video": {
+      "originalUrl": "https://www.notateslaapp.com/news/5175/teslas-2026-passport-is-like-spotify-wrapped-for-your-car-video",
+      "firstSeen": "2026-12-12",
+      "lastSeen": "2026-12-12",
+      "category": "FSD v15 Software",
+      "title": "Tesla's 2026 recap says 11 billion supervised FSD miles, not a new cumulative record"
+    },
+    "https://cnevpost.com/2026/12/08/tesla-china-retail-shanghai-plant-exports-nov-2026": {
+      "originalUrl": "https://cnevpost.com/2026/12/08/tesla-china-retail-shanghai-plant-exports-nov-2026",
+      "firstSeen": "2026-12-12",
+      "lastSeen": "2026-12-12",
+      "category": "Vehicle Production & Delivery",
+      "title": "China November retail falls 25% to 54,591, and exports now exceed domestic sales"
+    },
+    "https://cnevpost.com/2026/12/07/tesla-giga-shanghai-rolls-off-5-millionth-vehicle": {
+      "originalUrl": "https://cnevpost.com/2026/12/07/tesla-giga-shanghai-rolls-off-5-millionth-vehicle",
+      "firstSeen": "2026-12-12",
+      "lastSeen": "2026-12-12",
+      "category": "Vehicle Production & Delivery",
+      "title": "Giga Shanghai builds its 5 millionth vehicle, a Model Y L, without a higher run-rate"
+    },
+    "https://teslanorth.com/2026/12/11/tesla-canada-restores-full-5000-model-y-rwd-incentive": {
+      "originalUrl": "https://teslanorth.com/2026/12/11/tesla-canada-restores-full-5000-model-y-rwd-incentive",
+      "firstSeen": "2026-12-12",
+      "lastSeen": "2026-12-12",
+      "category": "Vehicle Production & Delivery",
+      "title": "Canada configurator restores the full $5,000 Model Y RWD rebate"
+    },
+    "https://teslanorth.com/2026/12/09/spacex-starlink-custom-chips-synopsys": {
+      "originalUrl": "https://teslanorth.com/2026/12/09/spacex-starlink-custom-chips-synopsys",
+      "firstSeen": "2026-12-12",
+      "lastSeen": "2026-12-12",
+      "category": "AI Chip Production",
+      "title": "Synopsys says Tesla reached an unnamed final SoC milestone, with no production change"
+    },
+    "https://www.bloomberg.com/news/articles/2026-12-07/tesla-s-battery-production-chief-exits-amid-push-to-boost-output": {
+      "originalUrl": "https://www.bloomberg.com/news/articles/2026-12-07/tesla-s-battery-production-chief-exits-amid-push-to-boost-output",
+      "firstSeen": "2026-12-12",
+      "lastSeen": "2026-12-12",
+      "category": "4680 Battery Cell Production",
+      "title": "4680 chief Eggleston left with no new output figure"
+    },
+    "https://www.sec.gov/Archives/edgar/data/63296/000006329626000158/matw-20261209.htm": {
+      "originalUrl": "https://www.sec.gov/Archives/edgar/data/63296/000006329626000158/matw-20261209.htm",
+      "firstSeen": "2026-12-12",
+      "lastSeen": "2026-12-12",
+      "category": "4680 Battery Cell Production",
+      "title": "Matthews dry-electrode settlement is a paid license, not a ramp"
+    },
+    "https://houstonchronicle.com/news/houston-texas/space/article/elon-musk-terafab-grimes-county-growth-22476919.php": {
+      "originalUrl": "https://houstonchronicle.com/news/houston-texas/space/article/elon-musk-terafab-grimes-county-growth-22476919.php",
+      "firstSeen": "2026-12-12",
+      "lastSeen": "2026-12-12",
+      "category": "Terafab In-House Chip Manufacturing",
+      "title": "Grimes County is already short on ambulances and fire radios as Terafab clears land"
     }
   },
   "stats": {
-    "totalUrls": 490,
+    "totalUrls": 512,
     "categoryCounts": {
       "Research": 9,
       "Optimus Production": 39,
-      "Cybercab Production": 89,
-      "FSD v15 Software": 52,
-      "Vehicle Production & Delivery": 87,
+      "Cybercab Production": 95,
+      "FSD v15 Software": 55,
+      "Vehicle Production & Delivery": 90,
       "unknown": 52,
-      "FSD Country Approvals": 52,
-      "4680 Battery Cell Production": 12,
+      "FSD Country Approvals": 58,
+      "4680 Battery Cell Production": 14,
       "Terafab Manufacturing": 4,
-      "AI Chip Production": 24,
+      "AI Chip Production": 25,
       "Job Postings": 32,
-      "Terafab In-House Chip Manufacturing": 38
+      "Terafab In-House Chip Manufacturing": 39
     }
   }
 }

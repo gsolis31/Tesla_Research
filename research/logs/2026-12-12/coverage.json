@@ -1,0 +1,181 @@
+{
+  "date": "2026-12-12",
+  "weekOf": "2026-12-07",
+  "dateFrom": "2026-12-05",
+  "dateTo": "2026-12-12",
+  "candidates": [
+    {
+      "title": "Tesla expands driverless Cybercab Robotaxi rides to Miami",
+      "url": "https://www.teslarati.com/tesla-expands-driverless-cybercab-robotaxi-miami/",
+      "date": "2026-12-10",
+      "likelyCategory": "cybercab",
+      "whyItMightMatter": "First Cybercab city outside Texas, flat $5 fares, and a same-day claim of 12 million unsupervised miles"
+    },
+    {
+      "title": "Tesla Cybercab deliveries are nearing, here's what the fine print says",
+      "url": "https://www.teslarati.com/tesla-cybercab-deliveries-nearing-fine-print-says/",
+      "date": "2026-12-11",
+      "likelyCategory": "cybercab",
+      "whyItMightMatter": "Buyer paperwork blocks resale, requires the owner aboard, bars robotaxi use, and lets Tesla repurchase at its own price"
+    },
+    {
+      "title": "Tesla Full Self-Driving v15 with Reality View begins wide U.S. rollout",
+      "url": "https://www.teslarati.com/tesla-full-self-driving-v15-reality-view-begins-wide-u-s-rollout/",
+      "date": "2026-12-09",
+      "likelyCategory": "fsdv15",
+      "whyItMightMatter": "v15.0.3 is leaving early access for AI4 Model Y only; Model 3 and Cybertruck are still later and penetration is thin"
+    },
+    {
+      "title": "Tesla's 2026 Holiday Update bundles FSD v15, Grok for older Model 3/Y",
+      "url": "https://electrek.co/2026/12/08/tesla-2026-holiday-update-fsd-v15-grok-intel/",
+      "date": "2026-12-08",
+      "likelyCategory": "fsdv15",
+      "whyItMightMatter": "Holiday package is the wide v15 release and adds Grok to Intel Model 3/Y; the 25x claim has no baseline and HW3 is excluded"
+    },
+    {
+      "title": "Elon Musk debunks Tesla-SpaceX merger rumors: 'Fake news'",
+      "url": "https://www.teslarati.com/elon-musk-debunks-tesla-spacex-merger-rumors-fake-news/",
+      "date": "2026-12-12",
+      "likelyCategory": "unknown",
+      "whyItMightMatter": "Special committees ended the Tesla-SpaceX deal on Dec. 7 over valuation; Musk called a reported 15% Tesla premium fake"
+    },
+    {
+      "title": "Tesla gets a big win regarding 2.2 million vehicle sudden acceleration recall petition",
+      "url": "https://www.teslarati.com/tesla-big-win-sudden-acceleration-recall-nhtsa/",
+      "date": "2026-12-05",
+      "likelyCategory": "unknown",
+      "whyItMightMatter": "NHTSA denied DP23002, blaming pedal error rather than a defect in about 2.2 million 2013-2023 cars"
+    },
+    {
+      "title": "Tesla Is Recruiting Samsung Chip Talent for Terafab: Report",
+      "url": "https://teslanorth.com/2026/12/11/tesla-terafab-samsung-taylor-chip-hiring/",
+      "date": "2026-12-11",
+      "likelyCategory": "terafab",
+      "whyItMightMatter": "Maeil says Tesla is recruiting Samsung Taylor engineers for Terafab; Samsung has not confirmed a 2027 delay"
+    },
+    {
+      "title": "Tesla Starts $5 Cybercab Rides in Miami as a Federal Audit Stays Open and Miami-Dade Wants a Say",
+      "url": "https://theautowire.com/2026/12/12/tesla-cybercab-miami-5-rides-nhtsa-audit-miami-dade-preemption/",
+      "date": "2026-12-12",
+      "likelyCategory": "cybercab",
+      "whyItMightMatter": "Paid no-controls rides started while AQ26002 is still open, and Florida law blocks Miami-Dade from regulating them"
+    },
+    {
+      "title": "Tesla caught running janky Cybercab test with dolls on milk crates",
+      "url": "https://electrek.co/2026/12/11/tesla-cybercab-janky-test-dolls-milk-crates/",
+      "date": "2026-12-11",
+      "likelyCategory": "cybercab",
+      "whyItMightMatter": "Unconfirmed Phoenix roadside child-detection setup while paid Cybercab rides and private sales are already underway"
+    },
+    {
+      "title": "New Giga Texas Footage Shows Cybercabs Filling Tesla's Lots",
+      "url": "https://teslanorth.com/2026/12/11/tesla-cybercab-giga-texas-december-11-footage/",
+      "date": "2026-12-11",
+      "likelyCategory": "cybercab",
+      "whyItMightMatter": "Drone footage shows hundreds of Cybercabs at Giga Texas, with no production rate or shipment count"
+    },
+    {
+      "title": "Watch Tesla FSD v15 dodge a T-bone crash from a red light runner",
+      "url": "https://www.teslarati.com/tesla-fsd-v15-t-bone-intersection-crash-safety/",
+      "date": "2026-12-11",
+      "likelyCategory": "fsdv15",
+      "whyItMightMatter": "The clip is anecdotal, but owners report v15.0.3 killing assistance and a German minister sees a chance before the Dec. 15 EU vote"
+    }
+  ],
+  "searchLog": {
+    "queries": [
+      {
+        "q": "Tesla December 5-12 2026 robotaxi Cybercab FSD Optimus AI5 4680 Terafab deliveries",
+        "tool": "web_search",
+        "hits": 10
+      },
+      {
+        "q": "site:teslarati.com Tesla December 2026",
+        "tool": "web_search",
+        "hits": 8
+      },
+      {
+        "q": "site:teslanorth.com Tesla Cybercab OR FSD OR Optimus OR 4680 OR Terafab December 2026",
+        "tool": "web_search",
+        "hits": 8
+      },
+      {
+        "q": "Tesla NHTSA OR NTSB Cybercab OR FSD OR Optimus December 2026",
+        "tool": "web_search",
+        "hits": 8
+      },
+      {
+        "q": "site:teslaoracle.com OR site:electrek.co Tesla news December 2026",
+        "tool": "web_search",
+        "hits": 8
+      },
+      {
+        "q": "Tesla Miami Cybercab December 10 2026 OR shareholder OR AI5 OR 4680 site:ir.tesla.com OR site:tesla.com December 2026",
+        "tool": "web_search",
+        "hits": 8
+      }
+    ],
+    "fetched": [
+      {
+        "url": "https://teslanorth.com/2026/12/10/tesla-cybercab-miami-rides-start-time/",
+        "kept": false
+      },
+      {
+        "url": "https://www.teslarati.com/tesla-full-self-driving-v15-reality-view-begins-wide-u-s-rollout/",
+        "kept": true
+      },
+      {
+        "url": "https://www.teslarati.com/tesla-cybercab-deliveries-nearing-fine-print-says/",
+        "kept": true
+      },
+      {
+        "url": "https://teslanorth.com/2026/12/11/tesla-cybercab-giga-texas-december-11-footage/",
+        "kept": true
+      },
+      {
+        "url": "https://teslanorth.com/2026/12/11/tesla-terafab-samsung-taylor-chip-hiring/",
+        "kept": true
+      },
+      {
+        "url": "https://www.teslarati.com/elon-musk-debunks-tesla-spacex-merger-rumors-fake-news/",
+        "kept": true
+      },
+      {
+        "url": "https://www.teslarati.com/tesla-big-win-sudden-acceleration-recall-nhtsa/",
+        "kept": true
+      },
+      {
+        "url": "https://electrek.co/2026/12/08/tesla-2026-holiday-update-fsd-v15-grok-intel/",
+        "kept": true
+      },
+      {
+        "url": "https://electrek.co/2026/12/11/tesla-cybercab-janky-test-dolls-milk-crates/",
+        "kept": true
+      },
+      {
+        "url": "https://teslanorth.com/2026/12/11/tesla-reality-view-how-it-works/",
+        "kept": false
+      },
+      {
+        "url": "https://www.yahoo.com/news/us/articles/tesla-starts-5-cybercab-rides-114500144.html",
+        "kept": false
+      },
+      {
+        "url": "https://www.teslarati.com/tesla-fsd-v15-t-bone-intersection-crash-safety/",
+        "kept": true
+      },
+      {
+        "url": "https://www.teslarati.com/tesla-expands-driverless-cybercab-robotaxi-rides-to-miami/",
+        "kept": false
+      },
+      {
+        "url": "https://roboticsprogress.com/companies/tesla",
+        "kept": false
+      },
+      {
+        "url": "https://www.teslarati.com/tesla-expands-driverless-cybercab-robotaxi-miami/",
+        "kept": true
+      }
+    ]
+  }
+}

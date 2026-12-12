@@ -1,0 +1,235 @@
+{
+  "categoryKey": "jobPostings",
+  "date": "2026-12-12",
+  "filed": 3,
+  "skipReason": null,
+  "status": "lint_error",
+  "searchLog": {
+    "queries": [
+      {
+        "q": "Tesla Optimus hiring job postings December 2026",
+        "tool": "web_search",
+        "hits": 8
+      },
+      {
+        "q": "Tesla AI robotics FSD job openings December 2026 robotaxi supervisor",
+        "tool": "web_search",
+        "hits": 8
+      },
+      {
+        "q": "site:robottraining.jobs Tesla Optimus hiring data December 2026",
+        "tool": "web_search",
+        "hits": 5
+      },
+      {
+        "q": "Tesla LinkedIn job postings count December 2026 AltIndex OR job posts",
+        "tool": "web_search",
+        "hits": 5
+      },
+      {
+        "q": "Tesla careers Optimus now hiring OR job posting after:2026-12-04",
+        "tool": "web_search",
+        "hits": 8
+      },
+      {
+        "q": "site:teslarati.com OR site:teslanorth.com OR site:notateslaapp.com Tesla hiring jobs Optimus December 2026",
+        "tool": "web_search",
+        "hits": 6
+      }
+    ],
+    "fetched": [
+      {
+        "url": "https://teslanorth.com/2026/12/09/tesla-robotaxi-night-shift-jobs-florida",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://fsdriving.com",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://fsdriving.com/data.json",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://altindex.com/ticker/tsla/job-posts",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://altindex.com/ticker/tsla",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://robottraining.jobs/research/tesla-optimus-hiring-data",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://www.autobound.ai/companies/tesla/hiring",
+        "kept": false,
+        "reason": "partial index led by trades and retail; 212% claim uncorroborated"
+      },
+      {
+        "url": "https://jobdataapi.com/hiring/tesla",
+        "kept": false,
+        "reason": "zero-new-in-30-days claim contradicted by this week's Tesla careers ads"
+      },
+      {
+        "url": "https://ml-jobs.com/usa/tesla",
+        "kept": false,
+        "reason": "stock of 53 US ML titles with no new-versus-old count"
+      },
+      {
+        "url": "https://divulgavagas.com.br/us-openings/tesla-robotics-manufacturing-engineer-optimus-general-assembly-production-launch-273983",
+        "kept": false,
+        "reason": "single aggregator listing, no Tesla careers URL"
+      },
+      {
+        "url": "https://divulgavagas.com.br/ai-training-job/tesla-robotaxi-fleet-support-supervisor-night-shift-1846751",
+        "kept": false,
+        "reason": "one Fremont night-supervisor copy, no new city or count"
+      },
+      {
+        "url": "https://www.autoguia.cl/noticias/2026/12/12/tesla-contrata-conductores-en-chile-para-entrenar-su-tecnologia-de-autos-autonomos.html",
+        "kept": false,
+        "reason": "one Chile operator seat; Tesla page blocked and post date not in this week's first-seen set"
+      },
+      {
+        "url": "https://www.beloud.com/news/152063058",
+        "kept": false,
+        "reason": "aggregator of the same Chile story"
+      },
+      {
+        "url": "https://teslanorth.com/2026/12/11/tesla-terafab-samsung-taylor-chip-hiring",
+        "kept": false,
+        "reason": "Terafab staffing story belongs to terafab"
+      },
+      {
+        "url": "https://ca.linkedin.com/jobs/view/robotics-cae-engineer-optimus-at-tesla-4496092730",
+        "kept": false,
+        "reason": "LinkedIn '1 week ago' is undated; continues already-seen Langley Optimus hiring"
+      },
+      {
+        "url": "https://www.notateslaapp.com/news/4013/tesla-begins-hiring-fsd-vehicle-operators-in-nine-new-countries",
+        "kept": false,
+        "reason": "seenUrl; April 2026 nine-country list, Chile not included"
+      }
+    ],
+    "considered": [
+      {
+        "title": "Robot-training listings at 195, still not an engineering ramp",
+        "url": "https://robottraining.jobs/research/tesla-optimus-hiring-data",
+        "decision": "file",
+        "reason": "same tracker as last week but the close moved from 189 on 4 December to 195 on 11 December"
+      },
+      {
+        "title": "New Robotaxi ads are night-shift copies, including Bellevue",
+        "url": "https://fsdriving.com",
+        "decision": "file",
+        "reason": "12 December careers pull: 52 supervisor ads in 48 cities versus 9 live markets, plus a new Bellevue night supervisor"
+      },
+      {
+        "title": "Tesla Is Hiring for Robotaxi Night Shifts Across Florida",
+        "url": "https://teslanorth.com/2026/12/09/tesla-robotaxi-night-shift-jobs-florida",
+        "decision": "file",
+        "reason": "tier-1 corroboration; tracker shows the new Florida rows are service-technician copies and West Palm Beach is not a new supervisor city"
+      },
+      {
+        "title": "LinkedIn postings at 8,465, not the 57.9% spike alert",
+        "url": "https://altindex.com/ticker/tsla/job-posts",
+        "decision": "file",
+        "reason": "tracked company-wide series moved from 8,185 on 10 October; the 57.9% alert does not match the level"
+      },
+      {
+        "title": "Tesla Is Recruiting Samsung Chip Talent for Terafab",
+        "url": "https://teslanorth.com/2026/12/11/tesla-terafab-samsung-taylor-chip-hiring",
+        "decision": "skip",
+        "reason": "Terafab recruiting belongs to terafab, not the AI/robotics job-count series"
+      },
+      {
+        "title": "Tesla contrata conductores en Chile para entrenar FSD",
+        "url": "https://www.autoguia.cl/noticias/2026/12/12/tesla-contrata-conductores-en-chile-para-entrenar-su-tecnologia-de-autos-autonomos.html",
+        "decision": "skip",
+        "reason": "one Las Condes safety-operator seat; Tesla careers page blocked and job 288422 was not in this week's first-seen set"
+      },
+      {
+        "title": "Robotics CAE Engineer, Optimus, Langley",
+        "url": "https://ca.linkedin.com/jobs/view/robotics-cae-engineer-optimus-at-tesla-4496092730",
+        "decision": "skip",
+        "reason": "a few Langley Optimus manufacturing reqs with only a '1 week ago' stamp; Langley robotics hiring already seen"
+      },
+      {
+        "title": "Is Tesla hiring? 1,033 open roles as of Dec 8, 2026",
+        "url": "https://www.autobound.ai/companies/tesla/hiring",
+        "decision": "skip",
+        "reason": "different and smaller index, led by skilled trades and retail, with an uncorroborated +212% claim"
+      },
+      {
+        "title": "Tesla hiring activity: 0 new posts in 30 days",
+        "url": "https://jobdataapi.com/hiring/tesla",
+        "decision": "skip",
+        "reason": "zero-new claim is false against Tesla careers ads first seen 5-12 December"
+      }
+    ],
+    "metricCandidates": [
+      {
+        "series": "jobPostings",
+        "count": 8465,
+        "decision": "file",
+        "reason": "AltIndex LinkedIn open-posting level on the 12 December fetch, the series last filed at 8,185 on 10 October"
+      },
+      {
+        "series": "jobPostings",
+        "count": 8399,
+        "decision": "reject",
+        "reason": "same-day search snippet of the AltIndex page before the fetch showed 8,465; not a second reading"
+      },
+      {
+        "series": "jobPostings",
+        "count": 58,
+        "decision": "reject",
+        "reason": "AltIndex 10 December alert of +57.9% in a couple of days is a percent, not a level, and does not match 8,465 versus 8,185"
+      },
+      {
+        "series": "jobPostings",
+        "count": 195,
+        "decision": "reject",
+        "reason": "RobotTraining robot-training subset, not the company-wide LinkedIn series; filed in the key change only"
+      },
+      {
+        "series": "jobPostings",
+        "count": 180,
+        "decision": "reject",
+        "reason": "FSDriving count of US Robotaxi-titled ads, not the company-wide LinkedIn series"
+      },
+      {
+        "series": "jobPostings",
+        "count": 52,
+        "decision": "reject",
+        "reason": "supervisor-ad count across cities, not a company-wide posting total"
+      },
+      {
+        "series": "jobPostings",
+        "count": 1740,
+        "decision": "reject",
+        "reason": "jobdataapi careers-site stock; its claim of zero new posts in 30 days is contradicted"
+      },
+      {
+        "series": "jobPostings",
+        "count": 1033,
+        "decision": "reject",
+        "reason": "Autobound partial index dominated by trades and retail, not the tracked LinkedIn series"
+      },
+      {
+        "series": "jobPostings",
+        "count": 53,
+        "decision": "reject",
+        "reason": "one ML board's US title stock on 10 December, with no baseline for roles added this week"
+      }
+    ]
+  }
+}

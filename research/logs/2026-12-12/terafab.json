@@ -1,0 +1,190 @@
+{
+  "categoryKey": "terafab",
+  "date": "2026-12-12",
+  "filed": 1,
+  "skipReason": null,
+  "status": "ok",
+  "searchLog": {
+    "queries": [
+      {
+        "q": "Terafab Grimes County December 2026 permit construction",
+        "tool": "web_search",
+        "hits": 8
+      },
+      {
+        "q": "Tesla Terafab SpaceX site:teslanorth.com OR site:teslarati.com December 2026",
+        "tool": "web_search",
+        "hits": 8
+      },
+      {
+        "q": "\"Terafab\" (concrete OR JETI OR \"fire marshal\" OR records OR water) 2026",
+        "tool": "web_search",
+        "hits": 8
+      },
+      {
+        "q": "Terafab North Campus Grimes \"December\" 2026 Tesla SpaceX fab",
+        "tool": "web_search",
+        "hits": 6
+      },
+      {
+        "q": "Terafab \"billion\" tax Grimes County December 2026 Chronicle",
+        "tool": "web_search",
+        "hits": 10
+      },
+      {
+        "q": "site:kbtx.com Terafab December 2026",
+        "tool": "web_search",
+        "hits": 10
+      }
+    ],
+    "fetched": [
+      {
+        "url": "https://houstonchronicle.com/news/houston-texas/space/article/terafab-texas-chip-factory-what-to-know-22476932.php",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://houstonchronicle.com/news/houston-texas/space/article/elon-musk-terafab-grimes-county-growth-22476919.php",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://houstonchronicle.com/news/houston-texas/space/article/spacex-terafab-texas-residents-22476927.php",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://teslanorth.com/2026/12/11/tesla-terafab-samsung-taylor-chip-hiring/",
+        "kept": false,
+        "reason": "Hiring and Samsung Taylor ramp belong to jobPostings and aiChip; postings do not show anyone moved"
+      },
+      {
+        "url": "https://teslanorth.com/2026/12/07/tesla-and-spacex-call-off-merger-talks/",
+        "kept": false,
+        "reason": "Merger filing explicitly did not change Terafab"
+      },
+      {
+        "url": "https://teslanorth.com/2026/12/06/spacex-skilled-trades-pay-shotwell-terafab/",
+        "kept": false,
+        "reason": "Shotwell wage anecdote with no pay figure and no construction milestone"
+      },
+      {
+        "url": "https://emsnow.com/tsmc-on-terafab-no-shortcuts-in-foundry-confirms-next-gen-lpu-project-amid-samsung-rivalry/",
+        "kept": false,
+        "reason": "April 2026 TSMC earnings recap, not a December development"
+      },
+      {
+        "url": "https://brighterfinance.com/blog/who-owns-terafab-tesla-or-spacex-and-what-do-the-filings-say",
+        "kept": false,
+        "reason": "YouTube recap of the June prospectus and the Dec. 7 merger; no new site fact"
+      },
+      {
+        "url": "https://aisecret.us/tesla-missing-from-terafabs-texas-filings/",
+        "kept": false,
+        "reason": "Paywalled brief restating that Texas filings name SpaceX"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Terafab",
+        "kept": false,
+        "reason": "Encyclopedia summary, not a dated news development"
+      },
+      {
+        "url": "https://texasdatacenter.org/facility/spacex-terafab-anderson/",
+        "kept": false,
+        "reason": "Dec. 11 edit restates June tax votes; concrete permit still pending as of Nov. 30"
+      },
+      {
+        "url": "https://kbtx.com/2026/12/08/hundreds-voice-opposition-proposed-226-billion-tsmc-project-brazos-county-town-hall/",
+        "kept": false,
+        "reason": "TSMC Brazos County town hall, not a Terafab permit or JETI action"
+      },
+      {
+        "url": "https://wisevoter.com/world/us/tx/2026/12/10/spacex-terafab-chip-plant-grimes-county",
+        "kept": false,
+        "reason": "Chronicle rewrite with an AI illustration, not independent reporting"
+      }
+    ],
+    "considered": [
+      {
+        "title": "Grimes County is already short on ambulances and fire radios as Terafab clears land",
+        "url": "https://houstonchronicle.com/news/houston-texas/space/article/elon-musk-terafab-grimes-county-growth-22476919.php",
+        "decision": "file",
+        "reason": "Dec. 10 original reporting on county capacity, buyouts, and the still-unpermitted site"
+      },
+      {
+        "title": "They built a quiet home in Texas. Now Musk's Terafab could put the world's largest building next door.",
+        "url": "https://houstonchronicle.com/news/houston-texas/space/article/spacex-terafab-texas-residents-22476927.php",
+        "decision": "file",
+        "reason": "Same-day neighbor reporting used inside the county-strain item, not a second event"
+      },
+      {
+        "title": "What to know about Terafab, Elon Musk's $17B chip project in Texas",
+        "url": "https://houstonchronicle.com/news/houston-texas/space/article/terafab-texas-chip-factory-what-to-know-22476932.php",
+        "decision": "file",
+        "reason": "Same-day explainer; tax-break and groundwater points folded into the one item"
+      },
+      {
+        "title": "Tesla Is Recruiting Samsung Chip Talent for Terafab: Report",
+        "url": "https://teslanorth.com/2026/12/11/tesla-terafab-samsung-taylor-chip-hiring/",
+        "decision": "skip",
+        "reason": "Talent recruiting is jobPostings; Samsung Taylor output is aiChip. No confirmed hires and no Samsung schedule change."
+      },
+      {
+        "title": "Tesla and SpaceX Call Off Merger Talks",
+        "url": "https://teslanorth.com/2026/12/07/tesla-and-spacex-call-off-merger-talks/",
+        "decision": "skip",
+        "reason": "Dec. 7 8-K ended merger talks and did not change Terafab"
+      },
+      {
+        "title": "Why SpaceX Pays Some Tradespeople More Than New Engineers",
+        "url": "https://teslanorth.com/2026/12/06/spacex-skilled-trades-pay-shotwell-terafab/",
+        "decision": "skip",
+        "reason": "Dec. 5 Shotwell remark names Terafab but gives no wage, headcount, or construction fact"
+      },
+      {
+        "title": "Hundreds voice opposition to proposed $22.6 billion TSMC project at Brazos County town hall",
+        "url": "https://kbtx.com/2026/12/08/hundreds-voice-opposition-proposed-226-billion-tsmc-project-brazos-county-town-hall/",
+        "decision": "skip",
+        "reason": "TSMC's Brazos JETI and town hall; Terafab is only context for why the region was recruited"
+      },
+      {
+        "title": "Terafab data center, Anderson, Texas: public records",
+        "url": "https://texasdatacenter.org/facility/spacex-terafab-anderson/",
+        "decision": "skip",
+        "reason": "Dec. 11 label 'local approvals done' is the June tax vote. Concrete air permit still pending on the Nov. 30 read; TCEQ site down since Dec. 1"
+      },
+      {
+        "title": "SpaceX Builds Terafab Chip Plant in Grimes County",
+        "url": "https://wisevoter.com/world/us/tx/2026/12/10/spacex-terafab-chip-plant-grimes-county",
+        "decision": "skip",
+        "reason": "Rewrites the Chronicle and uses an AI site illustration"
+      },
+      {
+        "title": "Tesla Missing From Terafab's Texas Filings",
+        "url": "https://aisecret.us/tesla-missing-from-terafabs-texas-filings/",
+        "decision": "skip",
+        "reason": "Paywalled; visible text only repeats that SpaceX is the named Texas filer"
+      },
+      {
+        "title": "Who owns Terafab, Tesla or SpaceX",
+        "url": "https://brighterfinance.com/blog/who-owns-terafab-tesla-or-spacex-and-what-do-the-filings-say",
+        "decision": "skip",
+        "reason": "Restates the May/June SpaceX prospectus and the already-known merger end"
+      },
+      {
+        "title": "TSMC on Terafab: No Shortcuts in Foundry",
+        "url": "https://emsnow.com/tsmc-on-terafab-no-shortcuts-in-foundry-confirms-next-gen-lpu-project-amid-samsung-rivalry/",
+        "decision": "skip",
+        "reason": "Published April 16, 2026; foundry commentary belongs to aiChip"
+      }
+    ],
+    "metricCandidates": [
+      {
+        "series": "terafabPermits",
+        "count": 0,
+        "decision": "reject",
+        "reason": "TexasDataCenter.org updated Dec. 11 with the label 'local approvals done.' That label is the June 3 tax vote. The same page says the concrete batch-plant air permit was still pending as of Nov. 30 and that TCEQ's site has been unavailable since Dec. 1. Not a permit grant and not a production count."
+      }
+    ]
+  }
+}

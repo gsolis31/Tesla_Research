@@ -1,0 +1,213 @@
+{
+  "categoryKey": "productionDelivery",
+  "date": "2026-12-12",
+  "filed": 3,
+  "skipReason": null,
+  "status": "ok",
+  "searchLog": {
+    "queries": [
+      {
+        "q": "Tesla Q4 2026 deliveries production estimate December 2026",
+        "tool": "web_search",
+        "hits": 8
+      },
+      {
+        "q": "Tesla China sales December 2026 CPCA insurance registrations",
+        "tool": "web_search",
+        "hits": 6
+      },
+      {
+        "q": "Tesla Europe registrations December 2026 UK Netherlands Sweden Norway",
+        "tool": "web_search",
+        "hits": 6
+      },
+      {
+        "q": "Tesla Semi OR Cybertruck OR Model Y price delivery December 2026 site:teslanorth.com OR site:teslarati.com",
+        "tool": "web_search",
+        "hits": 6
+      },
+      {
+        "q": "Tesla new market launch OR quarterly deliveries site:ir.tesla.com December 2026",
+        "tool": "web_search",
+        "hits": 5
+      },
+      {
+        "q": "Tesla Canada Korea Australia deliveries December 2026 Model 3 Model Y",
+        "tool": "web_search",
+        "hits": 6
+      }
+    ],
+    "fetched": [
+      {
+        "url": "https://cnevpost.com/2026/12/08/tesla-china-retail-shanghai-plant-exports-nov-2026",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://cnevpost.com/2026/12/09/automakers-nov-2026-shares-china-nev-exports",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://cnevpost.com/2026/12/07/tesla-giga-shanghai-rolls-off-5-millionth-vehicle",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://teslanorth.com/2026/12/11/tesla-canada-restores-full-5000-model-y-rwd-incentive",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://driveteslacanada.ca/news/tesla-china-november-2026-retail-exports",
+        "kept": false,
+        "reason": "same CPCA split as the CnEVPost article"
+      },
+      {
+        "url": "https://driveteslacanada.ca/news/giga-shanghai-5-millionth-vehicle",
+        "kept": false,
+        "reason": "corroborates the CnEVPost milestone"
+      },
+      {
+        "url": "https://cnevpost.com/2026/12/09/automakers-share-china-nev-market-nov-2026",
+        "kept": false,
+        "reason": "same 54,591 retail figure as the Tesla-specific CPCA story"
+      },
+      {
+        "url": "https://teslant.com/en/news/tesla-china-november-2026-wholesale-85729-first-annual-fall-2026-12",
+        "kept": false,
+        "reason": "Dec. 2 wholesale already filed; Dec. 8 update duplicates the CPCA split"
+      },
+      {
+        "url": "https://www.carsales.com.au/editorial/details/tesla-smashes-its-own-australian-sales-record-153712",
+        "kept": false,
+        "reason": "same November Australia total already filed Dec. 2"
+      },
+      {
+        "url": "https://www.tesla-mag.com/tesla-europe-novembre-2026-allemagne-royaume-uni-france-norvege",
+        "kept": false,
+        "reason": "France, Germany, and Norway already filed; UK figure not confirmed on SMMT"
+      },
+      {
+        "url": "https://driveteslacanada.ca/news/tesla-fremont-4-millionth-vehicle",
+        "kept": false,
+        "reason": "Fremont milestone announced Dec. 1, before the window"
+      },
+      {
+        "url": "https://cnevpost.com/2026/12/08/china-nev-retail-penetration-tops-70-first-time",
+        "kept": false,
+        "reason": "China industry penetration, not a Tesla volume print"
+      },
+      {
+        "url": "https://x.com/DigitalAssetsUS/status/2131771097221611923",
+        "kept": false,
+        "reason": "unverified Goldman and Motor Intelligence estimates"
+      },
+      {
+        "url": "https://fuelcellsworks.com/2026/12/07/battery/tesla-shanghai-produces-five-millionth-ev-as-factory-builds-latest-million-cars-in-just-one-year",
+        "kept": false,
+        "reason": "page body did not carry the milestone; CnEVPost did"
+      }
+    ],
+    "considered": [
+      {
+        "title": "China November retail falls 25% to 54,591, and exports now exceed domestic sales",
+        "url": "https://cnevpost.com/2026/12/08/tesla-china-retail-shanghai-plant-exports-nov-2026",
+        "decision": "file",
+        "reason": "CPCA split that last week's wholesale story said was still missing"
+      },
+      {
+        "title": "Giga Shanghai builds its 5 millionth vehicle, a Model Y L, without a higher run-rate",
+        "url": "https://cnevpost.com/2026/12/07/tesla-giga-shanghai-rolls-off-5-millionth-vehicle",
+        "decision": "file",
+        "reason": "new Dec. 7 production milestone inside the window"
+      },
+      {
+        "title": "Canada configurator restores the full $5,000 Model Y RWD rebate",
+        "url": "https://teslanorth.com/2026/12/11/tesla-canada-restores-full-5000-model-y-rwd-incentive",
+        "decision": "file",
+        "reason": "in-window configurator price change on the only EVAP-eligible Tesla"
+      },
+      {
+        "title": "Tesla export share of China NEV exports falls to 5.7%",
+        "url": "https://cnevpost.com/2026/12/09/automakers-nov-2026-shares-china-nev-exports",
+        "decision": "file",
+        "reason": "folded into the China split item; same CPCA release, not a second story"
+      },
+      {
+        "title": "Tesla smashes its own Australian sales record",
+        "url": "https://www.carsales.com.au/editorial/details/tesla-smashes-its-own-australian-sales-record-153712",
+        "decision": "skip",
+        "reason": "November 5,876 and the 51,631 year-to-date total were already filed Dec. 2"
+      },
+      {
+        "title": "Tesla registered 25,066 cars in four European countries in November",
+        "url": "https://www.tesla-mag.com/tesla-europe-novembre-2026-allemagne-royaume-uni-france-norvege",
+        "decision": "skip",
+        "reason": "France, Germany, and Norway already filed; SMMT page for the UK figure was not found"
+      },
+      {
+        "title": "Goldman sees 510,000 Q4 deliveries",
+        "url": "https://x.com/DigitalAssetsUS/status/2131771097221611923",
+        "decision": "skip",
+        "reason": "single X scorecard, not a Tesla guide or a published company-compiled consensus"
+      },
+      {
+        "title": "Fremont factory builds its 4 millionth vehicle",
+        "url": "https://driveteslacanada.ca/news/tesla-fremont-4-millionth-vehicle",
+        "decision": "skip",
+        "reason": "Tesla Manufacturing announced it on Dec. 1, before Dec. 5"
+      },
+      {
+        "title": "Tesla Cybercab deliveries are nearing",
+        "url": "https://www.teslarati.com/tesla-cybercab-deliveries-nearing-fine-print-says",
+        "decision": "skip",
+        "reason": "Cybercab unit deliveries belong to cybercab"
+      },
+      {
+        "title": "Korea tops 100,000 Tesla registrations through November",
+        "url": "https://www.koreajoongangdaily.com/business/tesla-becomes-first-imported-brand-to-top-100000-registrations-in-korea-in-a-year/13005189",
+        "decision": "skip",
+        "reason": "published Dec. 3, before the window"
+      },
+      {
+        "title": "Q3 2026 delivery consensus",
+        "url": "https://ir.tesla.com/press-release/delivery-consensus-third-quarter-2026",
+        "decision": "skip",
+        "reason": "Sept. 29 consensus; no Q4 company-compiled consensus in this window"
+      }
+    ],
+    "metricCandidates": [
+      {
+        "series": "quarterlyData",
+        "count": 54591,
+        "decision": "reject",
+        "reason": "November China retail, not a quarterly production or delivery print"
+      },
+      {
+        "series": "quarterlyData",
+        "count": 31138,
+        "decision": "reject",
+        "reason": "November Shanghai exports, not a quarterly production or delivery print"
+      },
+      {
+        "series": "quarterlyData",
+        "count": 510000,
+        "decision": "reject",
+        "reason": "Goldman Q4 estimate cited only on one X post; Tesla has not published a Q4 consensus or guide"
+      },
+      {
+        "series": "quarterlyData",
+        "count": 477000,
+        "decision": "reject",
+        "reason": "Visible Alpha figure from the same unverified scorecard, not an official delivery count"
+      },
+      {
+        "series": "quarterlyData",
+        "count": 45775,
+        "decision": "reject",
+        "reason": "Motor Intelligence US estimate; Tesla does not report monthly US sales"
+      }
+    ]
+  }
+}
