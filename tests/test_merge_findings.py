@@ -18,6 +18,7 @@ from merge_findings import (
     merge_category_updates,
     merge_city_fleet,
     merge_metrics,
+    upsert_city_sighting_fleet_point,
     merge_quarterly_data,
     merge_weekly_summary,
     resolve_category_key,
@@ -165,7 +166,7 @@ class TestMergeWeeklySummary:
 
 
 class TestMergeMetrics:
-    def test_active_fleet_appends_clean_point(self, main_data):
+    def test_researcher_fleet_point_does_not_append_to_tracked_series(self, main_data):
         findings = make_findings(
             metrics={
                 "robotaxiFleet": [
@@ -179,8 +180,64 @@ class TestMergeMetrics:
         )
         out = merge_metrics(main_data, findings)
         dates = [p["date"] for p in out["metrics"]["robotaxiFleet"]["data"]]
-        assert "2026-07-20" in dates
-        assert out["metrics"]["robotaxiFleet"]["breakdown"]["active"] == 22
+        assert "2026-07-20" not in dates
+        assert out["metrics"]["robotaxiFleet"]["data"][-1]["count"] == 20
+
+    def test_city_sighting_sum_updates_tracked_fleet(self, main_data):
+        findings = make_findings(
+            date="2026-12-19",
+            metrics={
+                "cityFleet": [
+                    {
+                        "date": "2026-12-19",
+                        "name": "Austin",
+                        "status": "active",
+                        "serviceType": "unsupervised",
+                        "activeVehicles": 789,
+                        "basis": "sighting-floor",
+                    },
+                    {
+                        "date": "2026-12-12",
+                        "name": "Bay Area",
+                        "status": "active",
+                        "serviceType": "safety-monitor-only",
+                        "activeVehicles": 56,
+                        "basis": "sighting-floor",
+                    },
+                    {
+                        "date": "2026-07-15",
+                        "name": "Phoenix",
+                        "status": "mapped",
+                        "serviceType": "unsupervised",
+                        "activeVehicles": 0,
+                        "basis": "sighting-floor",
+                    },
+                ]
+            },
+        )
+        out = merge_metrics(main_data, findings)
+        latest = out["metrics"]["robotaxiFleet"]["data"][-1]
+        assert latest["date"] == "2026-12-19"
+        assert latest["count"] == 845
+        assert out["metrics"]["robotaxiFleet"]["breakdown"]["active"] == 845
+        assert out["metrics"]["robotaxiFleet"]["breakdown"]["safetyMonitor"] == 56
+        assert "Bay Area" in out["metrics"]["robotaxiFleet"]["breakdown"]["cities"]
+        assert "Phoenix" not in out["metrics"]["robotaxiFleet"]["breakdown"]["cities"]
+
+    def test_city_sighting_sum_updates_existing_date(self, main_data):
+        main_data["metrics"]["robotaxiCities"]["cities"] = [
+            {
+                "name": "Austin",
+                "status": "active",
+                "serviceType": "unsupervised",
+                "activeVehicles": 100,
+                "basis": "sighting-floor",
+                "asOf": "2026-12-19",
+            }
+        ]
+        upsert_city_sighting_fleet_point(main_data, "2026-07-08")
+        assert main_data["metrics"]["robotaxiFleet"]["data"][-1]["count"] == 100
+        assert len(main_data["metrics"]["robotaxiFleet"]["data"]) == 1
 
     def test_registration_point_rerouted_away_from_active_fleet(self, main_data):
         """Regression: 175 TX DMV must not land on active series."""

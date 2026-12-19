@@ -181,8 +181,10 @@ def merge_metrics(main_data: dict, findings: dict) -> dict:
     """
     Merge metric data points (append-only, no duplicates).
 
-    robotaxiFleet = active in-service vehicles only.
-    robotaxiRegistered = DMV/registry counts (never mixed into active series).
+    robotaxiFleet = sum of verified city sighting floors (not a dispatch census).
+    robotaxiRegistered = DMV/registry counts (never mixed into the tracked series).
+    Researcher robotaxiFleet points are ignored here; the chart series is
+    recomputed from robotaxiCities after city rows merge.
     """
     metrics_updates = findings['findings'].get('metrics', {})
 
@@ -245,37 +247,146 @@ def merge_metrics(main_data: dict, findings: dict) -> dict:
             continue
 
         if metric_name == 'robotaxiFleet':
-            active_pts = []
-            reg_pts = []
-            for point in new_points:
-                if looks_like_registration(point):
-                    reg_pts.append(point)
-                else:
-                    active_pts.append(point)
+            # Keep the old safety net: registry dumps still move to robotaxiRegistered.
+            # Do not append press-estimate or other researcher fleet points onto the
+            # city sighting-floor series.
+            reg_pts = [point for point in new_points if looks_like_registration(point)]
+            skipped = len(new_points) - len(reg_pts)
+            if skipped:
+                print(f"⚠ Ignored {skipped} researcher robotaxiFleet point(s); chart uses city sighting-floor sum")
             if reg_pts:
                 print(f"⚠ Re-routed {len(reg_pts)} registration point(s) → robotaxiRegistered")
                 n = append_points('robotaxiRegistered', reg_pts)
                 if n:
                     print(f"✓ Added {n} new robotaxiRegistered data points")
-            new_points = active_pts
-            if not new_points:
-                continue
+            continue
 
         added = append_points(metric_name, new_points)
         if added > 0:
             print(f"✓ Added {added} new {metric_name} data points")
-            if metric_name == 'robotaxiFleet' and main_data['metrics']['robotaxiFleet']['data']:
-                latest = main_data['metrics']['robotaxiFleet']['data'][-1]
-                main_data['metrics']['robotaxiFleet'].setdefault('breakdown', {})
-                main_data['metrics']['robotaxiFleet']['breakdown']['active'] = latest['count']
 
     main_data = merge_city_fleet(main_data, findings)
+    point_date = findings.get('date') or main_data.get('lastUpdated')
+    main_data = upsert_city_sighting_fleet_point(main_data, point_date)
     return main_data
 
 
 CITY_FLEET_BASIS = {'sighting-floor', 'company'}
 CITY_STATUS = {'active', 'mapped'}
 CITY_SERVICE = {'unsupervised', 'mixed', 'safety-monitor-only'}
+CITY_SUM_BASIS = {'sighting-floor', 'company'}
+
+FLEET_SERIES_TITLE = 'Tracked Robotaxi Fleet (city sighting-floor sum)'
+FLEET_SERIES_TARGET = (
+    'Keep the city sighting-floor sum current after every weekly update. '
+    'This is not an official Tesla dispatch census.'
+)
+FLEET_SERIES_DEFINITION = (
+    'Sum of active city rows with a verified numeric count and basis '
+    'sighting-floor or company. Includes safety-monitor Bay Area. '
+    'Excludes mapped-only or historical rows with no current count. '
+    'Not an official Tesla dispatch census and not the Texas authorization roster.'
+)
+
+
+def included_city_sighting_rows(cities: list) -> list:
+    """Active cities with a verified numeric sighting-floor or company count."""
+    included = []
+    for city in cities or []:
+        count = city.get('activeVehicles')
+        if city.get('status') != 'active':
+            continue
+        if not isinstance(count, int) or count <= 0:
+            continue
+        if city.get('basis') not in CITY_SUM_BASIS:
+            continue
+        included.append(city)
+    return included
+
+
+def city_sighting_floor_breakdown(cities_obj: dict) -> dict:
+    """Return the inclusion-rule totals used by the tracked fleet chart."""
+    rows = included_city_sighting_rows(cities_obj.get('cities') or [])
+    safety = sum(
+        city['activeVehicles']
+        for city in rows
+        if city.get('serviceType') == 'safety-monitor-only'
+    )
+    total = sum(city['activeVehicles'] for city in rows)
+    return {
+        'active': total,
+        'unsupervised': total - safety,
+        'safetyMonitor': safety,
+        'staged': 0,
+        'cities': [city.get('name') for city in rows if city.get('name')],
+        'rows': rows,
+    }
+
+
+def upsert_city_sighting_fleet_point(main_data: dict, point_date: Optional[str]) -> dict:
+    """
+    Write or refresh the tracked-fleet point for this update date.
+
+    Uses the current city table after merge so a quiet city week still
+    records the latest verified sighting-floor sum.
+    """
+    if not point_date:
+        return main_data
+
+    cities_obj = main_data.get('metrics', {}).get('robotaxiCities') or {}
+    breakdown = city_sighting_floor_breakdown(cities_obj)
+    if not breakdown['rows']:
+        return main_data
+
+    fleet = main_data['metrics'].setdefault('robotaxiFleet', {})
+    fleet['title'] = FLEET_SERIES_TITLE
+    fleet['target'] = FLEET_SERIES_TARGET
+    fleet['definition'] = FLEET_SERIES_DEFINITION
+    fleet['breakdown'] = {
+        'active': breakdown['active'],
+        'unsupervised': breakdown['unsupervised'],
+        'safetyMonitor': breakdown['safetyMonitor'],
+        'staged': 0,
+        'cities': breakdown['cities'],
+    }
+
+    parts = [
+        f"{city['name']} {city['activeVehicles']}"
+        + (
+            f" (safety-monitor, as of {city.get('asOf')})"
+            if city.get('serviceType') == 'safety-monitor-only'
+            else (f" (as of {city.get('asOf')})" if city.get('asOf') else '')
+        )
+        for city in breakdown['rows']
+    ]
+    note = (
+        f"City sighting-floor sum {breakdown['active']}: "
+        f"{breakdown['unsupervised']} unsupervised/mixed + "
+        f"{breakdown['safetyMonitor']} safety-monitor. "
+        f"Includes Bay Area safety-monitor service. "
+        f"Not an official Tesla dispatch census and not the Texas authorization roster. "
+        + '; '.join(parts)
+    )
+    point = {
+        'date': point_date,
+        'count': breakdown['active'],
+        'note': note,
+        'source': 'https://robotaxitracker.com/',
+    }
+
+    data = fleet.setdefault('data', [])
+    replaced = False
+    for i, existing in enumerate(data):
+        if existing.get('date') == point_date:
+            data[i] = point
+            replaced = True
+            break
+    if not replaced:
+        data.append(point)
+    data.sort(key=lambda item: item.get('date') or '')
+    action = 'Updated' if replaced else 'Added'
+    print(f"✓ {action} tracked fleet sighting-floor sum {breakdown['active']} on {point_date}")
+    return main_data
 
 
 def recompute_city_summary(cities_obj: dict) -> None:

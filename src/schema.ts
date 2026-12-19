@@ -81,14 +81,18 @@ const MetricsSchema = z.object({
     title: z.string(),
     data: z.array(MetricDataPointSchema),
   }),
+  // City sighting-floor sum. Not an official Tesla dispatch census.
   robotaxiFleet: z.object({
     title: z.string(),
     data: z.array(MetricDataPointSchema),
     target: z.string(),
+    definition: z.string().optional(),
     breakdown: z.object({
       active: z.number().int().nonnegative(),
       staged: z.number().int().nonnegative(),
       cities: z.array(z.string()),
+      unsupervised: z.number().int().nonnegative().optional(),
+      safetyMonitor: z.number().int().nonnegative().optional(),
     }),
   }),
   // Texas DMV (or similar) registrations — NOT the same as active in-service fleet
@@ -265,6 +269,16 @@ export function validateDataInvariants(data: TeslaData): string[] {
   ).length
   if (activeCityCount !== cities.summary.activeCities) {
     errors.push(`RobotaxiCities summary mismatch: active cities with vehicles (${activeCityCount}) != summary.activeCities (${cities.summary.activeCities})`)
+  }
+
+  const fleetPoints = data.metrics.robotaxiFleet.data
+  if (fleetPoints.length > 0) {
+    const latestFleet = fleetPoints[fleetPoints.length - 1]
+    if (latestFleet.count !== cities.summary.totalActiveVehicles) {
+      errors.push(
+        `Tracked fleet latest count (${latestFleet.count} on ${latestFleet.date}) != city sighting-floor sum (${cities.summary.totalActiveVehicles})`
+      )
+    }
   }
 
   // Check category keys match keyChanges

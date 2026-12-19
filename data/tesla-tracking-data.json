@@ -17838,118 +17838,40 @@
       ]
     },
     "robotaxiFleet": {
-      "title": "Active Robotaxi Fleet (in service)",
-      "data": [
-        {
-          "date": "2026-04-18",
-          "count": 285,
-          "note": "~250 Model Y + 35 Cybercabs across Austin, Bay Area, Dallas, Houston, Phoenix"
-        },
-        {
-          "date": "2026-04-25",
-          "count": 400,
-          "note": "400 active vehicles across 5 cities - Bay Area leads deployment. ~573 total vehicles including staged units in Dallas/Houston"
-        },
-        {
-          "date": "2026-04-30",
-          "count": 165,
-          "note": "165 total active (seen in 30 days): 107 Bay Area, 25 unsupervised in Texas (19 Austin, 3 Dallas, 3 Houston), 38 Cybercabs in test fleet"
-        },
-        {
-          "date": "2026-05-03",
-          "count": 29,
-          "note": "29 unsupervised vehicles in Texas: 20 Austin, 5 Houston, 4 Dallas. Total 165 active across all cities."
-        },
-        {
-          "date": "2026-05-04",
-          "count": 33,
-          "note": "33 unsupervised vehicles in Texas (Austin leads, Dallas/Houston expanded). Evening operations in Austin. Hundreds staged for deployment."
-        },
-        {
-          "date": "2026-05-13",
-          "count": 39,
-          "note": "39 unsupervised vehicles in Texas: 27 Austin, 6 Houston, 5 Dallas. Evening operations expanded."
-        },
-        {
-          "date": "2026-05-24",
-          "count": 39,
-          "note": "39 unsupervised vehicles: 27 Austin, 6 Houston, 5-6 Dallas. Evening operations expanded in Austin beyond 4:00 PM."
-        },
-        {
-          "date": "2026-05-26",
-          "count": 20,
-          "note": "Fleet contracted 49% to 20 unsupervised vehicles: 14 Austin, 3 Dallas, 3 Houston. Total active fleet across all operations: 34 vehicles."
-        },
-        {
-          "date": "2026-06-02",
-          "count": 42,
-          "note": "42 registered in Texas (14 Austin, 6 Houston, 3 Dallas); ~20 active unsupervised"
-        },
-        {
-          "date": "2026-06-10",
-          "count": 59,
-          "note": "Bloomberg investigation: 59 total vehicles across all cities (Austin, Dallas, Houston, Bay Area). Active unsupervised fleet ~20 vehicles. H1 2026 target abandoned."
-        },
-        {
-          "date": "2026-06-15",
-          "count": 59,
-          "note": "Fleet remains at 59 total vehicles; no growth from June 10. Waiting for FSD v15 rewrite before scaling."
-        },
-        {
-          "date": "2026-06-26",
-          "count": 59,
-          "note": "Fleet unchanged for 16 days (June 10-26). No growth, no city expansion. Waiting for FSD v15 rewrite."
-        },
-        {
-          "date": "2026-06-28",
-          "count": 59,
-          "note": "Fleet unchanged 18+ days. Austin: 18 unsupervised, 24 rider vehicles, 42 Cybercabs in test fleet (robotaxitracker.com). Waiting for FSD v15."
-        },
-        {
-          "date": "2026-06-29",
-          "count": 59,
-          "note": "Fleet unchanged 19+ days. 150+ Cybercabs staged at Giga Texas outbound lot \u2014 production accelerating but deployment frozen on FSD v15. Nevada permit (5,000 vehicles) filed; protest deadline July 5."
-        },
-        {
-          "date": "2026-06-30",
-          "count": 59,
-          "note": "Fleet stable at prior levels. Production Cybercab (no steering wheel/pedals) testing begins in Austin (safety monitor present). Austin: ~19 unsupervised, ~28 rider vehicles, 42 Cybercabs test fleet (robotaxitracker.com). Waiting for FSD v15."
-        },
-        {
-          "date": "2026-07-03",
-          "count": 34,
-          "note": "Fleet declined 42% from June peak to 34 active vehicles. Austin unsupervised fleet down to ~14 active cars (from ~25 peak). Fleet in steady decline since Dec 2025/Jan 2026. Miami service area mapped. Deployment blocked until FSD v15 (Q4 2026/Q1 2027)."
-        },
-        {
-          "date": "2026-07-08",
-          "count": 20,
-          "note": "Fleet at 20 vehicles (34 authorized). Status: declining. Breakdown: austin: 14, dallas: 3, houston: 3, miami: undisclosed, bayArea: 9"
-        },
-        {
-          "date": "2026-07-22",
-          "count": 21,
-          "note": "Active unsupervised fleet still ~21 vehicles network-wide (Electrek estimate) after Orlando/Tampa launch (July 21). Seven metro footprints (Austin hybrid; Dallas, Houston, Miami, Orlando, Tampa unsupervised; Bay Area safety-monitor). Q2: 2.4M cumulative paid miles (~900k QoQ, flat vs Q1); 380k+ unsupervised miles / 0 notable incidents per Tesla. Still Model Y only \u2014 Cybercab not in paid service. Geographic expansion without density.",
-          "source": "https://www.teslarati.com/tesla-robotaxi-program-expands-florida-two-new-cities/"
-        },
-        {
-          "date": "2026-07-23",
-          "count": 21,
-          "note": "",
-          "source": "https://techcrunch.com/2026/07/23/teslas-robotaxis-are-moving-in-reverse/"
-        }
-      ],
-      "target": "Large-scale unsupervised robotaxi network (blocked until FSD v15 late-2026/early-2027)",
+      "title": "Tracked Robotaxi Fleet (city sighting-floor sum)",
+      "target": "Keep the city sighting-floor sum current after every weekly update. This is not an official Tesla dispatch census.",
+      "definition": "Sum of active city rows with a verified numeric count and basis sighting-floor or company. Includes safety-monitor Bay Area. Excludes mapped-only or historical rows with no current count. Not an official Tesla dispatch census and not the Texas authorization roster.",
       "breakdown": {
-        "active": 21,
+        "active": 1407,
+        "unsupervised": 1351,
+        "safetyMonitor": 56,
         "staged": 0,
         "cities": [
-          "Austin",
+          "Miami",
           "Dallas",
           "Houston",
-          "Miami",
-          "Bay Area"
+          "Austin",
+          "Bay Area",
+          "Orlando",
+          "Tampa",
+          "Fort Worth",
+          "San Antonio"
         ]
-      }
+      },
+      "data": [
+        {
+          "date": "2026-12-12",
+          "count": 1239,
+          "note": "City sighting-floor sum 1239: 1183 unsupervised/mixed + 56 safety-monitor. Includes Bay Area safety-monitor service. Not an official Tesla dispatch census and not the Texas authorization roster. Miami 230 (as of 2026-12-12); Dallas 199 (as of 2026-12-12); Houston 118 (as of 2026-12-12); Austin 523 (as of 2026-12-12); Bay Area 56 (safety-monitor, as of 2026-12-12); Orlando 5 (as of 2026-12-12); Tampa 17 (as of 2026-12-12); Fort Worth 35 (as of 2026-11-14); San Antonio 56 (as of 2026-12-12)",
+          "source": "https://robotaxitracker.com/"
+        },
+        {
+          "date": "2026-12-19",
+          "count": 1407,
+          "note": "City sighting-floor sum 1407: 1351 unsupervised/mixed + 56 safety-monitor. Includes Bay Area safety-monitor service. Not an official Tesla dispatch census and not the Texas authorization roster. Miami 103 (as of 2026-12-19); Dallas 231 (as of 2026-12-19); Houston 89 (as of 2026-12-19); Austin 789 (as of 2026-12-19); Bay Area 56 (safety-monitor, as of 2026-12-12); Orlando 11 (as of 2026-12-19); Tampa 29 (as of 2026-12-19); Fort Worth 63 (as of 2026-12-19); San Antonio 36 (as of 2026-12-19)",
+          "source": "https://robotaxitracker.com/"
+        }
+      ]
     },
     "robotaxiCities": {
       "title": "Robotaxi Service by City",
