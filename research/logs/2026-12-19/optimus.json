@@ -1,0 +1,263 @@
+{
+  "categoryKey": "optimus",
+  "date": "2026-12-19",
+  "filed": 3,
+  "skipReason": null,
+  "status": "ok",
+  "searchLog": {
+    "queries": [
+      {
+        "q": "Tesla Optimus humanoid robot news December 2026",
+        "tool": "web_search",
+        "hits": 5
+      },
+      {
+        "q": "site:teslarati.com Tesla Optimus December 2026",
+        "tool": "web_search",
+        "hits": 5
+      },
+      {
+        "q": "site:teslanorth.com Tesla Optimus December 2026",
+        "tool": "web_search",
+        "hits": 5
+      },
+      {
+        "q": "Tesla Optimus Fremont production 2500 per week Crypto Briefing December 2026",
+        "tool": "web_search",
+        "hits": 5
+      },
+      {
+        "q": "Tesla Optimus Giga Texas factory Fremont December 2026 teslarati OR teslanorth OR optimusk",
+        "tool": "web_search",
+        "hits": 5
+      },
+      {
+        "q": "Tesla Optimus data collection sensor suits Torrance December 2026",
+        "tool": "web_search",
+        "hits": 5
+      }
+    ],
+    "fetched": [
+      {
+        "url": "https://www.evshift.com/552616/tesla-reportedly-plans-to-lift-optimus-output-to-as-many-as-2500-units-per-week/",
+        "kept": false,
+        "reason": "Secondary rewrite of Crypto Briefing; cited original instead"
+      },
+      {
+        "url": "https://eletric-vehicles.com/tesla/tesla-workers-seen-in-camera-rigs-gather-optimus-data-at-torrance-site/",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://marblist.ai/robotics/2026-12-18",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://www.investors.com/news/tesla-elon-musk-optimus-cybercab-robotaxi-ai/",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://teslanorth.com/2026/12/15/elon-musk-optimus-cleaning-cybercabs/",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://www.teslarati.com/tesla-rolls-out-2026-holiday-update-new-fsd-features-christmas-theming-roadster-game/",
+        "kept": false,
+        "reason": "Holiday UI cameo; FSD v15 belongs to fsdv15"
+      },
+      {
+        "url": "https://www.humanoidsdaily.com/news/musk-optimus-80-percent-tesla-revenue-shareholder-meeting-2026",
+        "kept": false,
+        "reason": "December 3 shareholder meeting, outside date window"
+      },
+      {
+        "url": "https://www.teslarati.com/tesla-bolster-optimus-company-acquisition-emag-germany/",
+        "kept": false,
+        "reason": "November 27 EMAG story, outside window; related seen URL"
+      },
+      {
+        "url": "https://www.teslarati.com/tesla-eyes-ai5-chip-exclusive-optimus-trait-not-needed-self-driving/",
+        "kept": false,
+        "reason": "AI5 chip ownership is aiChip; November 24"
+      },
+      {
+        "url": "https://www.teslarati.com/tesla-reveals-optimus-academy-where-robots-teach-themselves/",
+        "kept": false,
+        "reason": "seenUrl / October recap"
+      },
+      {
+        "url": "https://teslanorth.com/2026/12/03/tesla-2026-shareholder-meeting-transcript-what-elon-musk-said/",
+        "kept": false,
+        "reason": "seenUrl / December 3 meeting outside window"
+      },
+      {
+        "url": "https://teslanorth.com/2026/10/30/elon-optimus-orders-december/",
+        "kept": false,
+        "reason": "seenUrl / October orders denial"
+      },
+      {
+        "url": "https://teslanorth.com/2026/12/04/tesla-optimus-gen-3-humanoids-summit/",
+        "kept": false,
+        "reason": "seenUrl / December 4, outside window"
+      },
+      {
+        "url": "https://teslanorth.com/2026/12/07/musk-tim-pool-singularity-billions-of-robots/",
+        "kept": false,
+        "reason": "December 7 interview, outside window; no Tesla production update"
+      },
+      {
+        "url": "https://cryptobriefing.com/tesla-optimus-output-2500-units-per-week/",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://cryptobriefing.com/tesla-reportedly-producing-1000-optimus-robots-week/",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://teslanewswire.com/articles/tesla-optimus-2500-per-week-prediction-market-report-unconfirmed-dec-2026",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://0xzx.com/en/post/pst_0e80b945e59a0b12",
+        "kept": false,
+        "reason": "Secondary recap of the same unconfirmed Kalshi chain"
+      },
+      {
+        "url": "https://www.elonosphere.com/Articles/3562/fremont-s-optimus-ramp-puts-production-claims-to-the-test",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-fremont-optimus-line-installed-152404768.html",
+        "kept": false,
+        "reason": "December 5 commissioned-line recap, outside window"
+      },
+      {
+        "url": "https://manufacturingdispatch.com/news/tesla-optimus-fremont-production-line-1-million-robots/",
+        "kept": false,
+        "reason": "December 3 shareholder recap, outside window"
+      },
+      {
+        "url": "https://www.teslaoracle.com/2026/11/27/tesla-tsla-lays-giga-press-foundations-for-optimus-production-at-giga-texas/",
+        "kept": false,
+        "reason": "November 27 factory foundations, outside window"
+      },
+      {
+        "url": "https://teslanorth.com/2026/11/27/tesla-optimus-factory-giga-press-foundations-poured/",
+        "kept": false,
+        "reason": "seenUrl"
+      },
+      {
+        "url": "https://www.investus.kr/news/tsla-optimus-torrance-training-20261218",
+        "kept": false,
+        "reason": "Misreports humans in suits as Optimus robots"
+      }
+    ],
+    "considered": [
+      {
+        "title": "Unconfirmed Kalshi claim of 1,000 Optimus a week and a 2,500-unit December sprint",
+        "url": "https://cryptobriefing.com/tesla-optimus-output-2500-units-per-week/",
+        "decision": "file",
+        "reason": "In-window production rumor; filed as unconfirmed with negative reality, not as an official ramp"
+      },
+      {
+        "title": "Tesla staff in sensor suits collect Optimus training data; no robot in the Torrance clip",
+        "url": "https://eletric-vehicles.com/tesla/tesla-workers-seen-in-camera-rigs-gather-optimus-data-at-torrance-site/",
+        "decision": "file",
+        "reason": "New in-window Optimus training-data sighting; robot itself not shown working"
+      },
+      {
+        "title": "Musk emoji-backs Optimus cleaning Cybercabs by end of 2027",
+        "url": "https://teslanorth.com/2026/12/15/elon-musk-optimus-cleaning-cybercabs/",
+        "decision": "file",
+        "reason": "In-window TeslaNorth report; filed as neutral because the 2027 date was not Tesla's"
+      },
+      {
+        "title": "Tesla 2026 Holiday Update puts Optimus on Santa's sleigh",
+        "url": "https://www.teslarati.com/tesla-rolls-out-2026-holiday-update-new-fsd-features-christmas-theming-roadster-game/",
+        "decision": "skip",
+        "reason": "Cosmetic UI cameo; FSD v15.1.1 belongs to fsdv15"
+      },
+      {
+        "title": "Musk: Optimus 80% of Tesla revenue, useful at scale Q4 2027",
+        "url": "https://www.humanoidsdaily.com/news/musk-optimus-80-percent-tesla-revenue-shareholder-meeting-2026",
+        "decision": "skip",
+        "reason": "December 3 shareholder meeting already in hotContext; outside date window"
+      },
+      {
+        "title": "Tesla Optimus Gen 3 still has no reveal date",
+        "url": "https://teslanorth.com/2026/12/04/tesla-optimus-gen-3-humanoids-summit/",
+        "decision": "skip",
+        "reason": "seenUrl / last-week recap"
+      },
+      {
+        "title": "Fremont Optimus line installed and commissioned at 1 million a year",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-fremont-optimus-line-installed-152404768.html",
+        "decision": "skip",
+        "reason": "December 5 recap of December 3 Tesla post; outside window"
+      },
+      {
+        "title": "Optimus factory Giga Press foundations poured",
+        "url": "https://teslanorth.com/2026/11/27/tesla-optimus-factory-giga-press-foundations-poured/",
+        "decision": "skip",
+        "reason": "seenUrl"
+      },
+      {
+        "title": "Tesla aims to bolster Optimus with EMAG acquisition",
+        "url": "https://www.teslarati.com/tesla-bolster-optimus-company-acquisition-emag-germany/",
+        "decision": "skip",
+        "reason": "November 27; related seenUrl teslanorth EMAG story"
+      },
+      {
+        "title": "AI5 chip exclusive to Optimus",
+        "url": "https://www.teslarati.com/tesla-eyes-ai5-chip-exclusive-optimus-trait-not-needed-self-driving/",
+        "decision": "skip",
+        "reason": "AI inference chips for robots \u2192 aiChip"
+      },
+      {
+        "title": "Optimus data collection job listings",
+        "url": "https://eletric-vehicles.com/tesla/tesla-workers-seen-in-camera-rigs-gather-optimus-data-at-torrance-site/",
+        "decision": "skip",
+        "reason": "Optimus job posting counts \u2192 jobPostings"
+      },
+      {
+        "title": "Investus claims Optimus robots swept Torrance",
+        "url": "https://www.investus.kr/news/tsla-optimus-torrance-training-20261218",
+        "decision": "skip",
+        "reason": "Misreads human mocap video as robot deployment"
+      },
+      {
+        "title": "Musk tells Tim Pool billions of robots in 10 to 15 years",
+        "url": "https://teslanorth.com/2026/12/07/musk-tim-pool-singularity-billions-of-robots/",
+        "decision": "skip",
+        "reason": "December 7, outside window; forecast with no production update"
+      }
+    ],
+    "metricCandidates": [
+      {
+        "series": "optimus",
+        "count": 1000,
+        "decision": "reject",
+        "reason": "Kalshi/Crypto Briefing rumor of ~1,000 Optimus per week; Tesla has not confirmed; production metrics need an official number"
+      },
+      {
+        "series": "optimus",
+        "count": 2500,
+        "decision": "reject",
+        "reason": "Unconfirmed late-December stress-test target of 2,000\u20132,500 units/week; not a Tesla disclosure"
+      },
+      {
+        "series": "optimus",
+        "count": 10000,
+        "decision": "reject",
+        "reason": "Rumored cumulative Alpha units by end of November; unofficial and outside a weekly official series"
+      }
+    ]
+  }
+}

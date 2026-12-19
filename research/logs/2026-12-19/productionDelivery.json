@@ -1,0 +1,293 @@
+{
+  "categoryKey": "productionDelivery",
+  "date": "2026-12-19",
+  "filed": 2,
+  "skipReason": null,
+  "status": "ok",
+  "searchLog": {
+    "queries": [
+      {
+        "q": "Tesla Q4 2026 production deliveries consensus IR December 2026",
+        "tool": "web_search",
+        "hits": 5
+      },
+      {
+        "q": "Tesla China December 2026 sales wholesale retail Shanghai CPCA",
+        "tool": "web_search",
+        "hits": 5
+      },
+      {
+        "q": "Tesla new market launch deliveries Semi December 2026 teslarati teslanorth",
+        "tool": "web_search",
+        "hits": 5
+      },
+      {
+        "q": "Tesla Europe registrations December 2026 sales Model Y teslanorth teslarati",
+        "tool": "web_search",
+        "hits": 5
+      },
+      {
+        "q": "Tesla Argentina launch Model 3 Model Y deliveries December 2026 new market",
+        "tool": "web_search",
+        "hits": 5
+      },
+      {
+        "q": "Tesla Q4 2026 company compiled consensus ir.tesla.com Morgan Stanley deliveries December 16",
+        "tool": "web_search",
+        "hits": 5
+      }
+    ],
+    "fetched": [
+      {
+        "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262354240-tesla-q4-deliveries-preview-tsla-stock-381-72-pivot-477000-consensus-record-year-december-20-2026-tradingkey",
+        "kept": false,
+        "reason": "Q4 preview recap; no Tesla IR consensus or official delivery number"
+      },
+      {
+        "url": "https://leverageshares.com/us/insights/tesla-q4-2026-deliveries/",
+        "kept": false,
+        "reason": "Dec. 8 recap of already-known quarterly history"
+      },
+      {
+        "url": "https://teslanewswire.com/articles/goldman-sachs-tesla-q4-2026-deliveries-510000-vs-477000-consensus-neutral-360-target-dec-9-2026",
+        "kept": false,
+        "reason": "Recap of Goldman Dec. 7 note; forecast predates this window"
+      },
+      {
+        "url": "https://www.fool.com/investing/2026/12/19/should-you-buy-tesla-stock-before-its-first-delivery-report-of-2027/",
+        "kept": false,
+        "reason": "Stock preview citing ~480,000 consensus; no new official volume"
+      },
+      {
+        "url": "https://forecast.agenticlearning.ai/scans/v2/9914",
+        "kept": false,
+        "reason": "Prediction-market scan, not a canonical article source"
+      },
+      {
+        "url": "https://cnevpost.com/2026/12/08/tesla-china-retail-shanghai-plant-exports-nov-2026/",
+        "kept": false,
+        "reason": "seenUrl / last-week China November retail story"
+      },
+      {
+        "url": "https://cnevdata.com/automakers/tesla/",
+        "kept": false,
+        "reason": "Data table still showing November; December CPCA not published"
+      },
+      {
+        "url": "https://cnevpost.com/2026/12/02/tesla-china-nov-2026-wholesale-sales/",
+        "kept": false,
+        "reason": "seenUrl / last-week wholesale recap"
+      },
+      {
+        "url": "https://cnevpost.com/2026/12/07/tesla-giga-shanghai-rolls-off-5-millionth-vehicle/",
+        "kept": false,
+        "reason": "seenUrl / last-week Shanghai 5 millionth story"
+      },
+      {
+        "url": "https://www.automotiveworld.com/news/tesla-leans-on-shanghai-exports-as-china-demand-weakens/",
+        "kept": false,
+        "reason": "Dec. 9 recap of November China retail already filed"
+      },
+      {
+        "url": "https://electrek.co/2026/12/01/tesla-semi-delivery-roadex-america-port-drayage/",
+        "kept": false,
+        "reason": "Dec. 1 RoadEx delivery; outside window and already covered"
+      },
+      {
+        "url": "https://teslanewswire.com/articles/tesla-semi-volume-production-nevada-roadex-deliveries-dec-2026",
+        "kept": false,
+        "reason": "Dec. 11 recap of Semi volume-production claims, no new output number"
+      },
+      {
+        "url": "https://teslanorth.com/2026/12/16/tesla-semi-bloomington-megacharger-expansion/",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://eletric-vehicles.com/tesla/teslas-first-megacharger-in-europe-spotted-in-germany-ahead-of-semi-launch/",
+        "kept": false,
+        "reason": "Unopened single-stall sighting; Europe Semi deliveries still 2027"
+      },
+      {
+        "url": "https://www.teslarati.com/tesla-semi-officially-headed-europe/",
+        "kept": false,
+        "reason": "seenUrl / August Europe Semi announcement"
+      },
+      {
+        "url": "https://evstats.org/europe-ev-registrations/2026-11",
+        "kept": false,
+        "reason": "November Europe registration table; ACEA full tally due Dec. 22"
+      },
+      {
+        "url": "https://www.teslarati.com/tesla-registration-figures-europe-will-shock-you-november-2026/",
+        "kept": false,
+        "reason": "Dec. 1 November Europe registrations, outside this window"
+      },
+      {
+        "url": "https://teslanorth.com/2026/12/01/tesla-model-y-france-norway-november-2026/",
+        "kept": false,
+        "reason": "Dec. 1 France/Norway November registrations, outside this window"
+      },
+      {
+        "url": "https://teslablog.eu/blog/tesla-europe-2026-12/",
+        "kept": false,
+        "reason": "Dec. 15 Europe roundup; FSD vote belongs to fsd; November sales already reported"
+      },
+      {
+        "url": "https://www.tesla-mag.com/tesla-europe-novembre-2026-allemagne-royaume-uni-france-norvege/",
+        "kept": false,
+        "reason": "Dec. 11 November Europe recap, outside window"
+      },
+      {
+        "url": "https://www.ambito.com/autos/tesla-ya-vende-sus-la-argentina-los-precios-del-model-3-y-model-y-financiacion-y-fecha-entrega-n6347444",
+        "kept": false,
+        "reason": "Argentina launch Nov. 20 already filed; deliveries still 2027"
+      },
+      {
+        "url": "https://www.autodataar.com/nota/precio-tesla-argentina",
+        "kept": false,
+        "reason": "Dec. 7 Argentina price recap; no December deliveries"
+      },
+      {
+        "url": "https://www.lanacion.com.ar/autos/tesla-anuncio-los-precios-de-sus-autos-en-la-argentina-y-lanzo-una-financiacion-junto-a-un-banco-nid20112026/",
+        "kept": false,
+        "reason": "November Argentina launch recap"
+      },
+      {
+        "url": "https://modelr.lat/novedades/tesla-model-y-nuevo-embarque-zarate-diciembre-2026",
+        "kept": false,
+        "reason": "Dec. 4-7 Zarate shipment; deliveries still March-April 2027"
+      },
+      {
+        "url": "https://tecnolimite.com/movilidad-y-energia/tesla-argentina-model-3-model-y-sitio-oficial-venta/",
+        "kept": false,
+        "reason": "Dec. 6 Argentina launch recap"
+      },
+      {
+        "url": "https://forecast.agenticlearning.ai/metaculus/415",
+        "kept": false,
+        "reason": "Older forecasting page; no new IR consensus"
+      },
+      {
+        "url": "https://unhidea.com/en/articles/morgan-stanley-eu-member-states-support-pan-european-fsd-058c439d",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://www.streetinsider.com/Investing/Tesla+stock+climbs+on+California+driverless+permit+push%2C+EU+enthusiasm/27488797.html",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://aishiftnews.ca/investing/tesla-stock-q4-deliveries-goldman-510000-vs-477000/",
+        "kept": false,
+        "reason": "Dec. 14 recap of Goldman 510,000 forecast from Dec. 7"
+      },
+      {
+        "url": "https://polymarket.com/event/how-many-tesla-deliveries-in-q4-2026",
+        "kept": false,
+        "reason": "Fetch blocked (403); prediction market, not an official volume source"
+      }
+    ],
+    "considered": [
+      {
+        "title": "Morgan Stanley lifts Q4 delivery forecast to 485,000, still short of a record year",
+        "url": "https://unhidea.com/en/articles/morgan-stanley-eu-member-states-support-pan-european-fsd-058c439d",
+        "decision": "file",
+        "reason": "In-window analyst delivery revision; IR/volume consensus ownership. StreetInsider corroborates 485,000."
+      },
+      {
+        "title": "Tesla triples Bloomington Semi Megacharger to 18 stalls, still with no truck output figure",
+        "url": "https://teslanorth.com/2026/12/16/tesla-semi-bloomington-megacharger-expansion/",
+        "decision": "file",
+        "reason": "In-window Semi volume-adjacent news; Tesla still withholds truck output."
+      },
+      {
+        "title": "Goldman sees 510,000 Tesla Q4 deliveries vs 477,000 consensus",
+        "url": "https://teslanewswire.com/articles/goldman-sachs-tesla-q4-2026-deliveries-510000-vs-477000-consensus-neutral-360-target-dec-9-2026",
+        "decision": "skip",
+        "reason": "Goldman note dated Dec. 7; Dec. 12 writeup is a recap, not a new forecast."
+      },
+      {
+        "title": "Tesla Q4 Deliveries Preview: consensus about 477,000",
+        "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262354240-tesla-q4-deliveries-preview-tsla-stock-381-72-pivot-477000-consensus-record-year-december-20-2026-tradingkey",
+        "decision": "skip",
+        "reason": "Preview of already-circulating Visible Alpha consensus; no Tesla IR print."
+      },
+      {
+        "title": "China November retail falls 25% to 54,591",
+        "url": "https://cnevpost.com/2026/12/08/tesla-china-retail-shanghai-plant-exports-nov-2026/",
+        "decision": "skip",
+        "reason": "seenUrl / last-week recap; December CPCA not released."
+      },
+      {
+        "title": "Giga Shanghai 5 millionth vehicle",
+        "url": "https://cnevpost.com/2026/12/07/tesla-giga-shanghai-rolls-off-5-millionth-vehicle/",
+        "decision": "skip",
+        "reason": "seenUrl / last-week recap."
+      },
+      {
+        "title": "Tesla November Europe registrations rebound",
+        "url": "https://www.teslarati.com/tesla-registration-figures-europe-will-shock-you-november-2026/",
+        "decision": "skip",
+        "reason": "Published Dec. 1, before dateFrom; ACEA Europe total due Dec. 22."
+      },
+      {
+        "title": "Tesla Argentina Model 3/Y sales launch",
+        "url": "https://www.ambito.com/autos/tesla-ya-vende-sus-la-argentina-los-precios-del-model-3-y-model-y-financiacion-y-fecha-entrega-n6347444",
+        "decision": "skip",
+        "reason": "Launch already filed in November; no December customer deliveries."
+      },
+      {
+        "title": "First Tesla Megacharger in Europe spotted in Germany",
+        "url": "https://eletric-vehicles.com/tesla/teslas-first-megacharger-in-europe-spotted-in-germany-ahead-of-semi-launch/",
+        "decision": "skip",
+        "reason": "Padlocked single stall, not operational; Europe Semi deliveries still 2027."
+      },
+      {
+        "title": "RoadEx takes first four Tesla Semis",
+        "url": "https://electrek.co/2026/12/01/tesla-semi-delivery-roadex-america-port-drayage/",
+        "decision": "skip",
+        "reason": "Dec. 1 event; TeslaNorth already filed RoadEx on Dec. 1."
+      },
+      {
+        "title": "EU vote on Tesla Assisted Driving",
+        "url": "https://teslablog.eu/blog/tesla-europe-2026-12/",
+        "decision": "skip",
+        "reason": "Country/EU approval belongs to fsd, not productionDelivery."
+      }
+    ],
+    "metricCandidates": [
+      {
+        "series": "quarterlyData",
+        "count": 485000,
+        "decision": "reject",
+        "reason": "Morgan Stanley Q4 forecast, not an official Tesla production or delivery print"
+      },
+      {
+        "series": "quarterlyData",
+        "count": 477000,
+        "decision": "reject",
+        "reason": "Visible Alpha consensus, not Tesla IR company-compiled consensus or actual Q4 deliveries"
+      },
+      {
+        "series": "quarterlyData",
+        "count": 510000,
+        "decision": "reject",
+        "reason": "Goldman Sachs forecast; Tesla has not reported Q4"
+      },
+      {
+        "series": "quarterlyData",
+        "count": 486532,
+        "decision": "reject",
+        "reason": "Q3 2026 actual already known; do not re-file as a new quarterly point"
+      },
+      {
+        "series": "quarterlyData",
+        "count": 85729,
+        "decision": "reject",
+        "reason": "November China wholesale already filed last week; December CPCA not out"
+      }
+    ]
+  }
+}

@@ -1,0 +1,204 @@
+{
+  "categoryKey": "battery4680",
+  "date": "2026-12-19",
+  "filed": 0,
+  "skipReason": "No significant news found in date range",
+  "status": "empty",
+  "searchLog": {
+    "queries": [
+      {
+        "q": "Tesla 4680 battery cell production December 2026",
+        "tool": "web_search",
+        "hits": 5
+      },
+      {
+        "q": "Tesla 4680 Giga Texas dry electrode yield GWh December 2026",
+        "tool": "web_search",
+        "hits": 5
+      },
+      {
+        "q": "Tesla Berlin 4680 cell manufacturing December 2026",
+        "tool": "web_search",
+        "hits": 5
+      },
+      {
+        "q": "Tesla 4680 teslarati OR teslanorth OR basenor December 2026",
+        "tool": "web_search",
+        "hits": 5
+      },
+      {
+        "q": "Tesla Scott Kohn 4680 battery team successor December 2026",
+        "tool": "web_search",
+        "hits": 5
+      },
+      {
+        "q": "Tesla 4680 output yield Giga Texas Berlin cells December 12 2026",
+        "tool": "web_search",
+        "hits": 5
+      }
+    ],
+    "fetched": [
+      {
+        "url": "https://www.silicontosoftware.com/tesla-battery-supply-chain/",
+        "kept": false,
+        "reason": "Dec 17 page update restates Q3 capacity table; no new 4680 output or yield"
+      },
+      {
+        "url": "https://inferraai.com/slides/TSLA/537/",
+        "kept": false,
+        "reason": "Q3 2026 deck recap from Oct 21; already in seenUrls as Tesla IR PDF"
+      },
+      {
+        "url": "https://electrek.co/2026/12/08/tesla-4680-battery-chief-bonne-eggleston-leaves/",
+        "kept": false,
+        "reason": "Dec 8 recap of last-week Eggleston exit; Electrek corroboration only"
+      },
+      {
+        "url": "https://www.electrive.com/2026/12/09/tesla-loses-head-of-battery-production/",
+        "kept": false,
+        "reason": "Dec 9 recap of last-week Eggleston exit; Scott Kohn named outside date window"
+      },
+      {
+        "url": "https://www.investing.com/news/stock-market-news/tesla-battery-chief-leaves-ev-maker-bloomberg-news-reports-5071978",
+        "kept": false,
+        "reason": "Dec 7 Reuters recap of last-week Eggleston exit; seenUrl Bloomberg"
+      },
+      {
+        "url": "https://elonosphere.com/Articles/3427/tesla-scraps-ai4-5-as-4680-capacity-tops-40-gwh-with-yield-still-undisclosed",
+        "kept": false,
+        "reason": "Dec 3 analysis of Q3 capacity vs undisclosed yield; no new metric"
+      },
+      {
+        "url": "https://podcastintel.ai/e/1308581/why-tesla-s-4680-cell-skips-the-wet-slurry",
+        "kept": false,
+        "reason": "Dec 2 explainer; restates Q3 >40 GWh installed capacity, no yield"
+      },
+      {
+        "url": "https://www.silicontosoftware.com/tesla-4680-dry-electrode/",
+        "kept": false,
+        "reason": "Nov 9 explainer updated Dec 17; no new yield, scrap, or output figure"
+      },
+      {
+        "url": "https://www.automotiveworld.com/news/teslas-4680-battery-production-chief-leaves-the-company/",
+        "kept": false,
+        "reason": "Dec 8 recap of last-week Eggleston exit; team-dissolution claim is single-source and outside window"
+      },
+      {
+        "url": "https://www.autonext.co/news/tesla-grunheide-second-factory-not-model-y",
+        "kept": false,
+        "reason": "Nov 12 recap of Berlin mid-2027 cell target; Berlin still does not finish cells"
+      },
+      {
+        "url": "https://carboratory.com/news/tesla-berlin-battery-cell-production-mid-2027",
+        "kept": false,
+        "reason": "Nov 11 recap; Berlin 4680 still Construction, mid-2027 target not new this week"
+      },
+      {
+        "url": "https://cryptobriefing.com/tesla-battery-cell-production-germany-2027/",
+        "kept": false,
+        "reason": "Nov 11 recap of Berlin mid-2027 / 18 GWh target"
+      },
+      {
+        "url": "https://evxl.co/2026/12/08/tesla-4680-battery-chief-bonne-eggleston-leaves/",
+        "kept": false,
+        "reason": "Dec 8 recap of last-week Eggleston exit"
+      },
+      {
+        "url": "https://eletric-vehicles.com/tesla/tesla-giga-berlin-hits-full-7500-a-week-capacity-plant-manager-says/",
+        "kept": false,
+        "reason": "Dec 17 Berlin Model Y 7,500/week is productionDelivery; 4680 mention is first-half 2027 recap"
+      },
+      {
+        "url": "https://teslanorth.com/2026/12/10/tesla-matthews-dry-battery-settlement/",
+        "kept": false,
+        "reason": "Dec 10 recap of last-week Matthews settlement; seenUrl SEC filing"
+      },
+      {
+        "url": "https://www.basenor.com/blogs/news/giga-texas-runs-all-product-lines-as-4680-deliveries-arrive",
+        "kept": false,
+        "reason": "Nov 30 / Dec 1 drone note; orange-wrapped crates, contents unconfirmed, no output number"
+      },
+      {
+        "url": "https://www.basenor.com/blogs/news/giga-texas-scraps-early-cybercab-jigs-signaling-a-major-production-ramp",
+        "kept": false,
+        "reason": "Dec 11 Cybercab production story; 4680 crate deliveries unconfirmed and outside window"
+      },
+      {
+        "url": "https://insideevs.com/news/818076/tesla-battery-production-chief-exits/",
+        "kept": false,
+        "reason": "Dec 8 last-week Eggleston recap; Scott Kohn successor report is outside date window and unconfirmed by Tesla"
+      },
+      {
+        "url": "https://www.latestevnews.com/articles/tesla-4680-battery-chief-leaves-company",
+        "kept": false,
+        "reason": "Dec 10 last-week Eggleston / Kohn recap; no new output or yield"
+      },
+      {
+        "url": "https://news.bloomberglaw.com/esg/teslas-battery-production-chief-exits-amid-push-to-boost-output",
+        "kept": false,
+        "reason": "Dec 7 last-week Eggleston story; seenUrl Bloomberg"
+      },
+      {
+        "url": "https://teslanorth.com/2026/11/12/tesla-giga-berlin-battery-cell-production-mid-2027/",
+        "kept": false,
+        "reason": "Nov 12 Berlin mid-2027 cell target; stale, Berlin still ships electrodes to Texas"
+      },
+      {
+        "url": "https://www.skyisgood.com/tesla-dry-electrode-4680-competitors/",
+        "kept": false,
+        "reason": "Nov 3 explainer with Dec 10 Matthews update; last-week settlement recap, yield still undisclosed"
+      },
+      {
+        "url": "https://static.seekingalpha.com/uploads/sa_presentations/641/136641/original.pdf",
+        "kept": false,
+        "reason": "Q3 2026 deck; Texas 4680 >40 GWh Production and Berlin Construction already known"
+      }
+    ],
+    "considered": [
+      {
+        "title": "Giga Berlin hits 7,500 Model Ys a week; 4680 cells still first-half 2027",
+        "url": "https://eletric-vehicles.com/tesla/tesla-giga-berlin-hits-full-7500-a-week-capacity-plant-manager-says/",
+        "decision": "skip",
+        "reason": "in-window Dec 17 story is vehicle output (productionDelivery); 4680 line is a recap of the November mid-2027 / 18 GWh target, Berlin still does not finish cells"
+      },
+      {
+        "title": "Scott Kohn named battery-team lead after Eggleston exit",
+        "url": "https://insideevs.com/news/818076/tesla-battery-production-chief-exits/",
+        "decision": "skip",
+        "reason": "Dec 8 last-week recap of the Eggleston departure already filed; Tesla has not confirmed a successor; Automotive World instead claims the standalone 4680 team was dissolved"
+      },
+      {
+        "title": "Matthews dry-electrode settlement recap",
+        "url": "https://teslanorth.com/2026/12/10/tesla-matthews-dry-battery-settlement/",
+        "decision": "skip",
+        "reason": "seenUrl / last-week recap of Dec 9 SEC settlement; no volume target"
+      },
+      {
+        "title": "4680 chief Eggleston left with no new output figure",
+        "url": "https://electrek.co/2026/12/08/tesla-4680-battery-chief-bonne-eggleston-leaves/",
+        "decision": "skip",
+        "reason": "same title + category as last-week keyChange; Dec 8 outside date window"
+      },
+      {
+        "title": "Giga Texas 4680 crate deliveries continue",
+        "url": "https://www.basenor.com/blogs/news/giga-texas-scraps-early-cybercab-jigs-signaling-a-major-production-ramp",
+        "decision": "skip",
+        "reason": "Dec 11 Cybercab story; orange-wrapped 4680 crates have unconfirmed contents and no GWh, yield, or cell-count figure"
+      },
+      {
+        "title": "4680 capacity tops 40 GWh with yield still undisclosed",
+        "url": "https://elonosphere.com/Articles/3427/tesla-scraps-ai4-5-as-4680-capacity-tops-40-gwh-with-yield-still-undisclosed",
+        "decision": "skip",
+        "reason": "Dec 3 Q3 analysis; installed capacity is not a run rate and no new yield or output was published this week"
+      }
+    ],
+    "metricCandidates": [
+      {
+        "series": "battery4680",
+        "count": 40,
+        "decision": "reject",
+        "reason": "Q3 installed Texas 4680 capacity >40 GWh is not a run rate and did not change this week; Tesla still publishes no saleable GWh or yield"
+      }
+    ]
+  }
+}

@@ -1,0 +1,223 @@
+{
+  "categoryKey": "aiChip",
+  "date": "2026-12-19",
+  "filed": 0,
+  "skipReason": "No significant AI5/AI6/Dojo tape-out, yield, sample, or shipment news in the date window. Closest items were Terafab grant and hiring stories owned by other categories, plus older AI5/AI6 recaps.",
+  "status": "empty",
+  "searchLog": {
+    "queries": [
+      {
+        "q": "Tesla AI5 AI6 chip Samsung TSMC 2nm December 2026",
+        "tool": "web_search",
+        "hits": 5
+      },
+      {
+        "q": "Tesla Dojo AI chip production site:teslarati.com OR site:teslanorth.com OR site:teslaoracle.com December 2026",
+        "tool": "web_search",
+        "hits": 5
+      },
+      {
+        "q": "Tesla AI6 tape-out December 2026",
+        "tool": "web_search",
+        "hits": 5
+      },
+      {
+        "q": "Tesla AI5 chip Samsung TSMC production news December 12-19 2026",
+        "tool": "web_search",
+        "hits": 5
+      },
+      {
+        "q": "Tesla Dojo 3 chip training architecture December 2026",
+        "tool": "web_search",
+        "hits": 5
+      },
+      {
+        "q": "teslarati OR teslanorth Tesla AI5 AI6 Samsung Taylor December 2026",
+        "tool": "web_search",
+        "hits": 5
+      }
+    ],
+    "fetched": [
+      {
+        "url": "https://www.koreajoongangdaily.com/business/musk-confirms-samsung-tsmc-to-produce-future-ai6-chips/12606378",
+        "kept": false,
+        "reason": "April 2026 AI6 dual-foundry recap, outside date window"
+      },
+      {
+        "url": "https://www.koreaherald.com/article/10718955",
+        "kept": false,
+        "reason": "April 2026 AI5 tape-out recap, outside date window"
+      },
+      {
+        "url": "https://electrek.co/2026/07/13/samsung-taylor-fab-tesla-ai5-chip-2nm/",
+        "kept": false,
+        "reason": "July 2026 Samsung AI5 2nm story; Electrek-only and outside window"
+      },
+      {
+        "url": "https://www.reuters.com/business/autos-transportation/musk-says-tesla-may-tape-out-next-generation-ai6-chips-december-2026-03-19/",
+        "kept": false,
+        "reason": "March 2026 AI6 tape-out target; fetch returned 401"
+      },
+      {
+        "url": "https://www.automotiveworld.com/news/musk-eyes-december-ai6-tape-out-as-ai5-appears-unfinished/",
+        "kept": false,
+        "reason": "March 2026 AI6 tape-out target, outside date window"
+      },
+      {
+        "url": "https://teslanorth.com/2026/12/03/tesla-2026-shareholder-meeting-transcript-what-elon-musk-said/",
+        "kept": false,
+        "reason": "Dec 3 shareholder meeting recap; AI5 Q2 2027 volume hope already known"
+      },
+      {
+        "url": "https://teslanorth.com/2026/12/09/spacex-starlink-custom-chips-synopsys/",
+        "kept": false,
+        "reason": "seenUrl / last-week Synopsys unnamed SoC milestone"
+      },
+      {
+        "url": "https://www.teslarati.com/tesla-expansion-samsung-ai6-production-plans-report/",
+        "kept": false,
+        "reason": "March 2026 Samsung AI6 wafer-volume report, outside date window"
+      },
+      {
+        "url": "https://teslanorth.com/2026/12/18/tesla-texas-chip-research-fab-grant/",
+        "kept": false,
+        "reason": "Texas grant / Abbott / research-fab funding belongs to terafab"
+      },
+      {
+        "url": "https://teslanorth.com/2026/12/03/tesla-terafab-first-test-chip-june-2027/",
+        "kept": false,
+        "reason": "Dec 3 Terafab timeline; terafab ownership and outside window"
+      },
+      {
+        "url": "https://www.proactiveinvestors.com/companies/news/1089181/tesla-targets-december-2026-for-next-generation-ai6-chip-tape-out-1089181.html",
+        "kept": false,
+        "reason": "March 2026 AI6 December tape-out target; no completion this week"
+      },
+      {
+        "url": "https://shattered.io/tesla-ai4-ai5-ai6-chips-musk-12-month-cadence-10x-growth-unconfirmed/",
+        "kept": false,
+        "reason": "November 2026 analysis; no new AI6 tape-out confirmation"
+      },
+      {
+        "url": "https://eletric-vehicles.com/tesla/musk-details-ai6-and-ai6-5-chip-performance-and-production-plans/",
+        "kept": false,
+        "reason": "April 2026 AI6/AI6.5 specs recap, outside date window"
+      },
+      {
+        "url": "https://finance.yahoo.com/technology/articles/elon-musk-said-d-buy-210207676.html",
+        "kept": false,
+        "reason": "Samsung/TSMC Texas capex; no Tesla tape-out, yield, sample, or shipment"
+      },
+      {
+        "url": "https://sdvatlas.com/news/2026-12-12-tesla-recruiting-samsung-texas-2nm-engineers-ai5-ai6/",
+        "kept": false,
+        "reason": "Hiring recap of Dec 10 Maeil report; no confirmed yield or schedule change"
+      },
+      {
+        "url": "https://chipdispatch.com/articles/16-5-billion-at-stake-as-tesla-recruits-samsung-taylor-engineers",
+        "kept": false,
+        "reason": "Secondary hiring commentary; Samsung announced no production delay"
+      },
+      {
+        "url": "https://eastasiabrief.com/semiconductors/samsung-guards-16-5b-tesla-foundry-deal-against-house-2314",
+        "kept": false,
+        "reason": "Unverified aggregator; trial-wafer claim lacks Tier 1 corroboration"
+      },
+      {
+        "url": "https://evxl.co/2026/12/19/tesla-texas-40-million-grant-giga-texas-chip-research-fab/",
+        "kept": false,
+        "reason": "Same Texas grant story; terafab ownership"
+      },
+      {
+        "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/tesla-unveils-ai-accelerator-roadmap-adopts-new-si-branding-in-super-intelligence-push-si6-to-bring-80x-more-compute-performance-dojo-3-headed-to-space",
+        "kept": false,
+        "reason": "seenUrl; November 2026 SI/Dojo 3 roadmap, no new Dojo status"
+      },
+      {
+        "url": "https://www.aireport.net/Gn_7b813278c463",
+        "kept": false,
+        "reason": "November 2026 Dojo 3 recap; fetch timed out"
+      },
+      {
+        "url": "https://thesiliconledger.com/industry/tesla-charts-path-to-80x-performance-gains-with-rebranded-si-accelerator-lineup",
+        "kept": false,
+        "reason": "November 2026 SI/Dojo 3 recap, outside date window"
+      },
+      {
+        "url": "https://remount.co/transcripts/tesla/2026-annual-meeting",
+        "kept": false,
+        "reason": "Dec 3 meeting transcript; Dojo 3 still described as important, no new chip milestone"
+      },
+      {
+        "url": "https://www.tomshardware.com/tech-industry/manufacturing/elon-musks-terafab-and-tsmc-move-to-poach-chip-engineers-from-samsungs-texas-operations-usd200-000-pay-offers-and-stock-options-threaten-taylor-fabs-2027-2nm-ramp",
+        "kept": false,
+        "reason": "Terafab/TSMC hiring from Samsung Taylor; no confirmed yield or ramp change"
+      },
+      {
+        "url": "https://sammyguru.com/samsung-taylor-chip-plant-trial-operations/",
+        "kept": false,
+        "reason": "November 2026 preview that Taylor trial ops could start in December; no in-window confirmation"
+      },
+      {
+        "url": "https://finance.yahoo.com/technology/ai/articles/musk-says-tesla-ai5-chip-173457562.html",
+        "kept": false,
+        "reason": "Dec 4 recap of AI5 Q2 2027 volume hope, before date window"
+      },
+      {
+        "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-says-terafab-produce-1-130226764.html",
+        "kept": false,
+        "reason": "Dec 5 Terafab capex recap; terafab ownership and before window"
+      },
+      {
+        "url": "https://teslanorth.com/2026/12/11/tesla-terafab-samsung-taylor-chip-hiring/",
+        "kept": false,
+        "reason": "Dec 11 Terafab hiring story; Samsung has not confirmed a delay"
+      }
+    ],
+    "considered": [
+      {
+        "title": "Tesla recruiting Samsung Taylor engineers for Terafab",
+        "url": "https://teslanorth.com/2026/12/11/tesla-terafab-samsung-taylor-chip-hiring/",
+        "decision": "skip",
+        "reason": "Closest in-window chip-adjacent story. Hiring for Terafab; TeslaNorth says Samsung has not confirmed a production delay and the AI6 deal is unchanged. Best owner is terafab or jobPostings, not a new AI5/AI6 yield or shipment."
+      },
+      {
+        "title": "Texas $40M grant for Giga Texas chip research fab",
+        "url": "https://teslanorth.com/2026/12/18/tesla-texas-chip-research-fab-grant/",
+        "decision": "skip",
+        "reason": "In date window, but Abbott grant / research-fab funding is terafab ownership. No AI5 or AI6 tape-out, sample, or volume change."
+      },
+      {
+        "title": "Samsung and TSMC plan $156B Texas investments",
+        "url": "https://finance.yahoo.com/technology/articles/elon-musk-said-d-buy-210207676.html",
+        "decision": "skip",
+        "reason": "In-window foundry capex. Samsung Taylor mass production still targeted for 2027; no Tesla-specific wafer, yield, sample, or shipment update. TSMC Brazos site is not an AI5/AI6 production milestone."
+      },
+      {
+        "title": "AI6 December 2026 tape-out target",
+        "url": "https://www.proactiveinvestors.com/companies/news/1089181/tesla-targets-december-2026-for-next-generation-ai6-chip-tape-out-1089181.html",
+        "decision": "skip",
+        "reason": "March target only. No source this week confirmed AI6 tape-out, samples, or production."
+      },
+      {
+        "title": "Synopsys says Tesla reached an unnamed final SoC milestone",
+        "url": "https://teslanorth.com/2026/12/09/spacex-starlink-custom-chips-synopsys/",
+        "decision": "skip",
+        "reason": "seenUrl / last-week recap; Synopsys still unnamed the chip and gave no production date."
+      },
+      {
+        "title": "Dojo 3 remains in development",
+        "url": "https://remount.co/transcripts/tesla/2026-annual-meeting",
+        "decision": "skip",
+        "reason": "No new Dojo architecture, tape-out, or production news in the date window. Dec 3 meeting only restated that Dojo 3 is important."
+      },
+      {
+        "title": "Samsung Taylor trial wafers this month",
+        "url": "https://eastasiabrief.com/semiconductors/samsung-guards-16-5b-tesla-foundry-deal-against-house-2314",
+        "decision": "skip",
+        "reason": "Aggregator claim of trial wafers and unrelated merger collapse. No Tier 1 confirmation of a Tesla AI5/AI6 sample or yield result this week."
+      }
+    ],
+    "metricCandidates": []
+  }
+}

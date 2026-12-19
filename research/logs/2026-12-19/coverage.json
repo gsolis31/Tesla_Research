@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-19",
+  "weekOf": "2026-12-14",
+  "dateFrom": "2026-12-12",
+  "dateTo": "2026-12-19",
+  "candidates": [
+    {
+      "title": "EU member states vote to approve Tesla Assisted Driving across the bloc",
+      "url": "https://teslanorth.com/2026/12/15/tesla-assisted-driving-eu-approval-vote",
+      "date": "2026-12-15",
+      "likelyCategory": "fsd",
+      "whyItMightMatter": "TCMV vote passed; RDW says type approval is valid EU-wide, but Commission publication and software rollout are still pending"
+    },
+    {
+      "title": "EU approval still waits on Commission publication; Oracle expects rollout late January or early February",
+      "url": "https://www.teslaoracle.com/2026/12/17/eu-approves-tesla-assisted-driving-fsd-supervised-next-steps-and-expected-rollout-timeline",
+      "date": "2026-12-17",
+      "likelyCategory": "fsd",
+      "whyItMightMatter": "Vote is not a customer rollout; publication plus about 20 days still sits between approval and cars getting the software"
+    },
+    {
+      "title": "Holiday Update ships FSD v15.1.1 to customer HW4 cars, first v15 wave beyond Model Y and Cybertruck",
+      "url": "https://www.teslarati.com/tesla-rolls-out-2026-holiday-update-new-fsd-features-christmas-theming-roadster-game",
+      "date": "2026-12-14",
+      "likelyCategory": "fsdv15",
+      "whyItMightMatter": "Last week v15.1 was still an employee build; this is the first customer Holiday Update wave with v15.1.1"
+    },
+    {
+      "title": "Holiday Update 2026.44.25 goes wide to HW3 and non-FSD HW4 cars; about 10% of the fleet by Dec 15",
+      "url": "https://www.teslaoracle.com/2026/12/15/tesla-holiday-update-2026-44-25-goes-wide-release-for-legacy-hw3-and-non-fsd-hw4-cars-globally",
+      "date": "2026-12-15",
+      "likelyCategory": "fsdv15",
+      "whyItMightMatter": "Wide holiday firmware is not the same as FSD v15; HW3 cars still do not get Reality View"
+    },
+    {
+      "title": "FSD v15.1.2 reaches more AI4 cars; one driver reports Mad Max showing 90 mph",
+      "url": "https://teslanorth.com/2026/12/17/tesla-fsd-15-1-2-rollout-mad-max-90-mph",
+      "date": "2026-12-17",
+      "likelyCategory": "fsdv15",
+      "whyItMightMatter": "v15.1.2 notes match v15.1.1; Teslascope shows a widening 2026.44.25.7 wave, and the 90 mph Mad Max claim is an owner report"
+    },
+    {
+      "title": "Driverless Cybercab hits a Round Rock barrier; Tesla suspends Robotaxi there two weeks after expansion",
+      "url": "https://electrek.co/2026/12/16/tesla-suspends-robotaxi-in-round-rock-tx-after-crash-just-2-weeks-into-service",
+      "date": "2026-12-16",
+      "likelyCategory": "cybercab",
+      "whyItMightMatter": "First reported in-service Cybercab crash this window, followed by Round Rock/Pflugerville service blocked and reported high-speed-road limits"
+    },
+    {
+      "title": "NHTSA is aware of the Round Rock Cybercab crash and has not opened a formal investigation",
+      "url": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion",
+      "date": "2026-12-17",
+      "likelyCategory": "cybercab",
+      "whyItMightMatter": "Federal regulator contact without a new probe; Round Rock police still waiting on Tesla video"
+    },
+    {
+      "title": "California DMV is reviewing Tesla's driverless testing permit application",
+      "url": "https://electrek.co/2026/12/16/tesla-california-driverless-testing-permit",
+      "date": "2026-12-16",
+      "likelyCategory": "cybercab",
+      "whyItMightMatter": "Application is under review, not granted; Bay Area service still uses a safety driver and would still need deployment and CPUC permits"
+    },
+    {
+      "title": "House sends Connected Vehicle Security Act China-built car ban to Trump",
+      "url": "https://teslanorth.com/2026/12/17/congress-china-built-car-ban-tesla",
+      "date": "2026-12-17",
+      "likelyCategory": "productionDelivery",
+      "whyItMightMatter": "If enacted, vehicle restrictions start Jan 1 2027; U.S.-built Teslas stay on lots, but Shanghai-built cars remain the exposure"
+    },
+    {
+      "title": "Musk endorses Optimus robots eventually cleaning Cybercabs; public Optimus date still end of 2027",
+      "url": "https://www.investors.com/news/tesla-elon-musk-optimus-cybercab-robotaxi-ai",
+      "date": "2026-12-16",
+      "likelyCategory": "optimus",
+      "whyItMightMatter": "A 100-emoji reply is not a deployment; IBD still dates public Optimus to end of 2027"
+    }
+  ],
+  "searchLog": {
+    "queries": [
+      { "q": "site:teslarati.com Tesla December 2026", "tool": "web_search", "hits": 5 },
+      { "q": "site:teslanorth.com Tesla December 2026", "tool": "web_search", "hits": 5 },
+      { "q": "site:teslaoracle.com Tesla December 2026", "tool": "web_search", "hits": 5 },
+      { "q": "Tesla NHTSA NTSB Cybercab FSD Optimus December 2026", "tool": "web_search", "hits": 5 },
+      { "q": "Tesla December 12-19 2026 robotaxi FSD Optimus AI5 4680 Terafab deliveries", "tool": "web_search", "hits": 5 },
+      { "q": "site:electrek.co Tesla December 2026 Cybercab California DMV Optimus Terafab 4680", "tool": "web_search", "hits": 5 }
+    ],
+    "fetched": [
+      { "url": "https://www.teslarati.com/tesla-rolls-out-2026-holiday-update-new-fsd-features-christmas-theming-roadster-game", "kept": true },
+      { "url": "https://www.teslarati.com/tesla-full-self-driving-v15-1-2-unsupervised-within-reach", "kept": false },
+      { "url": "https://www.teslarati.com/tesla-assisted-driving-wins-eu-epproval-expansion", "kept": false },
+      { "url": "https://teslanorth.com/2026/12/15/tesla-assisted-driving-eu-approval-vote", "kept": true },
+      { "url": "https://teslanorth.com/2026/12/17/tesla-fsd-15-1-2-rollout-mad-max-90-mph", "kept": true },
+      { "url": "https://teslanorth.com/2026/12/17/congress-china-built-car-ban-tesla", "kept": true },
+      { "url": "https://www.teslaoracle.com/2026/12/14/tesla-starts-the-rollout-of-the-2026-holiday-update-with-fsd-v15-1-1-to-hw4-ai4-cars-first-impressions-release-notes", "kept": false },
+      { "url": "https://www.teslaoracle.com/2026/12/17/eu-approves-tesla-assisted-driving-fsd-supervised-next-steps-and-expected-rollout-timeline", "kept": true },
+      { "url": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion", "kept": true },
+      { "url": "https://www.investors.com/news/tesla-elon-musk-optimus-cybercab-robotaxi-ai", "kept": true },
+      { "url": "https://eastasiabrief.com/robotics/tesla-routes-initial-ai5-chips-optimus-robot-passenger-cars-2262", "kept": false },
+      { "url": "https://www.teslaoracle.com/2026/12/15/tesla-holiday-update-2026-44-25-goes-wide-release-for-legacy-hw3-and-non-fsd-hw4-cars-globally", "kept": true },
+      { "url": "https://victorcaballero.com/tesla-cybercab-robotaxi-weekly-update-december-17-2026", "kept": false },
+      { "url": "https://electrek.co/2026/12/16/tesla-california-driverless-testing-permit", "kept": true },
+      { "url": "https://electrek.co/2026/12/16/tesla-suspends-robotaxi-in-round-rock-tx-after-crash-just-2-weeks-into-service", "kept": true }
+    ]
+  }
+}

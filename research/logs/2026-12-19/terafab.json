@@ -1,0 +1,218 @@
+{
+  "categoryKey": "terafab",
+  "date": "2026-12-19",
+  "filed": 2,
+  "skipReason": null,
+  "status": "ok",
+  "searchLog": {
+    "queries": [
+      {
+        "q": "Tesla Terafab Grimes County construction December 2026",
+        "tool": "web_search",
+        "hits": 5
+      },
+      {
+        "q": "site:teslarati.com Terafab 2026",
+        "tool": "web_search",
+        "hits": 5
+      },
+      {
+        "q": "site:teslanorth.com Terafab December 2026",
+        "tool": "web_search",
+        "hits": 5
+      },
+      {
+        "q": "Tesla $40 million Texas Semiconductor Innovation Fund Giga Texas research fab Abbott December 18 2026",
+        "tool": "web_search",
+        "hits": 5
+      },
+      {
+        "q": "Terafab Grimes County KBTX Houston Chronicle December 2026 groundwater permit concrete plant",
+        "tool": "web_search",
+        "hits": 5
+      },
+      {
+        "q": "Electrek Tesla Terafab December 2026",
+        "tool": "web_search",
+        "hits": 5
+      }
+    ],
+    "fetched": [
+      {
+        "url": "https://www.kbtx.com/2026/12/17/new-satellite-images-reveal-terafab-development-amid-new-gibbons-creek-transmission-station-plans/",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://grimesgrowthwatch.beehiiv.com/p/spacex-pays-grimes-20-million-a-year-what-will-tsmc-pay-brazos",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://teslanorth.com/2026/12/18/tesla-texas-chip-research-fab-grant/",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://gov.texas.gov/news/post/governor-abbott-announces-texas-semiconductor-innovation-fund-grant-to-tesla",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://www.tomshardware.com/tech-industry/semiconductors/teslas-r-and-d-terafab-chip-fab-cost-jumps-167-percent-to-usd8-billion-in-under-eight-months-massive-2-million-square-foot-fab-is-larger-than-americas-largest-chip-research-complex",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://eletric-vehicles.com/tesla/teslas-giga-texas-chip-fab-put-at-8-billion-vs-musks-earlier-3-billion-ish/",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://www.bizjournals.com/austin/news/2026/12/18/tesla-texas-grant-gigafactory-semiconductor-chips.html",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://www.statesman.com/business/article/tesla-semiconductor-grant-austin-22587953.php",
+        "kept": false,
+        "reason": "fetch failed: 402 Payment Required"
+      },
+      {
+        "url": "https://www.bloomberg.com/news/articles/2026-04-22/musk-to-spend-3-billion-on-research-fab-use-intel-technology",
+        "kept": false,
+        "reason": "fetch timed out; April 2026 background outside date window"
+      },
+      {
+        "url": "https://www.houstonchronicle.com/news/houston-texas/space/article/elon-musk-terafab-grimes-county-growth-22476919.php",
+        "kept": false,
+        "reason": "seenUrl / last-week recap; fetch failed 402"
+      },
+      {
+        "url": "https://teslanorth.com/2026/12/11/tesla-terafab-samsung-taylor-chip-hiring/",
+        "kept": false,
+        "reason": "Samsung Taylor hiring belongs to aiChip / jobPostings; original date before window"
+      },
+      {
+        "url": "https://semiwiki.com/forum/threads/terafab%E2%80%99s-texas-construction-window-runs-through-2028.26348/",
+        "kept": false,
+        "reason": "December 2 recap of already-known construction window"
+      },
+      {
+        "url": "https://www.kbtx.com/2026/11/25/terafabs-growing-footprint-comes-into-view-along-highway-30/",
+        "kept": false,
+        "reason": "seenUrl"
+      },
+      {
+        "url": "https://www.kxxv.com/news/local-news/in-your-neighborhood/grimes-county/spacex-terafab-breaks-ground-in-grimes-county-as-construction-permits-advance-for-major-project",
+        "kept": false,
+        "reason": "seenUrl"
+      },
+      {
+        "url": "https://www.teslarati.com/elon-musk-terafab-project-everything-you-need-to-know/",
+        "kept": false,
+        "reason": "March 2026 background, outside date window"
+      },
+      {
+        "url": "https://www.teslarati.com/elon-musk-lanuches-terafab-tesla-spacexai-chip-factory/",
+        "kept": false,
+        "reason": "March 2026 background, outside date window"
+      },
+      {
+        "url": "https://www.teslarati.com/space-finally-faced-the-people-living-next-to-its-next-terafab-mega-project/",
+        "kept": false,
+        "reason": "seenUrl"
+      },
+      {
+        "url": "https://www.teslarati.com/elon-musk-shuts-down-talk-of-tsmc-taking-over-terafab/",
+        "kept": false,
+        "reason": "seenUrl"
+      },
+      {
+        "url": "https://www.teslarati.com/tesla-terafab-ai-chip-factory/",
+        "kept": false,
+        "reason": "March 2026 background, outside date window"
+      },
+      {
+        "url": "https://teslanorth.com/2026/12/03/tesla-terafab-first-test-chip-june-2027/",
+        "kept": false,
+        "reason": "December 3 shareholder recap, outside date window"
+      },
+      {
+        "url": "https://teslanorth.com/2026/12/03/tesla-2026-shareholder-meeting-transcript-what-elon-musk-said/",
+        "kept": false,
+        "reason": "December 3 transcript, outside date window"
+      },
+      {
+        "url": "https://teslanorth.com/2026/12/02/tesla-intel-terafab-backup-chip-report/",
+        "kept": false,
+        "reason": "seenUrl"
+      },
+      {
+        "url": "https://www.kbtx.com/2026/09/24/terafab-may-not-be-impacted-by-gov-abbotts-pause-data-centers/",
+        "kept": false,
+        "reason": "seenUrl"
+      },
+      {
+        "url": "https://texasdatacenter.org/facility/spacex-terafab-anderson/",
+        "kept": false,
+        "reason": "record last updated December 11, before date window"
+      },
+      {
+        "url": "https://electrek.co/2026/12/02/tesla-spacex-terafab-merger-delay-asml-intel/",
+        "kept": false,
+        "reason": "December 2 ASML/Intel recap; Electrek-only corroboration; outside window"
+      },
+      {
+        "url": "https://www.electronicsweekly.com/news/business/terafab-hitch-sends-tesla-to-intel-for-foundry-talks-2026-12/",
+        "kept": false,
+        "reason": "December 3 Intel foundry recap, outside date window; foundry talks belong to aiChip"
+      }
+    ],
+    "considered": [
+      {
+        "title": "Texas puts Tesla's Austin research fab at $8 billion and awards a $40 million grant",
+        "url": "https://gov.texas.gov/news/post/governor-abbott-announces-texas-semiconductor-innovation-fund-grant-to-tesla",
+        "decision": "file",
+        "reason": "new Abbott/North Campus development in date window; terafab owns construction, permits, and Abbott decisions"
+      },
+      {
+        "title": "Satellite images show Terafab land clearing and a concrete structure, still no fab shell",
+        "url": "https://www.kbtx.com/2026/12/17/new-satellite-images-reveal-terafab-development-amid-new-gibbons-creek-transmission-station-plans/",
+        "decision": "file",
+        "reason": "new in-window construction reporting with satellite evidence of clearing, access roads, and a concrete structure"
+      },
+      {
+        "title": "SpaceX pays Grimes $20 million a year. What will TSMC pay Brazos?",
+        "url": "https://grimesgrowthwatch.beehiiv.com/p/spacex-pays-grimes-20-million-a-year-what-will-tsmc-pay-brazos",
+        "decision": "skip",
+        "reason": "single-source newsletter; land-count and unpublished road survey are useful context but not independently corroborated this week; TSMC Brazos JETI is not Terafab"
+      },
+      {
+        "title": "Tesla Is Recruiting Samsung Chip Talent for Terafab",
+        "url": "https://teslanorth.com/2026/12/11/tesla-terafab-samsung-taylor-chip-hiring/",
+        "decision": "skip",
+        "reason": "Samsung Taylor hiring is owned by aiChip / jobPostings; original report dated December 11"
+      },
+      {
+        "title": "Grimes County is already short on ambulances and fire radios as Terafab clears land",
+        "url": "https://houstonchronicle.com/news/houston-texas/space/article/elon-musk-terafab-grimes-county-growth-22476919.php",
+        "decision": "skip",
+        "reason": "seenUrl / last-week recap"
+      },
+      {
+        "title": "Terafab, Musk's case for a Tesla-SpaceX merger, is already slipping",
+        "url": "https://electrek.co/2026/12/02/tesla-spacex-terafab-merger-delay-asml-intel/",
+        "decision": "skip",
+        "reason": "outside date window; ASML tool delay and Intel foundry talks are chip-process stories"
+      },
+      {
+        "title": "Tesla Lays Out Its Plan to Make a Million Wafers a Month",
+        "url": "https://teslanorth.com/2026/12/03/tesla-terafab-first-test-chip-june-2027/",
+        "decision": "skip",
+        "reason": "December 3 shareholder recap, outside date window; volume silicon dates belong to aiChip"
+      }
+    ],
+    "metricCandidates": []
+  }
+}

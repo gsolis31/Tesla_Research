@@ -1,0 +1,155 @@
+{
+  "date": "2026-12-19",
+  "weekOf": "2026-12-14",
+  "stage": "curated",
+  "agents": {
+    "cybercab": {
+      "status": "ok",
+      "filed": 3,
+      "queries": 6,
+      "fetched": 37,
+      "considered": 11,
+      "skipped": 8,
+      "lintErrors": 0,
+      "lintWarnings": 1,
+      "skipReason": null,
+      "errorCodes": []
+    },
+    "fsd": {
+      "status": "ok",
+      "filed": 5,
+      "queries": 6,
+      "fetched": 29,
+      "considered": 13,
+      "skipped": 8,
+      "lintErrors": 0,
+      "lintWarnings": 0,
+      "skipReason": null,
+      "errorCodes": []
+    },
+    "optimus": {
+      "status": "ok",
+      "filed": 3,
+      "queries": 6,
+      "fetched": 24,
+      "considered": 13,
+      "skipped": 10,
+      "lintErrors": 0,
+      "lintWarnings": 0,
+      "skipReason": null,
+      "errorCodes": []
+    },
+    "fsdv15": {
+      "status": "ok",
+      "filed": 4,
+      "queries": 6,
+      "fetched": 27,
+      "considered": 13,
+      "skipped": 9,
+      "lintErrors": 0,
+      "lintWarnings": 0,
+      "skipReason": null,
+      "errorCodes": []
+    },
+    "productionDelivery": {
+      "status": "ok",
+      "filed": 2,
+      "queries": 6,
+      "fetched": 30,
+      "considered": 11,
+      "skipped": 9,
+      "lintErrors": 0,
+      "lintWarnings": 1,
+      "skipReason": null,
+      "errorCodes": []
+    },
+    "aiChip": {
+      "status": "empty",
+      "filed": 0,
+      "queries": 6,
+      "fetched": 27,
+      "considered": 7,
+      "skipped": 7,
+      "lintErrors": 0,
+      "lintWarnings": 0,
+      "skipReason": "No significant AI5/AI6/Dojo tape-out, yield, sample, or shipment news in the date window. Closest items were Terafab grant and hiring stories owned by other categories, plus older AI5/AI6 recaps.",
+      "errorCodes": []
+    },
+    "battery4680": {
+      "status": "empty",
+      "filed": 0,
+      "queries": 6,
+      "fetched": 23,
+      "considered": 6,
+      "skipped": 6,
+      "lintErrors": 0,
+      "lintWarnings": 0,
+      "skipReason": "No significant news found in date range",
+      "errorCodes": []
+    },
+    "terafab": {
+      "status": "ok",
+      "filed": 2,
+      "queries": 6,
+      "fetched": 26,
+      "considered": 7,
+      "skipped": 5,
+      "lintErrors": 0,
+      "lintWarnings": 0,
+      "skipReason": null,
+      "errorCodes": []
+    },
+    "jobPostings": {
+      "status": "ok",
+      "filed": 2,
+      "queries": 6,
+      "fetched": 17,
+      "considered": 13,
+      "skipped": 11,
+      "lintErrors": 0,
+      "lintWarnings": 0,
+      "skipReason": null,
+      "errorCodes": []
+    }
+  },
+  "lint": {
+    "rawErrors": 0,
+    "rawWarnings": 2,
+    "report": "/workspace/research/logs/2026-12-19/lint-raw.json",
+    "curatedErrors": 0,
+    "curatedWarnings": 0,
+    "curatedReport": "/workspace/research/logs/2026-12-19/lint-curated.json"
+  },
+  "coverage": {
+    "status": "ok",
+    "candidates": 10,
+    "covered": 8,
+    "ignored": 0,
+    "gapCount": 2,
+    "queries": 6,
+    "gaps": [
+      {
+        "title": "California DMV is reviewing Tesla's driverless testing permit application",
+        "url": "https://electrek.co/2026/12/16/tesla-california-driverless-testing-permit",
+        "likelyCategory": "cybercab"
+      },
+      {
+        "title": "House sends Connected Vehicle Security Act China-built car ban to Trump",
+        "url": "https://teslanorth.com/2026/12/17/congress-china-built-car-ban-tesla",
+        "likelyCategory": "productionDelivery"
+      }
+    ]
+  },
+  "curator": {
+    "accepted": 23,
+    "duplicatesRemoved": 0,
+    "sentimentCorrected": 0,
+    "weakClaimsRejected": 0,
+    "totalKeyChanges": 23,
+    "lintErrors": 0,
+    "lintWarnings": 0,
+    "errorCodes": [],
+    "skipReason": null,
+    "trends": 4
+  }
+}
