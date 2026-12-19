@@ -53,7 +53,7 @@ function App() {
                 };
               }}
             />
-            <h1 className="text-5xl font-bold text-white m-0">
+            <h1 className="text-2xl sm:text-4xl md:text-5xl font-bold text-white m-0">
               Tesla Investor Tracking Dashboard
             </h1>
           </div>
@@ -63,12 +63,12 @@ function App() {
         </div>
       </header>
 
-      <div className="px-1">
-        {/* Stock Price Tile */}
-        <div className="mb-3 text-center">
-          <StockPriceTile />
-        </div>
+      {/* Stock Price Tile */}
+      <div className="mb-3 px-0 text-center">
+        <StockPriceTile />
+      </div>
 
+      <div className="px-1">
         {/* Navigation Tabs */}
         <div className="mb-6">
           <div className="flex gap-2 border-b border-gray-700 overflow-x-auto">

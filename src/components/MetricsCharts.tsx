@@ -89,12 +89,12 @@ function MetricsCharts({ data }: Props) {
     ],
   }
 
-  // Active robotaxi fleet only (never DMV registrations)
+  // Tracked fleet = sum of verified city sighting floors, never DMV registrations
   const robotaxiFleetChartData = {
     labels: data.metrics.robotaxiFleet.data.map((d) => d.date),
     datasets: [
       {
-        label: 'Active in-service fleet',
+        label: 'City sighting-floor sum',
         data: data.metrics.robotaxiFleet.data.map((d) => d.count),
         backgroundColor: 'rgba(34, 197, 94, 0.15)',
         borderColor: '#22c55e',
@@ -154,7 +154,8 @@ function MetricsCharts({ data }: Props) {
 
   // Same plot height for all four charts (and fixed header band so cards align)
   const chartPlotClass = 'h-80 md:h-96'
-  const chartHeaderClass = 'min-h-[4.5rem] mb-3'
+  const chartHeaderClass = 'min-h-[6.5rem] mb-3'
+  const fleetBreakdown = data.metrics.robotaxiFleet.breakdown
 
   return (
     <div className="space-y-8">
@@ -182,12 +183,14 @@ function MetricsCharts({ data }: Props) {
           </div>
         </div>
 
-        {/* Active Robotaxi Fleet */}
+        {/* Tracked Robotaxi Fleet */}
         <div className="bg-gray-800 p-6 rounded-lg border border-gray-700 flex flex-col">
           <div className={chartHeaderClass}>
-            <h3 className="text-lg font-bold mb-1">Active Robotaxi Fleet</h3>
+            <h3 className="text-lg font-bold mb-1">Tracked Robotaxi Fleet</h3>
             <p className="text-xs text-gray-400">
-              In service (rides / online) — not DMV registrations
+              City sighting-floor sum from Robotaxi Tracker. Includes active cities
+              with a verified count, including safety-monitor Bay Area. Not an
+              official Tesla dispatch census and not the Texas authorization roster.
               {latestActive && (
                 <span className="text-green-400/90">
                   {' '}
@@ -196,6 +199,13 @@ function MetricsCharts({ data }: Props) {
                 </span>
               )}
             </p>
+            {fleetBreakdown && (
+              <p className="text-xs text-gray-500 mt-1">
+                {fleetBreakdown.unsupervised ?? '—'} unsupervised/mixed
+                {' + '}
+                {fleetBreakdown.safetyMonitor ?? '—'} safety-monitor Bay Area
+              </p>
+            )}
           </div>
           <div className={chartPlotClass}>
             <Line data={robotaxiFleetChartData} options={fleetOptions} />
@@ -213,9 +223,7 @@ function MetricsCharts({ data }: Props) {
                   {' '}
                   · Latest: <strong>{latestReg.count}</strong>
                   <span className="text-gray-500"> ({latestReg.date})</span>
-                  {latestActive && (
-                    <span className="text-gray-500"> · active ~{latestActive.count}</span>
-                  )}
+                  <span className="text-gray-500"> · not the city sighting-floor sum</span>
                 </span>
               ) : null}
             </p>
@@ -351,10 +359,12 @@ function CityTable({ cities, summary }: { cities: any[]; summary: any }) {
           {summary.mappedOnly > 0 ? ` · ${summary.mappedOnly} mapped-only` : ''}
         </span>
         <p className="text-xs text-gray-500 mt-2">
-          Active = status “active” and activeVehicles &gt; 0. Gray “old snapshot” rows are
-          the July 15, 2026 hand count. A weekly city update replaces a row only with a
-          sighting floor or a company in-service figure. Texas DMV registrations stay on
-          the registration chart ({summary.totalActiveVehicles} ≠ registry counts).
+          Active = status “active” and activeVehicles &gt; 0. The tracked-fleet chart
+          sums these active city counts, including safety-monitor Bay Area.
+          Gray “old snapshot” rows are the July 15, 2026 hand count. A weekly city
+          update replaces a row only with a sighting floor or a company figure.
+          Texas authorization counts stay on the registration chart
+          ({summary.totalActiveVehicles} is not a roster count).
         </p>
       </div>
     </div>

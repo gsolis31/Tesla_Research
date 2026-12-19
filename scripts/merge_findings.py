@@ -181,8 +181,10 @@ def merge_metrics(main_data: dict, findings: dict) -> dict:
     """
     Merge metric data points (append-only, no duplicates).
 
-    robotaxiFleet = active in-service vehicles only.
-    robotaxiRegistered = DMV/registry counts (never mixed into active series).
+    robotaxiFleet = sum of verified city sighting floors (not a dispatch census).
+    robotaxiRegistered = DMV/registry counts (never mixed into the tracked series).
+    Researcher robotaxiFleet points are ignored here; the chart series is
+    recomputed from robotaxiCities after city rows merge.
     """
     metrics_updates = findings['findings'].get('metrics', {})
 
@@ -245,37 +247,146 @@ def merge_metrics(main_data: dict, findings: dict) -> dict:
             continue
 
         if metric_name == 'robotaxiFleet':
-            active_pts = []
-            reg_pts = []
-            for point in new_points:
-                if looks_like_registration(point):
-                    reg_pts.append(point)
-                else:
-                    active_pts.append(point)
+            # Keep the old safety net: registry dumps still move to robotaxiRegistered.
+            # Do not append press-estimate or other researcher fleet points onto the
+            # city sighting-floor series.
+            reg_pts = [point for point in new_points if looks_like_registration(point)]
+            skipped = len(new_points) - len(reg_pts)
+            if skipped:
+                print(f"⚠ Ignored {skipped} researcher robotaxiFleet point(s); chart uses city sighting-floor sum")
             if reg_pts:
                 print(f"⚠ Re-routed {len(reg_pts)} registration point(s) → robotaxiRegistered")
                 n = append_points('robotaxiRegistered', reg_pts)
                 if n:
                     print(f"✓ Added {n} new robotaxiRegistered data points")
-            new_points = active_pts
-            if not new_points:
-                continue
+            continue
 
         added = append_points(metric_name, new_points)
         if added > 0:
             print(f"✓ Added {added} new {metric_name} data points")
-            if metric_name == 'robotaxiFleet' and main_data['metrics']['robotaxiFleet']['data']:
-                latest = main_data['metrics']['robotaxiFleet']['data'][-1]
-                main_data['metrics']['robotaxiFleet'].setdefault('breakdown', {})
-                main_data['metrics']['robotaxiFleet']['breakdown']['active'] = latest['count']
 
     main_data = merge_city_fleet(main_data, findings)
+    point_date = findings.get('date') or main_data.get('lastUpdated')
+    main_data = upsert_city_sighting_fleet_point(main_data, point_date)
     return main_data
 
 
 CITY_FLEET_BASIS = {'sighting-floor', 'company'}
 CITY_STATUS = {'active', 'mapped'}
 CITY_SERVICE = {'unsupervised', 'mixed', 'safety-monitor-only'}
+CITY_SUM_BASIS = {'sighting-floor', 'company'}
+
+FLEET_SERIES_TITLE = 'Tracked Robotaxi Fleet (city sighting-floor sum)'
+FLEET_SERIES_TARGET = (
+    'Keep the city sighting-floor sum current after every weekly update. '
+    'This is not an official Tesla dispatch census.'
+)
+FLEET_SERIES_DEFINITION = (
+    'Sum of active city rows with a verified numeric count and basis '
+    'sighting-floor or company. Includes safety-monitor Bay Area. '
+    'Excludes mapped-only or historical rows with no current count. '
+    'Not an official Tesla dispatch census and not the Texas authorization roster.'
+)
+
+
+def included_city_sighting_rows(cities: list) -> list:
+    """Active cities with a verified numeric sighting-floor or company count."""
+    included = []
+    for city in cities or []:
+        count = city.get('activeVehicles')
+        if city.get('status') != 'active':
+            continue
+        if not isinstance(count, int) or count <= 0:
+            continue
+        if city.get('basis') not in CITY_SUM_BASIS:
+            continue
+        included.append(city)
+    return included
+
+
+def city_sighting_floor_breakdown(cities_obj: dict) -> dict:
+    """Return the inclusion-rule totals used by the tracked fleet chart."""
+    rows = included_city_sighting_rows(cities_obj.get('cities') or [])
+    safety = sum(
+        city['activeVehicles']
+        for city in rows
+        if city.get('serviceType') == 'safety-monitor-only'
+    )
+    total = sum(city['activeVehicles'] for city in rows)
+    return {
+        'active': total,
+        'unsupervised': total - safety,
+        'safetyMonitor': safety,
+        'staged': 0,
+        'cities': [city.get('name') for city in rows if city.get('name')],
+        'rows': rows,
+    }
+
+
+def upsert_city_sighting_fleet_point(main_data: dict, point_date: Optional[str]) -> dict:
+    """
+    Write or refresh the tracked-fleet point for this update date.
+
+    Uses the current city table after merge so a quiet city week still
+    records the latest verified sighting-floor sum.
+    """
+    if not point_date:
+        return main_data
+
+    cities_obj = main_data.get('metrics', {}).get('robotaxiCities') or {}
+    breakdown = city_sighting_floor_breakdown(cities_obj)
+    if not breakdown['rows']:
+        return main_data
+
+    fleet = main_data['metrics'].setdefault('robotaxiFleet', {})
+    fleet['title'] = FLEET_SERIES_TITLE
+    fleet['target'] = FLEET_SERIES_TARGET
+    fleet['definition'] = FLEET_SERIES_DEFINITION
+    fleet['breakdown'] = {
+        'active': breakdown['active'],
+        'unsupervised': breakdown['unsupervised'],
+        'safetyMonitor': breakdown['safetyMonitor'],
+        'staged': 0,
+        'cities': breakdown['cities'],
+    }
+
+    parts = [
+        f"{city['name']} {city['activeVehicles']}"
+        + (
+            f" (safety-monitor, as of {city.get('asOf')})"
+            if city.get('serviceType') == 'safety-monitor-only'
+            else (f" (as of {city.get('asOf')})" if city.get('asOf') else '')
+        )
+        for city in breakdown['rows']
+    ]
+    note = (
+        f"City sighting-floor sum {breakdown['active']}: "
+        f"{breakdown['unsupervised']} unsupervised/mixed + "
+        f"{breakdown['safetyMonitor']} safety-monitor. "
+        f"Includes Bay Area safety-monitor service. "
+        f"Not an official Tesla dispatch census and not the Texas authorization roster. "
+        + '; '.join(parts)
+    )
+    point = {
+        'date': point_date,
+        'count': breakdown['active'],
+        'note': note,
+        'source': 'https://robotaxitracker.com/',
+    }
+
+    data = fleet.setdefault('data', [])
+    replaced = False
+    for i, existing in enumerate(data):
+        if existing.get('date') == point_date:
+            data[i] = point
+            replaced = True
+            break
+    if not replaced:
+        data.append(point)
+    data.sort(key=lambda item: item.get('date') or '')
+    action = 'Updated' if replaced else 'Added'
+    print(f"✓ {action} tracked fleet sighting-floor sum {breakdown['active']} on {point_date}")
+    return main_data
 
 
 def recompute_city_summary(cities_obj: dict) -> None:
@@ -455,6 +566,80 @@ CATEGORY_KEY_ALIASES = {
     'fsd_v15': 'fsdv15',
 }
 
+# Weekly keyChange.category labels → dashboard category keys.
+KEYCHANGE_CATEGORY_ALIASES = {
+    'cybercab': {'Cybercab Production', 'Cybercab', 'Robotaxi'},
+    'fsd': {'FSD Country Approvals', 'FSD Approvals', 'FSD'},
+    'fsdv15': {'FSD v15 Software', 'FSD v14 Software'},
+    'optimus': {'Optimus Production', 'Optimus'},
+    'aiChip': {'AI Chip Production', 'AI Chip'},
+    'battery4680': {'4680 Battery Cell Production'},
+    'terafab': {'Terafab In-House Chip Manufacturing', 'Terafab Manufacturing'},
+    'jobPostings': {'Job Postings'},
+}
+
+NEXT_MILESTONE_PREFIX = 'Next milestone:'
+
+
+def is_next_milestone_point(point: Any) -> bool:
+    """True if a keyPoint is a weekly next-milestone bullet."""
+    return isinstance(point, str) and point.startswith(NEXT_MILESTONE_PREFIX)
+
+
+def category_key_for_change(category_label: str) -> Optional[str]:
+    """Map a keyChange category label onto a dashboard category key."""
+    label = (category_label or '').strip()
+    for cat_key, aliases in KEYCHANGE_CATEGORY_ALIASES.items():
+        if label in aliases:
+            return cat_key
+    return None
+
+
+def add_timeline_events(category: dict, events: List[dict]) -> int:
+    """
+    Append timeline events, deduped by (date, event), then cap.
+
+    Date-only uniqueness dropped later stories that shared a calendar day.
+    """
+    if 'timeline' not in category:
+        category['timeline'] = []
+
+    existing = {(evt.get('date'), evt.get('event')) for evt in category['timeline']}
+    added = 0
+    for event in events:
+        if not event:
+            continue
+        date = event.get('date')
+        text = event.get('event')
+        if not date or not text:
+            continue
+        key = (date, text)
+        if key in existing:
+            continue
+        category['timeline'].append({'date': date, 'event': text})
+        existing.add(key)
+        added += 1
+
+    if added:
+        category['timeline'].sort(key=lambda x: x.get('date') or '')
+        if len(category['timeline']) > MAX_TIMELINE_EVENTS:
+            category['timeline'] = category['timeline'][-MAX_TIMELINE_EVENTS:]
+    return added
+
+
+def timeline_events_from_key_changes(findings: dict, cat_key: str) -> List[dict]:
+    """Build timeline events from this week's verified keyChanges for one category."""
+    events = []
+    fallback_date = findings.get('date')
+    for change in findings.get('findings', {}).get('keyChanges', []) or []:
+        if category_key_for_change(change.get('category', '')) != cat_key:
+            continue
+        title = (change.get('title') or '').strip()
+        date = change.get('date') or fallback_date
+        if title and date:
+            events.append({'date': date, 'event': title})
+    return events
+
 
 def resolve_category_key(cat_key: str, main_data: dict) -> Optional[str]:
     """Map findings category key onto a key present in main_data['categories']."""
@@ -476,8 +661,14 @@ def merge_category_updates(main_data: dict, findings: dict) -> dict:
 
     Accepts both merge-schema fields (criticalNews, newKeyPoint, newTimelineEvent)
     and curator-schema fields (latestStatus, nextMilestone, concerns).
+
+    nextMilestone replaces any prior "Next milestone:" bullet so stale weeks
+    do not accumulate. Timeline events come from newTimelineEvent when present
+    and from this week's keyChanges, because later curator packages stopped
+    emitting newTimelineEvent.
     """
     category_updates = findings['findings'].get('categoryUpdates', {})
+    touched = set()
 
     for cat_key, updates in category_updates.items():
         if not updates:
@@ -492,6 +683,7 @@ def merge_category_updates(main_data: dict, findings: dict) -> dict:
             print(f"  → Mapped {cat_key} → {resolved}")
 
         category = main_data['categories'][resolved]
+        touched.add(resolved)
 
         # criticalNews: prefer explicit field, else curator latestStatus
         critical = updates.get('criticalNews') or updates.get('latestStatus')
@@ -503,17 +695,28 @@ def merge_category_updates(main_data: dict, findings: dict) -> dict:
         supports_points = resolved != 'productionDelivery'
 
         if supports_points:
+            if 'keyPoints' not in category:
+                category['keyPoints'] = []
+
+            # A new nextMilestone replaces older next-milestone bullets.
+            if updates.get('nextMilestone'):
+                before = len(category['keyPoints'])
+                category['keyPoints'] = [
+                    point for point in category['keyPoints']
+                    if not is_next_milestone_point(point)
+                ]
+                removed_milestones = before - len(category['keyPoints'])
+                if removed_milestones:
+                    print(f"✓ Replaced {removed_milestones} stale next-milestone bullet(s) in {resolved}")
+
             # Add new keyPoint (with cap) — explicit and/or nextMilestone
             new_points = []
             if 'newKeyPoint' in updates and updates['newKeyPoint']:
                 new_points.append(updates['newKeyPoint'])
             if updates.get('nextMilestone'):
-                new_points.append(f"Next milestone: {updates['nextMilestone']}")
+                new_points.append(f"{NEXT_MILESTONE_PREFIX} {updates['nextMilestone']}")
 
             if new_points:
-                if 'keyPoints' not in category:
-                    category['keyPoints'] = []
-
                 for point in new_points:
                     if point in category['keyPoints']:
                         continue
@@ -526,26 +729,29 @@ def merge_category_updates(main_data: dict, findings: dict) -> dict:
                 else:
                     print(f"✓ Added keyPoint(s) to {resolved} ({len(category['keyPoints'])}/{MAX_KEY_POINTS})")
 
-            # Add new timeline event (with cap)
-            if 'newTimelineEvent' in updates and updates['newTimelineEvent']:
-                if 'timeline' not in category:
-                    category['timeline'] = []
-
-                new_event = updates['newTimelineEvent']
-                existing_dates = {evt['date'] for evt in category['timeline']}
-                if new_event['date'] not in existing_dates:
-                    category['timeline'].append(new_event)
-                    category['timeline'].sort(key=lambda x: x['date'])
-
-                    if len(category['timeline']) > MAX_TIMELINE_EVENTS:
-                        removed = len(category['timeline']) - MAX_TIMELINE_EVENTS
-                        category['timeline'] = category['timeline'][-MAX_TIMELINE_EVENTS:]
-                        print(f"✓ Added timeline event to {resolved}, capped (removed {removed} old entries)")
-                    else:
-                        print(f"✓ Added timeline event to {resolved} ({len(category['timeline'])}/{MAX_TIMELINE_EVENTS})")
+            timeline_events = []
+            if updates.get('newTimelineEvent'):
+                timeline_events.append(updates['newTimelineEvent'])
+            timeline_events.extend(timeline_events_from_key_changes(findings, resolved))
+            added = add_timeline_events(category, timeline_events)
+            if added:
+                print(f"✓ Added {added} timeline event(s) to {resolved} ({len(category['timeline'])}/{MAX_TIMELINE_EVENTS})")
 
         # Update latestUpdate date
         category['latestUpdate'] = findings['date']
+
+    # Categories that filed keyChanges without a categoryUpdates block still
+    # need their timelines kept current.
+    for cat_key in KEYCHANGE_CATEGORY_ALIASES:
+        if cat_key in touched or cat_key not in main_data.get('categories', {}):
+            continue
+        events = timeline_events_from_key_changes(findings, cat_key)
+        if not events:
+            continue
+        added = add_timeline_events(main_data['categories'][cat_key], events)
+        if added:
+            print(f"✓ Added {added} timeline event(s) to {cat_key} from keyChanges")
+            main_data['categories'][cat_key]['latestUpdate'] = findings['date']
 
     return main_data
 

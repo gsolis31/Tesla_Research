@@ -46,9 +46,9 @@ def make_minimal_main_data() -> dict:
                 ],
             },
             "robotaxiFleet": {
-                "title": "Active Robotaxi Fleet (in service)",
+                "title": "Tracked Robotaxi Fleet (city sighting-floor sum)",
                 "data": [
-                    {"date": "2026-07-08", "count": 20, "note": "Active in-service fleet"},
+                    {"date": "2026-07-08", "count": 20, "note": "City sighting-floor sum"},
                 ],
                 "target": "scale",
                 "breakdown": {"active": 20, "staged": 0, "cities": ["Austin"]},

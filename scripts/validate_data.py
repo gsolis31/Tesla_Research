@@ -197,6 +197,15 @@ def validate_data_invariants(data: dict) -> Tuple[List[str], List[Tuple[str, str
                     f"summary.activeCities ({expected_active_cities})"
                 )
 
+            fleet_points = (metrics.get('robotaxiFleet') or {}).get('data') or []
+            if fleet_points:
+                latest_fleet = fleet_points[-1]
+                if latest_fleet.get('count') != expected_total:
+                    errors.append(
+                        f"Tracked fleet latest count ({latest_fleet.get('count')} on "
+                        f"{latest_fleet.get('date')}) != city sighting-floor sum ({expected_total})"
+                    )
+
     # Active fleet series must not contain registration-scale TX DMV dumps
     if 'robotaxiFleet' in metrics:
         for i, point in enumerate(metrics['robotaxiFleet'].get('data', [])):

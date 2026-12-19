@@ -17838,118 +17838,40 @@
       ]
     },
     "robotaxiFleet": {
-      "title": "Active Robotaxi Fleet (in service)",
-      "data": [
-        {
-          "date": "2026-04-18",
-          "count": 285,
-          "note": "~250 Model Y + 35 Cybercabs across Austin, Bay Area, Dallas, Houston, Phoenix"
-        },
-        {
-          "date": "2026-04-25",
-          "count": 400,
-          "note": "400 active vehicles across 5 cities - Bay Area leads deployment. ~573 total vehicles including staged units in Dallas/Houston"
-        },
-        {
-          "date": "2026-04-30",
-          "count": 165,
-          "note": "165 total active (seen in 30 days): 107 Bay Area, 25 unsupervised in Texas (19 Austin, 3 Dallas, 3 Houston), 38 Cybercabs in test fleet"
-        },
-        {
-          "date": "2026-05-03",
-          "count": 29,
-          "note": "29 unsupervised vehicles in Texas: 20 Austin, 5 Houston, 4 Dallas. Total 165 active across all cities."
-        },
-        {
-          "date": "2026-05-04",
-          "count": 33,
-          "note": "33 unsupervised vehicles in Texas (Austin leads, Dallas/Houston expanded). Evening operations in Austin. Hundreds staged for deployment."
-        },
-        {
-          "date": "2026-05-13",
-          "count": 39,
-          "note": "39 unsupervised vehicles in Texas: 27 Austin, 6 Houston, 5 Dallas. Evening operations expanded."
-        },
-        {
-          "date": "2026-05-24",
-          "count": 39,
-          "note": "39 unsupervised vehicles: 27 Austin, 6 Houston, 5-6 Dallas. Evening operations expanded in Austin beyond 4:00 PM."
-        },
-        {
-          "date": "2026-05-26",
-          "count": 20,
-          "note": "Fleet contracted 49% to 20 unsupervised vehicles: 14 Austin, 3 Dallas, 3 Houston. Total active fleet across all operations: 34 vehicles."
-        },
-        {
-          "date": "2026-06-02",
-          "count": 42,
-          "note": "42 registered in Texas (14 Austin, 6 Houston, 3 Dallas); ~20 active unsupervised"
-        },
-        {
-          "date": "2026-06-10",
-          "count": 59,
-          "note": "Bloomberg investigation: 59 total vehicles across all cities (Austin, Dallas, Houston, Bay Area). Active unsupervised fleet ~20 vehicles. H1 2026 target abandoned."
-        },
-        {
-          "date": "2026-06-15",
-          "count": 59,
-          "note": "Fleet remains at 59 total vehicles; no growth from June 10. Waiting for FSD v15 rewrite before scaling."
-        },
-        {
-          "date": "2026-06-26",
-          "count": 59,
-          "note": "Fleet unchanged for 16 days (June 10-26). No growth, no city expansion. Waiting for FSD v15 rewrite."
-        },
-        {
-          "date": "2026-06-28",
-          "count": 59,
-          "note": "Fleet unchanged 18+ days. Austin: 18 unsupervised, 24 rider vehicles, 42 Cybercabs in test fleet (robotaxitracker.com). Waiting for FSD v15."
-        },
-        {
-          "date": "2026-06-29",
-          "count": 59,
-          "note": "Fleet unchanged 19+ days. 150+ Cybercabs staged at Giga Texas outbound lot \u2014 production accelerating but deployment frozen on FSD v15. Nevada permit (5,000 vehicles) filed; protest deadline July 5."
-        },
-        {
-          "date": "2026-06-30",
-          "count": 59,
-          "note": "Fleet stable at prior levels. Production Cybercab (no steering wheel/pedals) testing begins in Austin (safety monitor present). Austin: ~19 unsupervised, ~28 rider vehicles, 42 Cybercabs test fleet (robotaxitracker.com). Waiting for FSD v15."
-        },
-        {
-          "date": "2026-07-03",
-          "count": 34,
-          "note": "Fleet declined 42% from June peak to 34 active vehicles. Austin unsupervised fleet down to ~14 active cars (from ~25 peak). Fleet in steady decline since Dec 2025/Jan 2026. Miami service area mapped. Deployment blocked until FSD v15 (Q4 2026/Q1 2027)."
-        },
-        {
-          "date": "2026-07-08",
-          "count": 20,
-          "note": "Fleet at 20 vehicles (34 authorized). Status: declining. Breakdown: austin: 14, dallas: 3, houston: 3, miami: undisclosed, bayArea: 9"
-        },
-        {
-          "date": "2026-07-22",
-          "count": 21,
-          "note": "Active unsupervised fleet still ~21 vehicles network-wide (Electrek estimate) after Orlando/Tampa launch (July 21). Seven metro footprints (Austin hybrid; Dallas, Houston, Miami, Orlando, Tampa unsupervised; Bay Area safety-monitor). Q2: 2.4M cumulative paid miles (~900k QoQ, flat vs Q1); 380k+ unsupervised miles / 0 notable incidents per Tesla. Still Model Y only \u2014 Cybercab not in paid service. Geographic expansion without density.",
-          "source": "https://www.teslarati.com/tesla-robotaxi-program-expands-florida-two-new-cities/"
-        },
-        {
-          "date": "2026-07-23",
-          "count": 21,
-          "note": "",
-          "source": "https://techcrunch.com/2026/07/23/teslas-robotaxis-are-moving-in-reverse/"
-        }
-      ],
-      "target": "Large-scale unsupervised robotaxi network (blocked until FSD v15 late-2026/early-2027)",
+      "title": "Tracked Robotaxi Fleet (city sighting-floor sum)",
+      "target": "Keep the city sighting-floor sum current after every weekly update. This is not an official Tesla dispatch census.",
+      "definition": "Sum of active city rows with a verified numeric count and basis sighting-floor or company. Includes safety-monitor Bay Area. Excludes mapped-only or historical rows with no current count. Not an official Tesla dispatch census and not the Texas authorization roster.",
       "breakdown": {
-        "active": 21,
+        "active": 1407,
+        "unsupervised": 1351,
+        "safetyMonitor": 56,
         "staged": 0,
         "cities": [
-          "Austin",
+          "Miami",
           "Dallas",
           "Houston",
-          "Miami",
-          "Bay Area"
+          "Austin",
+          "Bay Area",
+          "Orlando",
+          "Tampa",
+          "Fort Worth",
+          "San Antonio"
         ]
-      }
+      },
+      "data": [
+        {
+          "date": "2026-12-12",
+          "count": 1239,
+          "note": "City sighting-floor sum 1239: 1183 unsupervised/mixed + 56 safety-monitor. Includes Bay Area safety-monitor service. Not an official Tesla dispatch census and not the Texas authorization roster. Miami 230 (as of 2026-12-12); Dallas 199 (as of 2026-12-12); Houston 118 (as of 2026-12-12); Austin 523 (as of 2026-12-12); Bay Area 56 (safety-monitor, as of 2026-12-12); Orlando 5 (as of 2026-12-12); Tampa 17 (as of 2026-12-12); Fort Worth 35 (as of 2026-11-14); San Antonio 56 (as of 2026-12-12)",
+          "source": "https://robotaxitracker.com/"
+        },
+        {
+          "date": "2026-12-19",
+          "count": 1407,
+          "note": "City sighting-floor sum 1407: 1351 unsupervised/mixed + 56 safety-monitor. Includes Bay Area safety-monitor service. Not an official Tesla dispatch census and not the Texas authorization roster. Miami 103 (as of 2026-12-19); Dallas 231 (as of 2026-12-19); Houston 89 (as of 2026-12-19); Austin 789 (as of 2026-12-19); Bay Area 56 (safety-monitor, as of 2026-12-12); Orlando 11 (as of 2026-12-19); Tampa 29 (as of 2026-12-19); Fort Worth 63 (as of 2026-12-19); San Antonio 36 (as of 2026-12-19)",
+          "source": "https://robotaxitracker.com/"
+        }
+      ]
     },
     "robotaxiCities": {
       "title": "Robotaxi Service by City",
@@ -18299,20 +18221,10 @@
       "latestUpdate": "2026-12-12",
       "criticalNews": "Synopsys claims an unnamed Tesla SoC passed from IP test chip to a final milestone in under a year. No AI5 or AI6 tape-out, yield, sample, or shipment this week. Cars stay on AI4.",
       "keyPoints": [
-        "Next milestone: AI5 engineering samples qualification and first meaningful wafer/board volumes; any official yield or H2 2027 ramp confirmation from Samsung Taylor 2nm / TSMC",
-        "Tesla has officially abandoned the Dojo 3 as a separate project; AI6 will serve as both inference and training supercomputer when deployed in clusters, consolidating Tesla's AI hardware roadmap into a single chip family.",
-        "Taylor Mayor Jim Buzan confirmed Tesla AI5 as the planned first full-scale product once volume starts in 2027 \u2014 and also that Fab 1 is still dark, September trial production is unconfirmed, and none of the $4.745B CHIPS award has been paid.",
-        "Next milestone: Any verified AI5 sample silicon, Samsung SF2 yield number, or Taylor Fab 1 trial-production confirmation (September target still unconfirmed by officials)",
-        "Next milestone: Samsung Taylor trial operations (late September or early October 2026); AI6 tape-out (targeted December 2026)",
-        "Next milestone: Samsung completes mass-production yield verification by year-end 2026; AI6 tape-out targeted December 2026",
-        "Next milestone: AI6 tape-out target remains December 2026; AI5 volume production and Tesla shipments still 2027.",
-        "Next milestone: Taylor Fab 1 operations by the end of 2026 and 2nm volume production in 2027; Fab 2 groundbreaking in November 2026.",
-        "Next milestone: Samsung 2nm volume and Taylor qualification in 2027; claimed AI5-in-Optimus around April 2027; SEMCO mass production in 2H 2028 and Tesla substrate deliveries in 2029.",
-        "Next milestone: Samsung and TSMC AI5 volume, plus the prior Musk line that AI5 reaches Optimus around April 2027. This slide added no car date and no D3 date.",
-        "Next milestone: A Samsung-confirmed Taylor trial wafer and a disclosed 2nm yield. Neither exists. AI6 volume is still guided to the second half of 2027.",
-        "Next milestone: A Taylor trial run is still only a possible mid-to-late December event, and it is unconfirmed.",
-        "Next milestone: Still unconfirmed: AI5 in Optimus around April 2027 from the October earnings call, not restated as a new commitment this week. AI4.5 has no vehicle list or production start. Samsung Taylor volume was not updated.",
-        "Next milestone: A Tesla-confirmed vehicle computer after AI4, or an AI5 sample, yield, or volume number. The standing target is still chip production in 2027, aimed at Optimus, not cars.",
+        "Supplier-only claim: chip not named and Tesla has not confirmed it.",
+        "No change to the Q2 2027 volume hope or to the Optimus-first allocation.",
+        "AI4.5 remains a reported cancellation Tesla has not confirmed, so cars still have no chosen next computer.",
+        "Outside foundries still have to carry AI5 and AI6; Terafab volume is still targeted for late 2028.",
         "Next milestone: AI5 volume production, which Musk said on Dec. 3 he hopes for in Q2 2027, with Optimus ahead of cars."
       ],
       "timeline": [
@@ -18375,86 +18287,73 @@
       "latestUpdate": "2026-12-19",
       "criticalNews": "Cybercab rides remain live in Austin, Dallas and Miami, but Round Rock and Pflugerville were blocked after a December 15 unoccupied crash. The Texas authorization roster rose to 2,446. Personal deliveries still have no confirmed handover. California's DMV is reviewing a Tesla driverless testing application; Bay Area service still uses a safety driver.",
       "keyPoints": [
-        "Next milestone: 24-hour Robotaxi if Elluswamy's 'next month or so' v15 merge holds (~October 2026); Cybercab availability outside Austin; NHTSA AQ26002 outcome that either clears or constrains expansion.",
-        "Next milestone: Fleet needs to scale beyond ~50 registered units for wait times to become acceptable; 24/7 service still blocked on v15 merge (Ashok: 'next month or so')",
-        "Next milestone: Tesla's Sept 30 NHTSA Special Order response \u2014 outcome will determine whether Cybercab can legally scale beyond Austin's current geofenced service area",
-        "Next milestone: NHTSA Special Order sworn FMVSS response due 2026-09-30",
-        "Next milestone: NHTSA Special Order response due Sept 30, 2026. No dated Cybercab opening outside Austin.",
-        "Next milestone: Sworn Cybercab certification answers due to NHTSA on Oct 30, 2026; Q3 earnings Oct 21; Dallas Cybercab rides remain undated.",
-        "Next milestone: Q3 earnings on October 21 is the nearest venue for a Dallas date or a real ride count. Sworn Cybercab FMVSS answers are due October 30. NHTSA's grant-or-deny on DP26010 is around January 21, 2027. Overnight hours still depend on night vision and v15, which is not in the fleet.",
-        "Next milestone: November Cybercab rides in Dallas, if Elluswamy's call comment holds; year-end 24/7 and a first customer handoff, both still aims; a public NHTSA response on AQ26002.",
-        "Next milestone: Dallas Cybercab service, still described as later this month and unmet as of Nov. 7. Year-end customer deliveries remain an aim. Austin 24/7 hours were discussed earlier and are not in place.",
-        "Next milestone: First invited-customer Cybercab deliveries, estimated December 2026 in Austin. That is still not a public order book, a delivered unit, or a production ramp.",
-        "Next milestone: Invite-only Cybercab deliveries are still estimated for December and remain geofenced, subscription-locked, and barred from the paid network without separate approval. Berlin's building-permit application is only targeted before the end of 2026.",
-        "Next milestone: December is the stated window for the first invited customer Cybercab deliveries and for Musk's conditional customer-owned Robotaxi trial. Neither has been reported as started.",
-        "Next milestone: Dec 10 Miami Cybercab teaser, with no published geofence or fare. Musk's one-to-two-week owner-recovery software line, then any real scale of customer sales only sometime in 2027. Highway operations in Austin remain undated.",
-        "Next milestone: A confirmed personal Cybercab handoff. The circulating purchase agreement is dated December 15, and Musk's early-December window for stuck-car recovery software runs toward about December 17. Wider sales are still described as a 2027 event, and highway trips are still not bookable.",
+        "Unoccupied Cybercab crash led Tesla to pull service from two Austin suburbs with no restart date",
+        "Authorization growth is not showing up as shorter waits or a matching city sighting floor",
+        "Personal Cybercab deliveries remain unconfirmed after the December 15 contract date",
+        "Miami launch waits and curbside friction remain unresolved in follow-up field reporting",
+        "California driverless testing is only an application under review; deployment and CPUC permits would still be required",
         "Next milestone: Restore Round Rock and Pflugerville service, complete the first personal Cybercab handover, and get a California DMV decision on the driverless testing application."
       ],
       "timeline": [
         {
-          "date": "2026-04-27",
-          "event": "Android app launched (nearly one year after iOS)"
+          "date": "2026-11-11",
+          "event": "Robotaxi hours go 24/7 in current cities, without new cars or new markets"
         },
         {
-          "date": "2026-04-30",
-          "event": "Unsupervised fleet reaches 25 vehicles (19 Austin, 3 Dallas, 3 Houston)"
+          "date": "2026-11-14",
+          "event": "Invite-only Cybercab orders open at $29,990, but the car will not run without a $299 subscription"
         },
         {
-          "date": "2026-05-04",
-          "event": "Unsupervised fleet reaches 33 vehicles, evening operations in Austin"
+          "date": "2026-11-19",
+          "event": "Dallas Cybercab rides open in the existing zone, with no Tesla fleet count"
         },
         {
-          "date": "2026-05-08",
-          "event": "60 Cybercabs at Giga Texas"
+          "date": "2026-11-26",
+          "event": "Texas roster hits 1,841, and 1,107 Cybercabs are still not riders"
         },
         {
-          "date": "2026-05-13",
-          "event": "70+ Cybercabs at Giga Texas, 39 unsupervised operational"
+          "date": "2026-12-02",
+          "event": "Austin Robotaxi map grows to 690 square miles; highways are still not in service"
         },
         {
-          "date": "2026-06-10",
-          "event": "Bloomberg investigation: Robotaxi fleet totals just 59 vehicles",
-          "details": "Total fleet of 59 vehicles across Austin, Dallas, Houston. Active unsupervised fleet ~20 vehicles. H1 2026 target of 1000+ vehicles abandoned. Waiting for FSD v15 rewrite before scaling."
+          "date": "2026-12-03",
+          "event": "December Cybercab sales stay a handful because recovery software is unfinished"
         },
         {
-          "date": "2026-06-10",
-          "event": "Fleet frozen at 59 vehicles, no growth through June 26. FSD v15 rewrite required before scaling.",
-          "status": "negative"
+          "date": "2026-12-03",
+          "event": "Texas roster hits 1,958, and the extra 117 are all Cybercabs"
         },
         {
-          "date": "2026-06-15",
-          "event": "102 Cybercabs spotted at Giga Texas outbound lot",
-          "details": "70% increase from ~60 units in late May. Production ramping steadily but below \"hundreds per week\" target. Exponential scaling expected by year-end toward 2M/year capacity."
+          "date": "2026-12-07",
+          "event": "Miami Robotaxi map grew to about 125 square miles, still without terminal pickups"
         },
         {
-          "date": "2026-06-25",
-          "event": "NHTSA removes brake pedal mandate for ADS-only autonomous vehicles",
-          "details": "FMVSS No. 135 updated. Major regulatory barrier cleared for steering-wheel-less Cybercab deployment."
+          "date": "2026-12-10",
+          "event": "Miami Cybercab rides opened at $5, then day-two waits passed an hour"
         },
         {
-          "date": "2026-06-27",
-          "event": "USPTO publishes Cybercab wheel design patent US-D1130251-S"
+          "date": "2026-12-11",
+          "event": "Buyer paperwork shows a personal Cybercab still cannot join the robotaxi network"
         },
         {
-          "date": "2026-06-30",
-          "event": "Production Cybercab (no wheel/pedals) begins on-road testing in Austin with safety monitor present"
+          "date": "2026-12-11",
+          "event": "Texas roster hits 2,295, and the added 337 are all Cybercab authorizations"
         },
         {
-          "date": "2026-08-14",
-          "event": "Nevada grants Las Vegas robotaxi permit for 10 vehicles (fleet capped from requested 5,000); Cybercab VIN #2172 confirmed in San Diego; first Starlink-integrated Cybercab revealed"
+          "date": "2026-12-16",
+          "event": "Round Rock and Pflugerville robotaxi rides blocked after unoccupied Cybercab crash"
         },
         {
-          "date": "2026-08-20",
-          "event": "NTA replaces 10-vehicle Las Vegas cap with 5,000-vehicle Clark County permit (airports in scope); Tesla sets Sept 3 Austin Cybercab launch event; IR tells JPMorgan it is holding back Model Y robotaxi additions"
+          "date": "2026-12-16",
+          "event": "California DMV is reviewing Tesla's driverless testing permit, not granting it"
         },
         {
-          "date": "2026-09-04",
-          "event": "Paid public Cybercab rides begin in Austin (45 Texas-registered); NHTSA opens AQ26002 FMVSS audit"
+          "date": "2026-12-17",
+          "event": "December 15 Cybercab contract date passed with no confirmed personal handover"
         },
         {
-          "date": "2026-09-26",
-          "event": "Texas Cybercab authorizations reached 126, up from 58 on Sept 21; rider-tagged Austin cars stayed near 44"
+          "date": "2026-12-18",
+          "event": "Texas roster hits 2,446 after 151 more Cybercab authorizations"
         }
       ]
     },
@@ -18463,20 +18362,13 @@
       "latestUpdate": "2026-12-19",
       "criticalNews": "TCMV voted on 15 December to allow an EU type-approval path for Tesla Assisted Driving. Germany voted yes. EU-wide validity is not in force until the Commission decision expected in January and the RDW conversion. Sweden says existing cars are outside the decision. Korea still has not started tests on China-built cars. Switzerland still has only an application.",
       "keyPoints": [
-        "Next milestone: October 6 TCMV mutual-recognition vote (December sitting if France's UTAC results slip); UTAC French-road results mid-to-late September; any Astra (Switzerland), Traficom (Finland), or Italy filing/decision",
-        "Next milestone: EU TCMV vote October 6, 2026 \u2014 requires 15+ member states representing 65%+ of EU population; highly uncertain without Germany, France, Italy, Spain",
-        "Next milestone: October 6, 2026 \u2014 EU TCMV vote on bloc-wide FSD Supervised type approval (15+ member states, 65%+ EU population required). September 23 \u2014 NHTSA EA26002 partial response deadline.",
-        "Next milestone: NHTSA EA26002 partial response due Sep 23; TCMV EU-wide FSD vote Oct 6 requiring 65% population coverage",
-        "Next milestone: Earliest bloc-wide TCMV vote is a December session, if that session is actually scheduled to decide. A qualified majority still needs 15 of 27 states and 65 percent of EU population.",
-        "Next milestone: December 2026 TCMV qualified-majority vote; confirmation of whether Slovakia\u2019s RDW letter is actually sent; KBA\u2019s own German test, which has no date.",
-        "Next milestone: A dated Slovak activation, or a dated first install in Czechia or Croatia. The EU-wide vote Germany is lobbying for is still not expected before December. CHP or Tesla would have to release the I-80 vehicle log before FSD engagement is established.",
-        "Next milestone: A qualified-majority vote in the EU Technical Committee on Motor Vehicles, described as expected in December and still short of 15 states and 65 percent of the population. Germany, France, and Italy are not nationally cleared. Japan still needs an MLIT decision before any 2026 launch.",
-        "Next milestone: A confidential EU TCMV decision, which outside reporting still places no earlier than December 2026 and which needs a qualified majority. In Korea, any KFTC response, and a transport-ministry ruling on whether the October exemption request can cover China-built cars.",
-        "Next milestone: A dated Finnish customer rollout, and the EU-wide decision Traficom now places next year. Korea still needs a complete exemption file before any review clock starts.",
-        "Next milestone: A dated Italian software rollout, a complete Korean exemption file, or a public TCMV result on EU-wide approval.",
-        "Next milestone: 15 December 2026 TCMV meeting: further examination of a draft decision authorising the Netherlands to grant EU type-approval for Tesla Assisted Driving, marked with possible vote.",
-        "Next milestone: TCMV item on 15 December 2026, 10:40 to 11:10 Brussels time, still marked only as a possible vote. A qualified majority is not in hand.",
-        "Next milestone: TCMV meeting on 15 December 2026, where a vote on draft D120043/01 is possible but not confirmed. Adoption would still require 15 states and 65% of the EU population.",
+        "Headlines treat the committee vote as a completed EU approval",
+        "RDW's 15 December page contradicts itself on whether EU-wide validity started that day",
+        "National traffic rules can still block use after type-approval",
+        "Sweden has no date for cars already on the road",
+        "Korea's China-built exemption file is still incomplete",
+        "Switzerland's ASTRA position is still pending and the EU vote does not apply there",
+        "Fatal U.S. crash filings still hide which Tesla system was engaged",
         "Next milestone: European Commission implementing decision, reported for January 2027, then RDW conversion of the Dutch approval and Official Journal publication."
       ],
       "activeCountries": [
@@ -18585,20 +18477,10 @@
       "latestUpdate": "2026-12-19",
       "criticalNews": "Company-wide LinkedIn postings were 7,345 on 19 December, down 1,120 from 8,465 on 12 December. Engineering is still 7% of the mix and autonomy/robotaxi 6%. Careers-site trackers stayed near 8,450. Tesla listed 22 Optimus data-collection roles, including leads in Robotaxi cities.",
       "keyPoints": [
-        "U.S. openings still ~5k. In-window Optimus hiring is mocap/data-ops/repair plus one actuator SIE and one commodity TPM \u2014 zero Production Associate, Optimus. Autopilot/FSD SWE window empty; robotaxi pulse is Orlando data drivers and night-shift depot supervisors.",
-        "Next milestone: First appearance of a new Production Associate, Optimus listing (Fremont or Austin) would signal an imminent volume ramp",
-        "Next milestone: Watch for Optimus Production Associate or Equipment Technician postings in Austin (Giga Texas) as a leading indicator of the production ramp reaching volume staffing phase",
-        "Next milestone: Material rise in Engineering / Autonomy & Robotaxi share, or a verified floor-level Optimus production-associate hiring wave",
-        "Next milestone: A measured mix shift toward engineering or autonomy, or a dated cluster of new Optimus factory or Tesla AI requisitions, rather than another small tick in the total open-role count.",
-        "Next milestone: Next AltIndex daily print, or a real cluster of opened engineering requisitions rather than fleet-support and data-ops titles.",
-        "Next milestone: A repeated wave of Optimus line or Tesla AI research reqs, or a real move in the engineering and autonomy share off about 8% and 6%.",
-        "Next milestone: Whether the Littleton req stays open on Tesla's own board through the 16 Nov close date, and whether any AI research requisitions appear.",
-        "Next milestone: A Tesla careers or LinkedIn total that can be compared with the 8,185 series, or a dated Optimus manufacturing-engineer req rather than another collector or shift lead.",
-        "Next milestone: A stable official openings count, or a clear shift from safety-operator and night-shift fleet-support reqs to production and unsupervised-ops headcount.",
-        "Next milestone: A broader Optimus manufacturing or autonomy-engineer hiring wave, rather than another handful of program-manager reqs.",
-        "Next milestone: A dated exact AltIndex LinkedIn total to replace this week's broken 0 and rounded 5K readings, or a Tesla count that separates AI and Optimus engineering reqs from fleet-support copies.",
-        "Next milestone: Whether the 1 December supervisor ads in Tallahassee, Columbia, Savannah, Delray Beach, and Raleigh become named service cities, or stay as duplicate night-shift reqs.",
-        "Next milestone: A visible rise in Optimus or AI engineering requisitions, rather than another ops or driving copy.",
+        "LinkedIn count dropped 13.2% in a week while careers-site trackers did not",
+        "AltIndex three-month job-post change disagrees across its own pages",
+        "Hiring mix remains service and sales, not AI or robotics",
+        "Optimus hiring visible this week is data collection, not a published engineering ramp",
         "Next milestone: Next AltIndex LinkedIn count, plus any official Tesla AI/Optimus hiring total"
       ],
       "roleTypes": [
@@ -18632,20 +18514,11 @@
       "latestUpdate": "2026-12-19",
       "criticalNews": "Fremont Optimus remains an internal ramp with no official weekly count. Circulating 1,000- and 2,500-a-week figures are unconfirmed Kalshi claims. Staff in sensor suits are collecting training data; V3 is still unrevealed; Musk still puts a useful robot at scale around Q4 2027.",
       "keyPoints": [
-        "Fremont Optimus SOP remains undisclosed after the Q1-guided July/August window and after Tesla's Sep 3 Cybercab launch, which staged Optimus with no unit, rate, or yield.",
-        "Next milestone: An official Fremont first-unit photo or serial, a disclosed line rate/yield, a public Optimus Gen 3 reveal tied to that line, or Q3 2026 earnings commentary with a unit count.",
-        "Next milestone: Tesla public confirmation or Q3 2026 earnings update with actual Optimus unit production/deployment numbers (expected October 2026). Gen 3 reveal event still unannounced.",
-        "Next milestone: End-of-September 2026 production milestone (~1,000 units/week) \u2014 first checkpoint before Q4 2026 earnings; Tesla Gen 3 public reveal (no date set); Q4 2026 earnings call for first confirmed unit count",
-        "Next milestone: An official Fremont unit count, line rate, or first-unit serial; a public Gen 3 reveal; Texas cladding/equipment install; or Q3 earnings commentary that moves Optimus off 'Construction.'",
-        "Next milestone: An official Gen 3 reveal and any Tesla-reported production or external-deployment figure. The year-end line above 1,000 a week is a reported manager target, not a delivery.",
-        "Next milestone: Q3 2026 earnings on October 21 is the next plausible official Optimus update. Gen 3 is still unrevealed. The Texas building still needs enclosure and equipment before it can matter. The reported end-2026 goal of more than 1,000 robots a week remains an unconfirmed September Information claim, not a Tesla guide.",
-        "Next milestone: Q3 2026 earnings call on October 21, the first likely place for a unit count, Gen 3 date, or a revised 2026 production target",
-        "Next milestone: The non-scripted Optimus video Musk said could arrive within one or two months of the October 21 call. Any external shipment is still guided to the end of 2027.",
-        "Next milestone: Outside robots are still an end-of-2027 target. A Gen 3 demo Musk had pointed at November had not shown up by November 7.",
-        "Next milestone: A Tesla count of robots actually built, or a rental price. Outside deliveries are still only discussed for around the end of 2027.",
-        "Next milestone: A concrete pour and delivery of the casting machines, or a Tesla statement on what Austin will cast. External rental still has no price.",
-        "Next milestone: A Cartel Office decision on case B5-132/26, and the unfixed Optimus interaction demo Musk placed between mid-December 2026 and mid-January 2027. On the observer's clock, Austin steel runs to about March 2027.",
-        "Next milestone: Undated public demo Musk has floated for mid-December 2026 to mid-January 2027; first deliveries to outside companies still targeted around the end of 2027.",
+        "No Tesla-confirmed weekly Optimus production number",
+        "Rumored Alpha output stays internal, with no customers to verify deliveries",
+        "V3 still unrevealed, with no price or orders",
+        "Human mocap collection shows the robot is not yet doing the filmed service-center tasks",
+        "Useful robot at scale still guided to roughly Q4 2027",
         "Next milestone: Tesla Q4 2026 update with any official Optimus production figure; any public V3 or useful-work demo; whether a late-December Fremont stress test is confirmed."
       ],
       "timeline": [
@@ -19033,20 +18906,11 @@
       "latestUpdate": "2026-12-19",
       "criticalNews": "Grimes County Terafab remains in early civil work: cleared land, access roads, and a concrete pad, with county permits still in review. Texas awarded Tesla a $40 million grant for the Giga Texas research fab and put that Austin learning facility at $8 billion, more than double Musk's April estimate. No test chip, production tool, or groundwater permit was announced this week.",
       "keyPoints": [
-        "Next milestone: Whether vertical construction actually starts by the Dec. 1, 2026 JETI date; Grimes County budget vote Sept. 16; first school tax-roll hit 2029-30; Q1 2029 commercial operations.",
-        "Next milestone: Court ruling on temporary restraining order (timing unknown); December 1, 2026 construction start per JETI agreements",
-        "Next milestone: Dec 1, 2026: Grimes County full-scale construction start; end of 2027: Austin R&D fab first output milestone; trademark litigation resolution (12\u201324 month timeline)",
-        "Next milestone: Dec. 1, 2026 JETI construction-start date; W.D. Texas trademark docket on 1:26-cv-02543; Travis County 126th District records TRO hearing still unscheduled.",
-        "Next milestone: TERA-print answer due Oct 9, 2026; TCEQ compliance update to the governor Oct 19; JETI construction start Dec 1; ERCOT data-center report to the PUC Dec 10.",
-        "Next milestone: Governor's office response to the Hinojosa records request around Oct. 13; TERA-print's answer, now due Oct. 16; the standing Dec. 1 JETI full-construction start, which this week's photos do not show underway.",
-        "Next milestone: Grimes full-construction start is still dated Dec. 1, 2026. No public Abbott response turned up on the Oct. 13 records demand. Control of any TSMC line is unresolved.",
-        "Next milestone: Equipment commissioning at the Austin research fab in the first half of 2027, with a first test chip around May or June 2027 only if the line works. The citizens' records case may get a hearing in December 2026.",
-        "Next milestone: Hinojosa takes office in January 2027. Commissioning of the Austin research fab is still hoped for in the first half of 2027, with a first test chip only around May or June 2027 and volume still an aggressive late-2028 claim.",
-        "Next milestone: A court ruling on the Nov. 9 amended petition, or a Tesla or SpaceX confirmation of an actual equipment order rather than another trade-press retelling.",
-        "Next milestone: A&M's RELLIS water-well construction is scheduled to start in December 2026. Institute substantial completion is targeted for the end of 2027. This briefing did not set a Terafab wafer-start date.",
-        "Next milestone: A TCEQ decision on the Anderson concrete-plant application, and whether vertical construction starts on the Dec. 1, 2026 date written into the JETI agreement.",
-        "Next milestone: County and TCEQ action on the concrete batch plant and facility permits, and an Austin test line that can actually receive an ASML tool in early 2027.",
-        "Next milestone: A Grimes County decision on the facility permits still in review, and a TCEQ decision on the concrete batch-plant air application filed Nov. 25. Neither moved in public reporting this week.",
+        "Austin research-fab cost now stated at $8 billion versus Musk's April $3 billion-ish figure, with scope not reconciled",
+        "Grimes County site still shows clearing and a concrete pad, not a fab building",
+        "County permits and the concrete-plant air registration remain pending",
+        "No disclosed industrial groundwater permit and no published water-use volume",
+        "Road-survey and escrow records required by the June road agreement are still not public",
         "Next milestone: County and TCEQ decisions on Terafab construction and concrete-batch-plant permits; Austin research-fab equipment commissioning in the first half of 2027 and a first test chip around June 2027."
       ],
       "timeline": [
@@ -19094,20 +18958,10 @@
       "latestUpdate": "2026-12-12",
       "criticalNews": "The 4680 program lost the vice president who ran cell manufacturing, with no confirmed successor and no new output or yield. Texas is still the only line Tesla lists in production, at more than 40 GWh installed, which is not a run rate. The Matthews dry-electrode case is settled without a volume target. Berlin still does not finish cells.",
       "keyPoints": [
-        "May 12, 2026: Giga Berlin announces $250M investment to scale 4680 production from 8 GWh to 18 GWh annually",
-        "May 12, 2026: Giga Berlin announces $250M investment to scale 4680 production from 8 GWh to 18 GWh annually",
-        "Next milestone: Cell Giga Challenge application close July 24 / program start ~Aug 20; potential Berlin-built Model Y with local 4680 late Q3 2026 (unverified); full-scale Berlin expansion H1 2027",
-        "Next milestone: Demonstrated Berlin 4680 installed capacity / status upgrade from Construction; verified high-yield 4680 GWh output (not just installed capacity); cost-competitive cells enabling Cybercab and Semi volume production",
-        "4680 battery pack capacity was named as the primary brake on Cybercab, Semi, and Model Y scaling in Q2 2026 IR \u2014 the same bottleneck message repeated from prior quarters with no new production volume metrics disclosed.",
-        "The Giga Texas cathode 'goes live' video is a plant tour of a 10 GWh Early Ramp line already disclosed in Q2 IR \u2014 not a 4680 GWh, yield, or cost milestone, and pack/cell capacity remains the global vehicle bottleneck.",
-        "First production Cybertruck confirmed with 4680 cells using Gulf Coast Lithium Refinery lithium; volume, GWh, and yield still undisclosed.",
-        "Next milestone: Q3 2026 update for actual 4680 GWh, yield, or cost/kWh; Gulf Coast lithium into Model Y/3 or Semi 4680; Berlin 4680 nameplate in H1 2027",
-        "Next milestone: A published cathode or 4680 output rate, yield, or cost, not another one-vehicle material photo. Berlin cell output is still not due until H1 2027.",
-        "Next milestone: Gr\u00fcnheide cell start still targeted for 2027 (up to 18 GWh). Meyer is on a Future Battery Forum scale-up panel November 24-25. Q3 earnings on October 21 is the next chance for an official cell number.",
-        "Next milestone: Q3 2026 earnings call on 2026-10-21 is the next chance for a Texas or Berlin cell update. The Roadster itself is still a handful of prototypes.",
-        "Next milestone: A quantified 4680 yield or GWh output, or Berlin's cell line leaving construction. A dated LFP Cybercab pack would confirm nickel 4680 is not the scale chemistry.",
-        "Next milestone: A measured Texas output or installed-GWh change, and Gr\u00fcnheide cell assembly actually starting rather than another mid-2027 target.",
-        "Next milestone: Full 4680 cell production at Giga Berlin, still aimed at mid-2027, with a planned ceiling of 18 GWh that has not started.",
+        "Program leadership is unconfirmed after Eggleston's exit, and secondary org-chart reports conflict.",
+        "Installed Texas capacity is still being cited in place of cells produced.",
+        "The dry-electrode settlement is a paid license, not a published yield.",
+        "Berlin cell finishing is unchanged. The December 8 Brandenburg notice only opens review of north-site ground clearing, and its 50-to-100 GWh language is the overall project already assessed in the October 15, 2024 partial permit, with commissioning aimed at January 2029.",
         "Next milestone: Tesla's Q4 2026 update, expected in January, is the next chance for an actual 4680 output or yield number. Full cell production in Berlin was last described as a mid-2027 target and was not pulled forward."
       ],
       "timeline": [
@@ -19163,20 +19017,12 @@
       "latestUpdate": "2026-12-19",
       "criticalNews": "FSD v15.1.1\u2013v15.1.3 reached HW4 Model 3, Model Y, and Cybertruck owners with the Holiday Update, still short of a confirmed wide release. HW3 remains on v14.3 Lite. Model S and Model X still have no v15. Tesla's safety-report counter is past 19 billion supervised miles.",
       "keyPoints": [
-        "Next milestone: Consumer-wide v14.3.9 ACE; any first TeslaFi/NotATeslaApp listing of v15; pothole avoidance leaving Upcoming Improvements",
-        "Next milestone: Wide rollout of 2026.27.6 with v14.3.9/v14.2 Lite; FSD v14 Lite for HW3 Model S/X (reported as imminent); FSD v15 Q4 2026 or Q1 2027 consumer launch",
-        "Next milestone: FSD v15 fleet-wide commercial deployment (~October 2026 per Elluswamy); consumer HW4 rollout (late 2026 / early 2027)",
-        "Next milestone: FSD v15 on the commercial robotaxi fleet in October 2026; consumer HW4 v15 late 2026 / early 2027",
-        "Next milestone: No new consumer v15 ship date. The October v15 target already on file is a robotaxi-fleet deploy, not a customer OTA. HW4 notes still list pothole avoidance as upcoming.",
-        "Next milestone: Robotaxi FSD v15 was described as an October step for 24/7 operation. Nothing in the tracked customer builds through Oct 10 is v15, and night low-contrast animal detection is still the stated open problem. Pothole avoidance remains an upcoming note.",
-        "Next milestone: A real v14 note change that ships pothole avoidance or expanded reasoning, or the first customer FSD v15 build. Neither is dated.",
-        "Next milestone: FSD v15 customer deploy, which is supposed to bring the first in-house AI map use. Unsupervised customer enablement is only a hedged Q2 2027 target inside Tesla geofences. Pothole avoidance is still an upcoming note on v14.3.13.",
-        "Next milestone: A customer build whose notes actually change, or a real v15 OTA. Prior guidance still puts customer unsupervised FSD around Q2 2027.",
-        "Next milestone: A customer v15 build, or at least Europe moving off v14.2 onto the North American 14.3 line. The December EU vote is more likely to add supervised limits than to ship unsupervised software.",
-        "Next milestone: December 2026 holiday update, which Musk says is the wide release of FSD v15. He did not give a day, a build number, or hardware eligibility.",
-        "Next milestone: A point release Musk said would add Reality View tap-to-go in one to two weeks, and the December holiday update he tied to a wide v15 release. Latency and purple-tint fixes are acknowledged and not shipped.",
-        "Next milestone: A December holiday wide release of supervised v15, which has not started, and a parking point release Musk said would hopefully land the December 5-6 weekend. Neither is in published notes as of December 5.",
-        "Next milestone: A customer Holiday Update build that merges v15 onto the 2026.44 branch for HW4 models beyond the new Model Y, or a v15 point release whose notes actually change (point-to-drive, lower Reality View latency).",
+        "Musk's December wide-release promise is still unmet as of 19 December",
+        "v15.1.2 and v15.1.3 shipped without documented driving-note changes",
+        "HW3 remains capped at v14.3 Lite with no v15 announcement",
+        "Model S and Model X still excluded; only an engineer hint of S/X v15 before Christmas",
+        "25x critical-intervention claim still has no published base rate",
+        "Point-to-drive still missing from v15.1 builds",
         "Next milestone: Confirmed wide release of FSD v15 to eligible HW4 cars; a v15 build for Model S/X; any HW3 path beyond v14.3 Lite; point-to-drive."
       ],
       "timeline": [
