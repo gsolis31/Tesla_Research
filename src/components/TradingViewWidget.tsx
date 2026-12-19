@@ -44,11 +44,11 @@ function TradingViewWidget() {
   }, [])
 
   return (
-    <div className="tradingview-widget-container bg-gray-800 rounded-lg overflow-hidden border border-gray-700">
+    <div className="tradingview-widget-container tradingview-advanced-chart bg-gray-800 rounded-lg overflow-hidden border border-gray-700">
       <div
         ref={container}
         className="tradingview-widget-container__widget"
-        style={{ height: '400px', width: '100%' }}
+        style={{ height: '100%', width: '100%', minHeight: '320px' }}
       />
     </div>
   )

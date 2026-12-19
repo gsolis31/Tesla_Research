@@ -154,7 +154,7 @@ function MetricsCharts({ data }: Props) {
 
   // Same plot height for all four charts (and fixed header band so cards align)
   const chartPlotClass = 'h-80 md:h-96'
-  const chartHeaderClass = 'min-h-[4.5rem] mb-3'
+  const chartHeaderClass = 'min-h-[5.5rem] mb-3'
 
   return (
     <div className="space-y-8">
@@ -191,11 +191,20 @@ function MetricsCharts({ data }: Props) {
               {latestActive && (
                 <span className="text-green-400/90">
                   {' '}
-                  · Latest: <strong>{latestActive.count}</strong>
+                  · Last verified in-service print:{' '}
+                  <strong>{latestActive.count}</strong>
                   <span className="text-gray-500"> ({latestActive.date})</span>
                 </span>
               )}
             </p>
+            {latestActive && latestActive.date < data.lastUpdated && (
+              <p className="text-xs text-amber-400/90 mt-1">
+                No newer verified global in-service census after {latestActive.date}.
+                Later Texas roster counts stay on the registrations chart
+                {latestReg ? ` (latest ${latestReg.count} on ${latestReg.date})` : ''}.
+                City rows below are sighting floors, not this series.
+              </p>
+            )}
           </div>
           <div className={chartPlotClass}>
             <Line data={robotaxiFleetChartData} options={fleetOptions} />
@@ -213,9 +222,7 @@ function MetricsCharts({ data }: Props) {
                   {' '}
                   · Latest: <strong>{latestReg.count}</strong>
                   <span className="text-gray-500"> ({latestReg.date})</span>
-                  {latestActive && (
-                    <span className="text-gray-500"> · active ~{latestActive.count}</span>
-                  )}
+                  <span className="text-gray-500"> · not the in-service fleet</span>
                 </span>
               ) : null}
             </p>

@@ -455,6 +455,80 @@ CATEGORY_KEY_ALIASES = {
     'fsd_v15': 'fsdv15',
 }
 
+# Weekly keyChange.category labels → dashboard category keys.
+KEYCHANGE_CATEGORY_ALIASES = {
+    'cybercab': {'Cybercab Production', 'Cybercab', 'Robotaxi'},
+    'fsd': {'FSD Country Approvals', 'FSD Approvals', 'FSD'},
+    'fsdv15': {'FSD v15 Software', 'FSD v14 Software'},
+    'optimus': {'Optimus Production', 'Optimus'},
+    'aiChip': {'AI Chip Production', 'AI Chip'},
+    'battery4680': {'4680 Battery Cell Production'},
+    'terafab': {'Terafab In-House Chip Manufacturing', 'Terafab Manufacturing'},
+    'jobPostings': {'Job Postings'},
+}
+
+NEXT_MILESTONE_PREFIX = 'Next milestone:'
+
+
+def is_next_milestone_point(point: Any) -> bool:
+    """True if a keyPoint is a weekly next-milestone bullet."""
+    return isinstance(point, str) and point.startswith(NEXT_MILESTONE_PREFIX)
+
+
+def category_key_for_change(category_label: str) -> Optional[str]:
+    """Map a keyChange category label onto a dashboard category key."""
+    label = (category_label or '').strip()
+    for cat_key, aliases in KEYCHANGE_CATEGORY_ALIASES.items():
+        if label in aliases:
+            return cat_key
+    return None
+
+
+def add_timeline_events(category: dict, events: List[dict]) -> int:
+    """
+    Append timeline events, deduped by (date, event), then cap.
+
+    Date-only uniqueness dropped later stories that shared a calendar day.
+    """
+    if 'timeline' not in category:
+        category['timeline'] = []
+
+    existing = {(evt.get('date'), evt.get('event')) for evt in category['timeline']}
+    added = 0
+    for event in events:
+        if not event:
+            continue
+        date = event.get('date')
+        text = event.get('event')
+        if not date or not text:
+            continue
+        key = (date, text)
+        if key in existing:
+            continue
+        category['timeline'].append({'date': date, 'event': text})
+        existing.add(key)
+        added += 1
+
+    if added:
+        category['timeline'].sort(key=lambda x: x.get('date') or '')
+        if len(category['timeline']) > MAX_TIMELINE_EVENTS:
+            category['timeline'] = category['timeline'][-MAX_TIMELINE_EVENTS:]
+    return added
+
+
+def timeline_events_from_key_changes(findings: dict, cat_key: str) -> List[dict]:
+    """Build timeline events from this week's verified keyChanges for one category."""
+    events = []
+    fallback_date = findings.get('date')
+    for change in findings.get('findings', {}).get('keyChanges', []) or []:
+        if category_key_for_change(change.get('category', '')) != cat_key:
+            continue
+        title = (change.get('title') or '').strip()
+        date = change.get('date') or fallback_date
+        if title and date:
+            events.append({'date': date, 'event': title})
+    return events
+
 
 def resolve_category_key(cat_key: str, main_data: dict) -> Optional[str]:
     """Map findings category key onto a key present in main_data['categories']."""
@@ -476,8 +550,14 @@ def merge_category_updates(main_data: dict, findings: dict) -> dict:
 
     Accepts both merge-schema fields (criticalNews, newKeyPoint, newTimelineEvent)
     and curator-schema fields (latestStatus, nextMilestone, concerns).
+
+    nextMilestone replaces any prior "Next milestone:" bullet so stale weeks
+    do not accumulate. Timeline events come from newTimelineEvent when present
+    and from this week's keyChanges, because later curator packages stopped
+    emitting newTimelineEvent.
     """
     category_updates = findings['findings'].get('categoryUpdates', {})
+    touched = set()
 
     for cat_key, updates in category_updates.items():
         if not updates:
@@ -492,6 +572,7 @@ def merge_category_updates(main_data: dict, findings: dict) -> dict:
             print(f"  → Mapped {cat_key} → {resolved}")
 
         category = main_data['categories'][resolved]
+        touched.add(resolved)
 
         # criticalNews: prefer explicit field, else curator latestStatus
         critical = updates.get('criticalNews') or updates.get('latestStatus')
@@ -503,17 +584,28 @@ def merge_category_updates(main_data: dict, findings: dict) -> dict:
         supports_points = resolved != 'productionDelivery'
 
         if supports_points:
+            if 'keyPoints' not in category:
+                category['keyPoints'] = []
+
+            # A new nextMilestone replaces older next-milestone bullets.
+            if updates.get('nextMilestone'):
+                before = len(category['keyPoints'])
+                category['keyPoints'] = [
+                    point for point in category['keyPoints']
+                    if not is_next_milestone_point(point)
+                ]
+                removed_milestones = before - len(category['keyPoints'])
+                if removed_milestones:
+                    print(f"✓ Replaced {removed_milestones} stale next-milestone bullet(s) in {resolved}")
+
             # Add new keyPoint (with cap) — explicit and/or nextMilestone
             new_points = []
             if 'newKeyPoint' in updates and updates['newKeyPoint']:
                 new_points.append(updates['newKeyPoint'])
             if updates.get('nextMilestone'):
-                new_points.append(f"Next milestone: {updates['nextMilestone']}")
+                new_points.append(f"{NEXT_MILESTONE_PREFIX} {updates['nextMilestone']}")
 
             if new_points:
-                if 'keyPoints' not in category:
-                    category['keyPoints'] = []
-
                 for point in new_points:
                     if point in category['keyPoints']:
                         continue
@@ -526,26 +618,29 @@ def merge_category_updates(main_data: dict, findings: dict) -> dict:
                 else:
                     print(f"✓ Added keyPoint(s) to {resolved} ({len(category['keyPoints'])}/{MAX_KEY_POINTS})")
 
-            # Add new timeline event (with cap)
-            if 'newTimelineEvent' in updates and updates['newTimelineEvent']:
-                if 'timeline' not in category:
-                    category['timeline'] = []
-
-                new_event = updates['newTimelineEvent']
-                existing_dates = {evt['date'] for evt in category['timeline']}
-                if new_event['date'] not in existing_dates:
-                    category['timeline'].append(new_event)
-                    category['timeline'].sort(key=lambda x: x['date'])
-
-                    if len(category['timeline']) > MAX_TIMELINE_EVENTS:
-                        removed = len(category['timeline']) - MAX_TIMELINE_EVENTS
-                        category['timeline'] = category['timeline'][-MAX_TIMELINE_EVENTS:]
-                        print(f"✓ Added timeline event to {resolved}, capped (removed {removed} old entries)")
-                    else:
-                        print(f"✓ Added timeline event to {resolved} ({len(category['timeline'])}/{MAX_TIMELINE_EVENTS})")
+            timeline_events = []
+            if updates.get('newTimelineEvent'):
+                timeline_events.append(updates['newTimelineEvent'])
+            timeline_events.extend(timeline_events_from_key_changes(findings, resolved))
+            added = add_timeline_events(category, timeline_events)
+            if added:
+                print(f"✓ Added {added} timeline event(s) to {resolved} ({len(category['timeline'])}/{MAX_TIMELINE_EVENTS})")
 
         # Update latestUpdate date
         category['latestUpdate'] = findings['date']
+
+    # Categories that filed keyChanges without a categoryUpdates block still
+    # need their timelines kept current.
+    for cat_key in KEYCHANGE_CATEGORY_ALIASES:
+        if cat_key in touched or cat_key not in main_data.get('categories', {}):
+            continue
+        events = timeline_events_from_key_changes(findings, cat_key)
+        if not events:
+            continue
+        added = add_timeline_events(main_data['categories'][cat_key], events)
+        if added:
+            print(f"✓ Added {added} timeline event(s) to {cat_key} from keyChanges")
+            main_data['categories'][cat_key]['latestUpdate'] = findings['date']
 
     return main_data
 

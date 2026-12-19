@@ -12,6 +12,7 @@ import pytest
 
 from merge_findings import (
     MAX_KEY_POINTS,
+    MAX_TIMELINE_EVENTS,
     deduplicate_key_changes,
     get_monday_of_week,
     merge_category_updates,
@@ -410,6 +411,123 @@ class TestMergeCategoryUpdates:
         assert cat["criticalNews"] == "Fleet constrained by software"
         assert any(p.startswith("Next milestone:") for p in cat["keyPoints"])
         assert cat["latestUpdate"] == "2026-07-17"
+
+    def test_next_milestone_replaces_stale_bullets(self, main_data):
+        main_data["categories"]["cybercab"]["keyPoints"] = [
+            "Paid rides opened in Austin",
+            "Next milestone: Sept 30 NHTSA response",
+            "Next milestone: October 21 earnings",
+        ]
+        findings = make_findings(
+            category_updates={
+                "cybercab": {
+                    "nextMilestone": "Restore Round Rock service and confirm a personal handover",
+                }
+            }
+        )
+        out = merge_category_updates(main_data, findings)
+        kps = out["categories"]["cybercab"]["keyPoints"]
+        milestones = [p for p in kps if p.startswith("Next milestone:")]
+        assert milestones == [
+            "Next milestone: Restore Round Rock service and confirm a personal handover"
+        ]
+        assert "Paid rides opened in Austin" in kps
+        assert "Next milestone: Sept 30 NHTSA response" not in kps
+
+    def test_key_changes_append_timeline_when_event_missing(self, main_data):
+        findings = make_findings(
+            date="2026-12-19",
+            key_changes=[
+                {
+                    "title": "Dallas Cybercab rides open in the existing zone",
+                    "category": "Cybercab Production",
+                    "status": "neutral",
+                    "description": "opened",
+                    "source": "https://example.com/dallas",
+                    "date": "2026-11-19",
+                    "sentiment": {},
+                    "evidence": {"positive_signals": ["a"], "negative_signals": ["b"]},
+                },
+                {
+                    "title": "Round Rock rides blocked after crash",
+                    "category": "Cybercab Production",
+                    "status": "negative",
+                    "description": "blocked",
+                    "source": "https://example.com/round-rock",
+                    "date": "2026-12-16",
+                    "sentiment": {},
+                    "evidence": {"positive_signals": ["a"], "negative_signals": ["b"]},
+                },
+            ],
+            category_updates={
+                "cybercab": {"latestStatus": "Service blocked in two suburbs"}
+            },
+        )
+        out = merge_category_updates(main_data, findings)
+        events = [evt["event"] for evt in out["categories"]["cybercab"]["timeline"]]
+        assert "Dallas Cybercab rides open in the existing zone" in events
+        assert "Round Rock rides blocked after crash" in events
+
+    def test_same_day_timeline_events_are_kept(self, main_data):
+        findings = make_findings(
+            date="2026-12-19",
+            key_changes=[
+                {
+                    "title": "First same-day Cybercab story",
+                    "category": "Cybercab Production",
+                    "status": "neutral",
+                    "description": "one",
+                    "source": "https://example.com/one",
+                    "date": "2026-12-16",
+                    "sentiment": {},
+                    "evidence": {"positive_signals": ["a"], "negative_signals": ["b"]},
+                },
+                {
+                    "title": "Second same-day Cybercab story",
+                    "category": "Cybercab Production",
+                    "status": "neutral",
+                    "description": "two",
+                    "source": "https://example.com/two",
+                    "date": "2026-12-16",
+                    "sentiment": {},
+                    "evidence": {"positive_signals": ["a"], "negative_signals": ["b"]},
+                },
+            ],
+            category_updates={"cybercab": {"latestStatus": "Two stories"}},
+        )
+        out = merge_category_updates(main_data, findings)
+        same_day = [
+            evt for evt in out["categories"]["cybercab"]["timeline"]
+            if evt["date"] == "2026-12-16"
+        ]
+        assert len(same_day) == 2
+
+    def test_timeline_still_capped(self, main_data):
+        main_data["categories"]["cybercab"]["timeline"] = [
+            {"date": f"2026-01-{i:02d}", "event": f"old-{i}"}
+            for i in range(1, MAX_TIMELINE_EVENTS + 1)
+        ]
+        findings = make_findings(
+            date="2026-12-19",
+            key_changes=[
+                {
+                    "title": "Newest verified Cybercab event",
+                    "category": "Cybercab Production",
+                    "status": "neutral",
+                    "description": "new",
+                    "source": "https://example.com/new",
+                    "date": "2026-12-18",
+                    "sentiment": {},
+                    "evidence": {"positive_signals": ["a"], "negative_signals": ["b"]},
+                }
+            ],
+            category_updates={"cybercab": {"latestStatus": "Updated"}},
+        )
+        out = merge_category_updates(main_data, findings)
+        timeline = out["categories"]["cybercab"]["timeline"]
+        assert len(timeline) == MAX_TIMELINE_EVENTS
+        assert timeline[-1]["event"] == "Newest verified Cybercab event"
+        assert timeline[0]["event"] != "old-1"
 
     def test_exact_duplicate_keypoint_skipped(self, main_data):
         findings = make_findings(
