@@ -4,11 +4,13 @@ on:
   push:
     branches:
       - main
+  workflow_dispatch:
 
 permissions:
   contents: read
   pages: write
   id-token: write
+  actions: write
 
 concurrency:
   group: "pages"
@@ -59,6 +61,23 @@ jobs:
 
       - name: Setup Pages
         uses: actions/configure-pages@v4
+
+      # Artifacts are scoped to the workflow run, not the attempt. A rerun
+      # uploads a second "github-pages" artifact and deploy-pages then fails
+      # with "Multiple artifacts named github-pages were unexpectedly found".
+      - name: Delete stale github-pages artifacts from earlier attempts
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          ids=$(gh api "repos/${{ github.repository }}/actions/runs/${{ github.run_id }}/artifacts" --jq '.artifacts[] | select(.name=="github-pages") | .id')
+          if [ -z "$ids" ]; then
+            echo "No stale github-pages artifacts on this run"
+            exit 0
+          fi
+          for id in $ids; do
+            echo "Deleting stale github-pages artifact $id"
+            gh api -X DELETE "repos/${{ github.repository }}/actions/artifacts/$id"
+          done
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
