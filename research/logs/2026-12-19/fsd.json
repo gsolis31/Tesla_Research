@@ -1,0 +1,288 @@
+{
+  "categoryKey": "fsd",
+  "date": "2026-12-19",
+  "filed": 5,
+  "skipReason": null,
+  "status": "ok",
+  "searchLog": {
+    "queries": [
+      {
+        "q": "Tesla FSD EU vote December 15 2026 assisted driving authorisation",
+        "tool": "web_search",
+        "hits": 5
+      },
+      {
+        "q": "Tesla FSD approval Germany KBA December 2026 site:teslarati.com OR site:teslanorth.com OR site:teslaoracle.com",
+        "tool": "web_search",
+        "hits": 5
+      },
+      {
+        "q": "Tesla FSD Korea Switzerland South America regulatory approval December 2026",
+        "tool": "web_search",
+        "hits": 5
+      },
+      {
+        "q": "NHTSA NTSB Tesla FSD investigation crash probe December 2026",
+        "tool": "web_search",
+        "hits": 5
+      },
+      {
+        "q": "Germany transport ministry Tesla Assisted Driving EU vote December 15 2026 Bilger",
+        "tool": "web_search",
+        "hits": 5
+      },
+      {
+        "q": "Tesla De Leon Springs crash driver assist December 2026 Sweden Transportstyrelsen Assisted Driving",
+        "tool": "web_search",
+        "hits": 5
+      }
+    ],
+    "fetched": [
+      {
+        "url": "https://agenceurope.eu/en/bulletin/article/14004/6/member-states-approve-possibility-of-eu-wide-authorisation-for-teslas-assisted-drivin",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://ec.europa.eu/transparency/comitology-register/screen/documents/120276/1",
+        "kept": false,
+        "reason": "JavaScript page returned empty; official vote tally taken from Agence Europe instead"
+      },
+      {
+        "url": "https://www.rdw.nl/en/news/2026/rdw-explanation-of-european-type-approval-for-tesla-assisted-driving",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://www.cnbc.com/2026/12/15/tesla-eu-assisted-driving.html",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://electrek.co/2026/12/15/tesla-assisted-driving-fsd-eu-approval-vote/",
+        "kept": false,
+        "reason": "Tier 2 corroboration of the vote; not used as sole source"
+      },
+      {
+        "url": "https://teslanorth.com/2026/12/15/tesla-assisted-driving-eu-approval-vote/",
+        "kept": false,
+        "reason": "Overstated RDW as saying the approval is already in effect"
+      },
+      {
+        "url": "https://www.teslaoracle.com/2026/12/17/eu-approves-tesla-assisted-driving-fsd-supervised-next-steps-and-expected-rollout-timeline/",
+        "kept": false,
+        "reason": "Claimed unanimous 27-state approval; contradicted by 22-yes tally and pending Commission act"
+      },
+      {
+        "url": "https://www.teslarati.com/tesla-assisted-driving-wins-eu-epproval-expansion/",
+        "kept": false,
+        "reason": "Headline treated the vote as completed approval; EU documents and vote split not yet released"
+      },
+      {
+        "url": "https://www.teslarati.com/tesla-biggest-hint-full-self-driving-get-elusive-eu-approval/",
+        "kept": false,
+        "reason": "9 December preview; last-week Germany 'good chance' story"
+      },
+      {
+        "url": "https://teslanorth.com/2026/10/06/germany-eu-fsd-approval-push/",
+        "kept": false,
+        "reason": "October background, outside the date window"
+      },
+      {
+        "url": "https://www.koreajoongangdaily.com/business/korea-delays-fsd-review-for-chinesemade-teslas/13027648",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008896570",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://driveteslacanada.ca/news/tesla-assisted-driving-approval-switzerland/",
+        "kept": false,
+        "reason": "10 December application story already covered last week"
+      },
+      {
+        "url": "https://notateslakiller.com/en/tesla-switzerland-astra-application-tesla-assisted-driving-exemption/",
+        "kept": false,
+        "reason": "8 December application confirmation; last-week recap"
+      },
+      {
+        "url": "https://www.vybe.ch/tesla-assisted-driving-die-eu-gibt-grunes-licht-aber-die-schweiz-muss-warten/",
+        "kept": false,
+        "reason": "No new ASTRA decision; Switzerland still waiting, already filed as application not approval"
+      },
+      {
+        "url": "https://teslanewswire.com/articles/nhtsa-ea26-002-tesla-fsd-reduced-visibility-engineering-analysis-open-dec-2026",
+        "kept": false,
+        "reason": "Open investigation recap; no new NHTSA action in the window"
+      },
+      {
+        "url": "https://static.nhtsa.gov/odi/inv/2026/INOA-EA26002-10023.pdf",
+        "kept": false,
+        "reason": "EA26002 opening resume from March 2026, not a new development"
+      },
+      {
+        "url": "https://www.ntsb.gov/investigations/Pages/HWY26FH014.aspx",
+        "kept": false,
+        "reason": "Katy crash investigation page dated July 2026; no new finding this week"
+      },
+      {
+        "url": "https://electrek.co/2026/12/15/tesla-autopilot-fsd-crash-killed-12-year-old-de-leon-springs/",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://www.yahoo.com/news/us/articles/tesla-filing-reveals-driver-assist-035600753.html",
+        "kept": false,
+        "reason": "Secondary write-up of the Electrek crash story"
+      },
+      {
+        "url": "https://www.bmv.de/SharedDocs/DE/Pressemitteilungen/2026/118-bilger-wichtiger-schritt-fuer-die-mobilitaet-der-zukunft-in-europa.html",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://teslamag.de/news/deutsches-ja-tesla-assisted-driving-eu-bestaetigt-kompromiss-grundlage-68012",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://agenceurope.eu/en/bulletin/article/14004/6/member-states-approve-possibility-of-eu-wide-authorisation-for-teslas-assisted-driving-system",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://ev.guru/en-us/magazine/tesla-fsd-eu-approval-assisted-driving-january-decision/",
+        "kept": false,
+        "reason": "Secondary recap; useful only as corroboration that RDW said validity is not yet in force"
+      },
+      {
+        "url": "https://www.abgeordnetenwatch.de/profile/steffen-bilger/fragen-antworten/falls-es-am-15-dezember-im-eu-ausschuss-tcmv-zur-abstimmung-ueber-tesla-assisted-driving-kommt-wird",
+        "kept": false,
+        "reason": "10 December non-answer; superseded by the ministry yes-vote release"
+      },
+      {
+        "url": "https://evxl.co/2026/12/16/tesla-logged-driver-assist-on-fatal-florida-crash-details-redacted/",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://www.transportstyrelsen.se/sv/vagtrafik/fordon/teslas-forarassistanssystem-tad/",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://www.transportstyrelsen.se/sv/om-oss/pressrum/nyhetsarkiv/2026/forarstod-pa-vag-mot-ett-eu-typgodkannande/",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://evxl.co/2026/12/16/tesla-fsd-autopilot-engaged-de-leon-springs-crash-12-year-old-nhtsa/",
+        "kept": true,
+        "reason": null
+      }
+    ],
+    "considered": [
+      {
+        "title": "EU Committee Voted Yes; EU-Wide TAD Approval Is Still Not in Force",
+        "url": "https://www.rdw.nl/en/news/2026/rdw-explanation-of-european-type-approval-for-tesla-assisted-driving",
+        "decision": "file",
+        "reason": "New TCMV vote in the date window; official sources say Commission adoption is still pending"
+      },
+      {
+        "title": "Germany Voted Yes, and Said the Commission Act Still Has to Follow",
+        "url": "https://www.bmv.de/SharedDocs/DE/Pressemitteilungen/2026/118-bilger-wichtiger-schritt-fuer-die-mobilitaet-der-zukunft-in-europa.html",
+        "decision": "file",
+        "reason": "Genuine new development versus last week's 'good chance is not a yes vote'"
+      },
+      {
+        "title": "Sweden Says the EU Vote Covers New Cars; Existing Teslas Still Wait",
+        "url": "https://www.transportstyrelsen.se/sv/om-oss/pressrum/nyhetsarkiv/2026/forarstod-pa-vag-mot-ett-eu-typgodkannande/",
+        "decision": "file",
+        "reason": "New national regulator limit after the vote; existing cars excluded with no date"
+      },
+      {
+        "title": "Korea Still Will Not Test China-Built Teslas; Ministry Says Key Files Are Missing",
+        "url": "https://www.koreajoongangdaily.com/business/korea-delays-fsd-review-for-chinesemade-teslas/13027648",
+        "decision": "file",
+        "reason": "New 17 December ministry statement; tests still not started after the December refiling"
+      },
+      {
+        "title": "Florida Fatal Crash Filing Shows Driver Assist On; Tesla Hid Which System",
+        "url": "https://evxl.co/2026/12/16/tesla-fsd-autopilot-engaged-de-leon-springs-crash-12-year-old-nhtsa/",
+        "decision": "file",
+        "reason": "New SGO disclosure in the window; crash investigation owned by fsd"
+      },
+      {
+        "title": "EU Draft on Tesla Assisted Driving Is Filed, Not Approved",
+        "url": "https://ec.europa.eu/transparency/comitology-register/screen/documents/120043/1/consult",
+        "decision": "skip",
+        "reason": "Last-week keyChange; this week is the vote, filed separately"
+      },
+      {
+        "title": "Germany's 'Good Chance' Is Not a Yes Vote",
+        "url": "https://www.teslarati.com/tesla-biggest-hint-full-self-driving-get-elusive-eu-approval/",
+        "decision": "skip",
+        "reason": "Last-week recap; replaced by the 15 December ministry yes vote"
+      },
+      {
+        "title": "Switzerland Has an Application, Not an Approval",
+        "url": "https://www.vybe.ch/tesla-assisted-driving-die-eu-gibt-grunes-licht-aber-die-schweiz-muss-warten/",
+        "decision": "skip",
+        "reason": "No new ASTRA decision; EU vote does not apply to Switzerland"
+      },
+      {
+        "title": "South America 'Soon' Is a Tesla Post, Not Four Approvals",
+        "url": "https://x.com/Tesla_LatAm/status/2131557887994740787",
+        "decision": "skip",
+        "reason": "Already filed 12 December; no regulator approval found this week"
+      },
+      {
+        "title": "Korea Refiling Still Omits the U.S. FSD Investigation File",
+        "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008882031",
+        "decision": "skip",
+        "reason": "Last-week source; this week filed the new 17 December ministry statement instead"
+      },
+      {
+        "title": "NHTSA EA26002 still open",
+        "url": "https://teslanewswire.com/articles/nhtsa-ea26-002-tesla-fsd-reduced-visibility-engineering-analysis-open-dec-2026",
+        "decision": "skip",
+        "reason": "No new finding or closing action; investigation opened in March"
+      },
+      {
+        "title": "Tesla Oracle: all 27 states unanimously approved TAD",
+        "url": "https://www.teslaoracle.com/2026/12/17/eu-approves-tesla-assisted-driving-fsd-supervised-next-steps-and-expected-rollout-timeline/",
+        "decision": "skip",
+        "reason": "Overstated vote; official sources describe a committee opinion and a pending January decision"
+      },
+      {
+        "title": "HW3 owners still excluded from European TAD",
+        "url": "https://electrek.co/2026/12/15/tesla-assisted-driving-fsd-eu-approval-vote/",
+        "decision": "skip",
+        "reason": "HW3/HW4 capability ceiling belongs to fsdv15"
+      }
+    ],
+    "metricCandidates": [
+      {
+        "series": "fsdApprovals",
+        "count": 27,
+        "decision": "reject",
+        "reason": "TCMV vote is not EU-wide type-approval in force; RDW says validity is not yet in force and the Commission decision is due in January"
+      },
+      {
+        "series": "fsdApprovals",
+        "count": 12,
+        "decision": "reject",
+        "reason": "Pre-vote national recognitions of the Dutch provisional approval; no new country approval count this week"
+      },
+      {
+        "series": "fsdApprovals",
+        "count": 6,
+        "decision": "reject",
+        "reason": "hotContext.latestMetric totalCountries is unchanged; no official replacement count while EU-wide approval is pending"
+      }
+    ]
+  }
+}

@@ -1,0 +1,264 @@
+{
+  "categoryKey": "jobPostings",
+  "date": "2026-12-19",
+  "filed": 2,
+  "skipReason": null,
+  "status": "ok",
+  "searchLog": {
+    "queries": [
+      {
+        "q": "Tesla job postings LinkedIn hiring December 2026",
+        "tool": "web_search",
+        "hits": 5
+      },
+      {
+        "q": "Tesla Optimus hiring job posting December 2026",
+        "tool": "web_search",
+        "hits": 5
+      },
+      {
+        "q": "AltIndex Tesla job posts TSLA December 2026",
+        "tool": "web_search",
+        "hits": 5
+      },
+      {
+        "q": "Tesla AI FSD robotics careers hiring 2026 site:teslarati.com OR site:teslanorth.com OR site:notateslaapp.com",
+        "tool": "web_search",
+        "hits": 5
+      },
+      {
+        "q": "Tesla hiring news Optimus FSD robotaxi job postings December 12-19 2026",
+        "tool": "web_search",
+        "hits": 5
+      },
+      {
+        "q": "Tesla 8442 open roles job postings December 19 2026",
+        "tool": "web_search",
+        "hits": 5
+      }
+    ],
+    "fetched": [
+      {
+        "url": "https://altindex.com/ticker/tsla/job-posts",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://altindex.com/ticker/tsla",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://altindex.com/earnings-calendar/tsla",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://altindex.com/ticker/tsla/employees-linkedin",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://eletric-vehicles.com/tesla/tesla-workers-seen-in-camera-rigs-gather-optimus-data-at-torrance-site/",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://www.adnradio.cl/2026/12/12/tesla-busca-trabajadores-en-chile-para-probar-vehiculos-con-conduccion-autonoma-revisa-los-requisitos-y-como-postular/",
+        "kept": false,
+        "reason": "one Las Condes SI Safety Operator seat; already skipped last week"
+      },
+      {
+        "url": "https://www.teslarati.com/tesla-optimus-job-listings/",
+        "kept": false,
+        "reason": "March 2026 recap, outside date window"
+      },
+      {
+        "url": "https://teslanorth.com/2026/11/21/tesla-optimus-hardware-hiring/",
+        "kept": false,
+        "reason": "21 November story, outside date window"
+      },
+      {
+        "url": "https://www.notateslaapp.com/news/4013/tesla-begins-hiring-fsd-vehicle-operators-in-nine-new-countries",
+        "kept": false,
+        "reason": "seenUrl; April 2026"
+      },
+      {
+        "url": "https://www.notateslaapp.com/news/4177/tesla-starts-hiring-fsd-testers-in-china-ahead-of-v14-launch",
+        "kept": false,
+        "reason": "May 2026, outside date window"
+      },
+      {
+        "url": "https://teslanorth.com/2025/12/27/tesla-drops-new-hiring-video-featuring-cybercab-optimus/",
+        "kept": false,
+        "reason": "December 2025 recap, outside date window"
+      },
+      {
+        "url": "https://www.linkedin.com/posts/chris-piekarski_robotics-sensor-design-engineer-tactile-activity-7537373076456448000-TEwY",
+        "kept": false,
+        "reason": "two Palo Alto Optimus engineering seats; not a count or new hiring wave"
+      },
+      {
+        "url": "https://www.linkedin.com/feed/update/urn:li:activity:7533553903871610881",
+        "kept": false,
+        "reason": "1 December recruiter post, before date window"
+      },
+      {
+        "url": "https://www.linkedin.com/feed/update/urn:li:activity:7533717387515265024",
+        "kept": false,
+        "reason": "2 December recruiter post, before date window"
+      },
+      {
+        "url": "https://tracker.mccoy.io/tesla",
+        "kept": false,
+        "reason": "ATS careers-site tracker, not the LinkedIn series"
+      },
+      {
+        "url": "https://data.stapply.ai/sources/tesla",
+        "kept": false,
+        "reason": "careers-site dataset, not the LinkedIn series"
+      },
+      {
+        "url": "https://www.foundrole.com/companies/tesla",
+        "kept": false,
+        "reason": "US-only 5,632 count; top roles are technician and sales"
+      }
+    ],
+    "considered": [
+      {
+        "title": "LinkedIn postings at 7,345, down 1,120 from 8,465",
+        "url": "https://altindex.com/ticker/tsla/job-posts",
+        "decision": "file",
+        "reason": "tracked LinkedIn series moved from 8,465 on 12 December to 7,345 on 19 December"
+      },
+      {
+        "title": "22 Optimus data-collection roles, including Robotaxi cities",
+        "url": "https://eletric-vehicles.com/tesla/tesla-workers-seen-in-camera-rigs-gather-optimus-data-at-torrance-site/",
+        "decision": "file",
+        "reason": "17 December careers-site snapshot of 22 Optimus data collection roles, including Robotaxi-city leads"
+      },
+      {
+        "title": "Tesla busca trabajadores en Chile para probar FSD",
+        "url": "https://www.adnradio.cl/2026/12/12/tesla-busca-trabajadores-en-chile-para-probar-vehiculos-con-conduccion-autonoma-revisa-los-requisitos-y-como-postular/",
+        "decision": "skip",
+        "reason": "one Las Condes SI Safety Operator seat; last week already skipped the same Chile operator story"
+      },
+      {
+        "title": "Come build the future of humanoid robotics with us at Tesla",
+        "url": "https://www.linkedin.com/posts/chris-piekarski_robotics-sensor-design-engineer-tactile-activity-7537373076456448000-TEwY",
+        "decision": "skip",
+        "reason": "two Palo Alto Optimus engineering ads; routine openings, not a hiring-count change"
+      },
+      {
+        "title": "Robotics Physics Engine Development Engineer, Optimus",
+        "url": "https://www.justjobs.com/career/17286926/Physics-Engine-Development-Engineer-Optimus-California-Palo-Alto",
+        "decision": "skip",
+        "reason": "single aggregator listing dated 18 December; not a company-wide or Optimus count"
+      },
+      {
+        "title": "Supervisor - Optimus Hardware Validation & Testing",
+        "url": "https://simplify.jobs/p/44da954c-acd9-4ee8-81c1-182854bc6f2b/Supervisor",
+        "decision": "skip",
+        "reason": "single Palo Alto supervisor listing; not a hiring-count signal"
+      },
+      {
+        "title": "Lead Engineering Technician, Optimus Hand Repair",
+        "url": "https://aresume.ai/jobs/1343696/lead-engineering-technician-optimus-hand-repair-fremont",
+        "decision": "skip",
+        "reason": "single Fremont technician listing dated 18 December"
+      },
+      {
+        "title": "Regional Operations Manager, Robotaxi, Orlando",
+        "url": "https://tracker.mccoy.io/postings/tesla%3A292872",
+        "decision": "skip",
+        "reason": "one Orlando robotaxi ops manager seat; robotaxi city ops belong with cybercab unless a hiring count"
+      },
+      {
+        "title": "WE'RE HIRING! ROBOTAXI OPPORTUNITIES ACROSS MULTIPLE MARKETS",
+        "url": "https://www.linkedin.com/feed/update/urn:li:activity:7533553903871610881",
+        "decision": "skip",
+        "reason": "1 December recruiter post, before the 12 December window"
+      },
+      {
+        "title": "Tesla Is Hiring for Optimus Motors, Electronics and More",
+        "url": "https://teslanorth.com/2026/11/21/tesla-optimus-hardware-hiring/",
+        "decision": "skip",
+        "reason": "21 November story, outside date window"
+      },
+      {
+        "title": "Elon Musk's $10 Trillion robot: Inside Tesla's push to mass produce Optimus",
+        "url": "https://www.teslarati.com/tesla-optimus-job-listings/",
+        "decision": "skip",
+        "reason": "March 2026 recap of 100+ Optimus openings, outside date window"
+      },
+      {
+        "title": "Tesla Begins Hiring FSD Vehicle Operators in 9 New Countries",
+        "url": "https://www.notateslaapp.com/news/4013/tesla-begins-hiring-fsd-vehicle-operators-in-nine-new-countries",
+        "decision": "skip",
+        "reason": "seenUrl / April 2026 recap"
+      },
+      {
+        "title": "Tesla hiring: 8,442 open roles today",
+        "url": "https://tracker.mccoy.io/tesla",
+        "decision": "skip",
+        "reason": "ATS careers-site total, not the tracked LinkedIn series; used only as a contradiction check"
+      }
+    ],
+    "metricCandidates": [
+      {
+        "series": "jobPostings",
+        "count": 7345,
+        "decision": "file",
+        "reason": "AltIndex LinkedIn open-posting level on the 19 December fetch; series last filed at 8,465 on 12 December"
+      },
+      {
+        "series": "jobPostings",
+        "count": 8437,
+        "decision": "reject",
+        "reason": "search snippet of the AltIndex job-posts page; live fetch showed 7,345"
+      },
+      {
+        "series": "jobPostings",
+        "count": 8442,
+        "decision": "reject",
+        "reason": "McCoy ATS careers-site total, not the tracked LinkedIn series"
+      },
+      {
+        "series": "jobPostings",
+        "count": 8455,
+        "decision": "reject",
+        "reason": "Stapply careers-site dataset on 19 December, not the LinkedIn series"
+      },
+      {
+        "series": "jobPostings",
+        "count": 8433,
+        "decision": "reject",
+        "reason": "Stapply search snippet from 18 December; live page later showed 8,455"
+      },
+      {
+        "series": "jobPostings",
+        "count": 5632,
+        "decision": "reject",
+        "reason": "FoundRole US-only count; top roles are technician, sales, and service advisor"
+      },
+      {
+        "series": "jobPostings",
+        "count": 1168,
+        "decision": "reject",
+        "reason": "Clean Energy Roles subset of Tesla energy jobs, not company-wide LinkedIn postings"
+      },
+      {
+        "series": "jobPostings",
+        "count": 22,
+        "decision": "reject",
+        "reason": "Optimus data-collection subset from the 17 December careers snapshot; filed in the key change only"
+      },
+      {
+        "series": "jobPostings",
+        "count": 95734,
+        "decision": "reject",
+        "reason": "AltIndex LinkedIn headcount, not job postings"
+      }
+    ]
+  }
+}

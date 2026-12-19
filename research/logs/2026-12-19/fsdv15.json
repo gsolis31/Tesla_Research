@@ -1,0 +1,272 @@
+{
+  "categoryKey": "fsdv15",
+  "date": "2026-12-19",
+  "filed": 4,
+  "skipReason": null,
+  "status": "ok",
+  "searchLog": {
+    "queries": [
+      {
+        "q": "Tesla FSD v15 rollout December 2026",
+        "tool": "web_search",
+        "hits": 5
+      },
+      {
+        "q": "Tesla Holiday Update FSD v15 owners notateslaapp December 2026",
+        "tool": "web_search",
+        "hits": 5
+      },
+      {
+        "q": "site:notateslaapp.com FSD v15 OR v15.1 OR 2026.44 December 2026",
+        "tool": "web_search",
+        "hits": 5
+      },
+      {
+        "q": "site:teslanorth.com Tesla FSD v15 December 2026",
+        "tool": "web_search",
+        "hits": 5
+      },
+      {
+        "q": "Tesla FSD HW3 Lite v14.3 December 2026 Holiday Update",
+        "tool": "web_search",
+        "hits": 5
+      },
+      {
+        "q": "Tesla FSD supervised miles billion December 2026",
+        "tool": "web_search",
+        "hits": 5
+      }
+    ],
+    "fetched": [
+      {
+        "url": "https://www.teslarati.com/tesla-full-self-driving-v15-reality-view-begins-wide-u-s-rollout/",
+        "kept": false,
+        "reason": "9 December v15.0.3 recap; outside window and already covered last week"
+      },
+      {
+        "url": "https://www.notateslaapp.com/news/5197/tesla-rolls-out-fsd-v1511-to-model-3y-cybertruck-needs-more-time-for-wide-release",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://www.teslaoracle.com/2026/12/14/tesla-starts-the-rollout-of-the-2026-holiday-update-with-fsd-v15-1-1-to-hw4-ai4-cars-first-impressions-release-notes/",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://evxl.co/2026/12/15/tesla-fsd-v15-1-2-holiday-update-ai4-hw3-wide-release/",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://www.teslarati.com/elon-musk-says-when-tesla-full-self-driving-v15-1-will-release-wide/",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://www.notateslaapp.com/news/5156/tesla-announces-2026-holiday-update-fsd-v15-grok-on-intel-car-decals-more",
+        "kept": false,
+        "reason": "8 December Holiday Update announcement; last-week recap, v15 had not yet reached owners"
+      },
+      {
+        "url": "https://www.notateslaapp.com/news/5203/teslas-2026-holiday-update-feature-by-feature-and-model-by-model",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://www.notateslaapp.com/news/5196/new-features-in-tesla-fsd-v1511-santa-mode-reality-view-home-garage-parking-mini-map-more",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://www.notateslaapp.com/news/5221/tesla-engineer-hints-fsd-v15-for-model-sx-coming-before-christmas",
+        "kept": false,
+        "reason": "engineer hint only; S/X v15 not shipped"
+      },
+      {
+        "url": "https://www.notateslaapp.com/software-updates/version/2026.44.25.6/release-notes",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://www.notateslaapp.com/software-updates/version/2026.44.25.7/release-notes",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://www.notateslaapp.com/software-updates/version/2026.44.25.8/release-notes",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://teslanorth.com/2026/12/13/tesla-fsd-15-1-1-holiday-update-home-garage/",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://teslanorth.com/2026/12/14/tesla-fsd-v15-1-1-cybertruck-model-3-holiday-update/",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://teslanorth.com/2026/12/17/tesla-fsd-15-1-2-rollout-mad-max-90-mph/",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://teslanorth.com/2026/12/08/tesla-unveils-its-2026-holiday-update-fsd-v15-and-big-grok-upgrades/",
+        "kept": false,
+        "reason": "8 December announcement; outside window"
+      },
+      {
+        "url": "https://teslanorth.com/tesla-fsd-release-history/",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://www.teslaoracle.com/2026/12/15/tesla-holiday-update-2026-44-25-goes-wide-release-for-legacy-hw3-and-non-fsd-hw4-cars-globally/",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://www.fsddb.com/fsd_versions/104",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://teslamagz.com/tesla-updates/tesla-2026-44-25-holiday-update-fsd-v14-3-lite-ai3/",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://talktesla.org/news/software-2026-44-3-2-preconditioning-presence-detection/",
+        "kept": false,
+        "reason": "2 December 2026.44.3.2 notes; outside window and already last-week HW3 Lite context"
+      },
+      {
+        "url": "https://cryptobriefing.com/tesla-full-self-driving-19-billion-miles/",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://www.tokenpost.com/news/technology/76928",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://fsdjourney.uk/fsd-stats/",
+        "kept": false,
+        "reason": "third-party snapshot lagged Tesla's official 19.13 billion counter"
+      },
+      {
+        "url": "https://www.basenor.com/blogs/news/tesla-fsd-supervised-fleet-surpasses-19-billion-miles",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://teslascope.com/software/2026.44.3.2",
+        "kept": false,
+        "reason": "2 December HW3 Lite build page; not a new HW3 FSD version this week"
+      },
+      {
+        "url": "https://www.tesla.com/fsd/safety",
+        "kept": true,
+        "reason": null
+      }
+    ],
+    "considered": [
+      {
+        "title": "Holiday Update ships FSD v15.1.1 to owners; Model 3 and Cybertruck join Model Y",
+        "url": "https://www.notateslaapp.com/news/5197/tesla-rolls-out-fsd-v1511-to-model-3y-cybertruck-needs-more-time-for-wide-release",
+        "decision": "file",
+        "reason": "new development in date window: last week v15.1 was employee-only and Holiday Update had not shipped v15 to owners"
+      },
+      {
+        "title": "FSD v15.1.2 and v15.1.3 follow with unchanged driving notes; still not a wide release",
+        "url": "https://www.notateslaapp.com/software-updates/version/2026.44.25.8/release-notes",
+        "decision": "file",
+        "reason": "new v15 point releases in window; notes unchanged or cosmetic; wide release still unconfirmed"
+      },
+      {
+        "title": "HW3 Holiday Update goes wide on FSD v14.3 Lite; Tesla still has no HW3 v15 build",
+        "url": "https://www.teslaoracle.com/2026/12/15/tesla-holiday-update-2026-44-25-goes-wide-release-for-legacy-hw3-and-non-fsd-hw4-cars-globally/",
+        "decision": "file",
+        "reason": "HW3 Holiday Update went wide this week while FSD stayed on Lite; HW3 ceiling unchanged"
+      },
+      {
+        "title": "Tesla safety-report counter passes 19 billion supervised FSD miles",
+        "url": "https://www.tesla.com/fsd/safety",
+        "decision": "file",
+        "reason": "Tesla official counter is past 19 billion; new cumulative milestone versus last week's 18 billion live-counter context"
+      },
+      {
+        "title": "Tesla Full Self-Driving v15 with Reality View begins wide U.S. rollout",
+        "url": "https://www.teslarati.com/tesla-full-self-driving-v15-reality-view-begins-wide-u-s-rollout/",
+        "decision": "skip",
+        "reason": "9 December v15.0.3 story; outside date window and last week already filed v15.0.3 as a limited New Model Y wave"
+      },
+      {
+        "title": "Tesla Announces 2026 Holiday Update: FSD V15, Grok on Intel, Car Decals & More",
+        "url": "https://www.notateslaapp.com/news/5156/tesla-announces-2026-holiday-update-fsd-v15-grok-on-intel-car-decals-more",
+        "decision": "skip",
+        "reason": "8 December announcement; last week already filed that Holiday Update listed v15 but had not reached owners"
+      },
+      {
+        "title": "Holiday Update has not shipped v15 to owners; v15.1 is an employee build",
+        "url": "https://www.notateslaapp.com/news/5166/tesla-starts-rolling-out-fsd-v151-to-employees-adds-support-for-other-models",
+        "decision": "skip",
+        "reason": "seenUrl / last-week recap; this week is the owner follow-on, filed separately"
+      },
+      {
+        "title": "Tesla Engineer Hints FSD V15 for Model S/X Coming Before Christmas",
+        "url": "https://www.notateslaapp.com/news/5221/tesla-engineer-hints-fsd-v15-for-model-sx-coming-before-christmas",
+        "decision": "skip",
+        "reason": "UI engineer hint only; S/X v15 not shipped; vague timeline"
+      },
+      {
+        "title": "Tesla FSD v15.1.2 Reaches More Cars as a Driver Spots 90 mph",
+        "url": "https://teslanorth.com/2026/12/17/tesla-fsd-15-1-2-rollout-mad-max-90-mph/",
+        "decision": "skip",
+        "reason": "90 mph Mad Max claim is one owner screenshot; Tesla notes do not confirm; rollout facts folded into the v15.1.2/v15.1.3 filing"
+      },
+      {
+        "title": "FSD (Supervised) South America 2026.46.3.2",
+        "url": "https://teslanorth.com/tesla-fsd-release-history/",
+        "decision": "skip",
+        "reason": "country enablement in Chile, Colombia, Uruguay, and Argentina belongs to fsd, not fsdv15"
+      },
+      {
+        "title": "EU committee meeting 15 December Europe-wide FSD decision",
+        "url": "https://teslanorth.com/tesla-fsd-release-history/",
+        "decision": "skip",
+        "reason": "country approval / homologation belongs to fsd"
+      },
+      {
+        "title": "FSD Journey UK snapshot still near 17.8 billion miles",
+        "url": "https://fsdjourney.uk/fsd-stats/",
+        "decision": "skip",
+        "reason": "third-party counter lagged Tesla's official safety report at 19.13 billion; not used as the milestone source"
+      },
+      {
+        "title": "Software 2026.44.3.2 rolling out with v14.3 Lite",
+        "url": "https://talktesla.org/news/software-2026-44-3-2-preconditioning-presence-detection/",
+        "decision": "skip",
+        "reason": "2 December HW3 Lite build; outside window; last week already recorded HW3 on Lite"
+      }
+    ],
+    "metricCandidates": [
+      {
+        "series": "fsdSupervisedMiles",
+        "count": 19129969343,
+        "decision": "reject",
+        "reason": "config metrics list is empty; cumulative miles filed as a keyChange, not metricUpdate"
+      },
+      {
+        "series": "fsdV15TrackerInstalls",
+        "count": 1350,
+        "decision": "reject",
+        "reason": "Not a Tesla App tracker sample for 2026.44.25.7, not an official fleet-wide v15 install count"
+      }
+    ]
+  }
+}

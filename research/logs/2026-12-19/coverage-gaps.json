@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-19",
+  "status": "ok",
+  "candidates": 10,
+  "covered": 8,
+  "ignored": 0,
+  "gapCount": 2,
+  "gaps": [
+    {
+      "title": "California DMV is reviewing Tesla's driverless testing permit application",
+      "url": "https://electrek.co/2026/12/16/tesla-california-driverless-testing-permit",
+      "date": "2026-12-16",
+      "likelyCategory": "cybercab",
+      "whyItMightMatter": "Application is under review, not granted; Bay Area service still uses a safety driver and would still need deployment and CPUC permits",
+      "match": "gap"
+    },
+    {
+      "title": "House sends Connected Vehicle Security Act China-built car ban to Trump",
+      "url": "https://teslanorth.com/2026/12/17/congress-china-built-car-ban-tesla",
+      "date": "2026-12-17",
+      "likelyCategory": "productionDelivery",
+      "whyItMightMatter": "If enacted, vehicle restrictions start Jan 1 2027; U.S.-built Teslas stay on lots, but Shanghai-built cars remain the exposure",
+      "match": "gap"
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-12-12",
+  "lastUpdated": "2026-12-19",
   "urls": {
     "https://electrek.co/2026/07/06/tesla-cybercab-production-before-autonomy": {
       "originalUrl": "https://electrek.co/2026/07/06/tesla-cybercab-production-before-autonomy/",
@@ -1671,7 +1671,7 @@
     "https://altindex.com/ticker/tsla/job-posts": {
       "originalUrl": "https://altindex.com/ticker/tsla/job-posts",
       "firstSeen": "2026-09-16",
-      "lastSeen": "2026-12-12",
+      "lastSeen": "2026-12-19",
       "category": "Job Postings",
       "title": "Tesla LinkedIn US job index jumps to 7,000+ in mid-September \u2014 bulk driven by service/sales, not AI/robotics"
     },
@@ -3585,23 +3585,170 @@
       "lastSeen": "2026-12-12",
       "category": "Terafab In-House Chip Manufacturing",
       "title": "Grimes County is already short on ambulances and fire radios as Terafab clears land"
+    },
+    "https://www.kxan.com/news/local/cybercab-service-paused-in-round-rock-pflugerville-after-crash": {
+      "originalUrl": "https://www.kxan.com/news/local/cybercab-service-paused-in-round-rock-pflugerville-after-crash/",
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "category": "Cybercab Production",
+      "title": "Round Rock and Pflugerville robotaxi rides blocked after unoccupied Cybercab crash"
+    },
+    "https://teslanorth.com/2026/12/18/tesla-cybercabs-waymo-texas-driverless-registry": {
+      "originalUrl": "https://teslanorth.com/2026/12/18/tesla-cybercabs-waymo-texas-driverless-registry/",
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "category": "Cybercab Production",
+      "title": "Texas roster hits 2,446 after 151 more Cybercab authorizations"
+    },
+    "https://eletric-vehicles.com/tesla/tesla-cybercab-contract-dated-dec-15-puts-buyers-total-at-32300": {
+      "originalUrl": "https://eletric-vehicles.com/tesla/tesla-cybercab-contract-dated-dec-15-puts-buyers-total-at-32300/",
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "category": "Cybercab Production",
+      "title": "December 15 Cybercab contract date passed with no confirmed personal handover"
+    },
+    "https://electrek.co/2026/12/16/tesla-california-driverless-testing-permit": {
+      "originalUrl": "https://electrek.co/2026/12/16/tesla-california-driverless-testing-permit",
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "category": "Cybercab Production",
+      "title": "California DMV is reviewing Tesla's driverless testing permit, not granting it"
+    },
+    "https://www.rdw.nl/en/news/2026/rdw-explanation-of-european-type-approval-for-tesla-assisted-driving": {
+      "originalUrl": "https://www.rdw.nl/en/news/2026/rdw-explanation-of-european-type-approval-for-tesla-assisted-driving",
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "category": "FSD Country Approvals",
+      "title": "EU Committee Voted Yes; EU-Wide TAD Approval Is Still Not in Force"
+    },
+    "https://www.bmv.de/SharedDocs/DE/Pressemitteilungen/2026/118-bilger-wichtiger-schritt-fuer-die-mobilitaet-der-zukunft-in-europa.html": {
+      "originalUrl": "https://www.bmv.de/SharedDocs/DE/Pressemitteilungen/2026/118-bilger-wichtiger-schritt-fuer-die-mobilitaet-der-zukunft-in-europa.html",
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "category": "FSD Country Approvals",
+      "title": "Germany Voted Yes, and Said the Commission Act Still Has to Follow"
+    },
+    "https://www.transportstyrelsen.se/sv/om-oss/pressrum/nyhetsarkiv/2026/forarstod-pa-vag-mot-ett-eu-typgodkannande": {
+      "originalUrl": "https://www.transportstyrelsen.se/sv/om-oss/pressrum/nyhetsarkiv/2026/forarstod-pa-vag-mot-ett-eu-typgodkannande/",
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "category": "FSD Country Approvals",
+      "title": "Sweden Says the EU Vote Covers New Cars; Existing Teslas Still Wait"
+    },
+    "https://www.koreajoongangdaily.com/business/korea-delays-fsd-review-for-chinesemade-teslas/13027648": {
+      "originalUrl": "https://www.koreajoongangdaily.com/business/korea-delays-fsd-review-for-chinesemade-teslas/13027648",
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "category": "FSD Country Approvals",
+      "title": "Korea Still Will Not Test China-Built Teslas; Ministry Says Key Files Are Missing"
+    },
+    "https://evxl.co/2026/12/16/tesla-fsd-autopilot-engaged-de-leon-springs-crash-12-year-old-nhtsa": {
+      "originalUrl": "https://evxl.co/2026/12/16/tesla-fsd-autopilot-engaged-de-leon-springs-crash-12-year-old-nhtsa/",
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "category": "FSD Country Approvals",
+      "title": "Florida Fatal Crash Filing Shows Driver Assist On; Tesla Hid Which System"
+    },
+    "https://cryptobriefing.com/tesla-optimus-output-2500-units-per-week": {
+      "originalUrl": "https://cryptobriefing.com/tesla-optimus-output-2500-units-per-week/",
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "category": "Optimus Production",
+      "title": "Unconfirmed Kalshi claim of 1,000 Optimus a week and a 2,500-unit December sprint"
+    },
+    "https://eletric-vehicles.com/tesla/tesla-workers-seen-in-camera-rigs-gather-optimus-data-at-torrance-site": {
+      "originalUrl": "https://eletric-vehicles.com/tesla/tesla-workers-seen-in-camera-rigs-gather-optimus-data-at-torrance-site/",
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "category": "Optimus Production",
+      "title": "Tesla staff in sensor suits collect Optimus training data; no robot in the Torrance clip"
+    },
+    "https://teslanorth.com/2026/12/15/elon-musk-optimus-cleaning-cybercabs": {
+      "originalUrl": "https://teslanorth.com/2026/12/15/elon-musk-optimus-cleaning-cybercabs/",
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "category": "Optimus Production",
+      "title": "Musk emoji-backs Optimus cleaning Cybercabs by end of 2027"
+    },
+    "https://www.notateslaapp.com/news/5197/tesla-rolls-out-fsd-v1511-to-model-3y-cybertruck-needs-more-time-for-wide-release": {
+      "originalUrl": "https://www.notateslaapp.com/news/5197/tesla-rolls-out-fsd-v1511-to-model-3y-cybertruck-needs-more-time-for-wide-release",
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "category": "FSD v15 Software",
+      "title": "Holiday Update ships FSD v15.1.1 to owners; Model 3 and Cybertruck join Model Y"
+    },
+    "https://www.notateslaapp.com/software-updates/version/2026.44.25.8/release-notes": {
+      "originalUrl": "https://www.notateslaapp.com/software-updates/version/2026.44.25.8/release-notes",
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "category": "FSD v15 Software",
+      "title": "FSD v15.1.2 and v15.1.3 follow with unchanged driving notes; still not a wide release"
+    },
+    "https://www.teslaoracle.com/2026/12/15/tesla-holiday-update-2026-44-25-goes-wide-release-for-legacy-hw3-and-non-fsd-hw4-cars-globally": {
+      "originalUrl": "https://www.teslaoracle.com/2026/12/15/tesla-holiday-update-2026-44-25-goes-wide-release-for-legacy-hw3-and-non-fsd-hw4-cars-globally/",
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "category": "FSD v15 Software",
+      "title": "HW3 Holiday Update goes wide on FSD v14.3 Lite; Tesla still has no HW3 v15 build"
+    },
+    "https://www.tesla.com/fsd/safety": {
+      "originalUrl": "https://www.tesla.com/fsd/safety",
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "category": "FSD v15 Software",
+      "title": "Tesla safety-report counter passes 19 billion supervised FSD miles"
+    },
+    "https://unhidea.com/en/articles/morgan-stanley-eu-member-states-support-pan-european-fsd-058c439d": {
+      "originalUrl": "https://unhidea.com/en/articles/morgan-stanley-eu-member-states-support-pan-european-fsd-058c439d",
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "category": "Vehicle Production & Delivery",
+      "title": "Morgan Stanley lifts Q4 delivery forecast to 485,000, still short of a record year"
+    },
+    "https://teslanorth.com/2026/12/16/tesla-semi-bloomington-megacharger-expansion": {
+      "originalUrl": "https://teslanorth.com/2026/12/16/tesla-semi-bloomington-megacharger-expansion/",
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "category": "Vehicle Production & Delivery",
+      "title": "Tesla triples Bloomington Semi Megacharger to 18 stalls, still with no truck output figure"
+    },
+    "https://teslanorth.com/2026/12/17/congress-china-built-car-ban-tesla": {
+      "originalUrl": "https://teslanorth.com/2026/12/17/congress-china-built-car-ban-tesla",
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "category": "Vehicle Production & Delivery",
+      "title": "House sends China-built car ban to Trump; U.S.-built Teslas stay on lots"
+    },
+    "https://gov.texas.gov/news/post/governor-abbott-announces-texas-semiconductor-innovation-fund-grant-to-tesla": {
+      "originalUrl": "https://gov.texas.gov/news/post/governor-abbott-announces-texas-semiconductor-innovation-fund-grant-to-tesla",
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "category": "Terafab In-House Chip Manufacturing",
+      "title": "Texas puts Tesla's Austin research fab at $8 billion and awards a $40 million grant"
+    },
+    "https://www.kbtx.com/2026/12/17/new-satellite-images-reveal-terafab-development-amid-new-gibbons-creek-transmission-station-plans": {
+      "originalUrl": "https://www.kbtx.com/2026/12/17/new-satellite-images-reveal-terafab-development-amid-new-gibbons-creek-transmission-station-plans/",
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "category": "Terafab In-House Chip Manufacturing",
+      "title": "Satellite images show Terafab land clearing and a concrete structure, still no fab shell"
     }
   },
   "stats": {
-    "totalUrls": 512,
+    "totalUrls": 533,
     "categoryCounts": {
       "Research": 9,
-      "Optimus Production": 39,
-      "Cybercab Production": 95,
-      "FSD v15 Software": 55,
-      "Vehicle Production & Delivery": 90,
+      "Optimus Production": 42,
+      "Cybercab Production": 99,
+      "FSD v15 Software": 59,
+      "Vehicle Production & Delivery": 93,
       "unknown": 52,
-      "FSD Country Approvals": 58,
+      "FSD Country Approvals": 63,
       "4680 Battery Cell Production": 14,
       "Terafab Manufacturing": 4,
       "AI Chip Production": 25,
       "Job Postings": 32,
-      "Terafab In-House Chip Manufacturing": 39
+      "Terafab In-House Chip Manufacturing": 41
     }
   }
 }
