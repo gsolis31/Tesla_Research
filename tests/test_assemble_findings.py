@@ -95,7 +95,12 @@ def test_positive_status_with_negative_reality_is_flagged_not_flipped():
             title="Optimus demo looks production-ready",
             category="Optimus Production",
             status="positive",
-            sentiment={"headline": "positive", "reality": "negative", "confidence": "medium"},
+            sentiment={
+                "headline": "positive",
+                "reality": "negative",
+                "confidence": "medium",
+                "rationale": "The demo is not a production line.",
+            },
             source="https://example.com/optimus",
         )],
     }]
@@ -107,6 +112,33 @@ def test_positive_status_with_negative_reality_is_flagged_not_flipped():
         "issue": "status=positive but reality=negative",
     }]
     assert findings["metadata"]["validationSummary"]["sentimentCorrected"] == 0
+
+
+def test_neutral_status_with_negative_reality_is_flagged_not_flipped():
+    raw = [{
+        "categoryKey": "fsd",
+        "keyChanges": [_kc(
+            title="EU draft is filed and not approved",
+            category="FSD Country Approvals",
+            status="neutral",
+            sentiment={"headline": "positive", "reality": "negative", "confidence": "high"},
+            source="https://example.com/eu-draft",
+        )],
+    }]
+    findings, review = _assemble(raw)
+    assert findings["findings"]["keyChanges"][0]["status"] == "neutral"
+    assert review["mustFix"] == [
+        {
+            "title": "EU draft is filed and not approved",
+            "category": "FSD Country Approvals",
+            "issue": "status=neutral but reality=negative",
+        },
+        {
+            "title": "EU draft is filed and not approved",
+            "category": "FSD Country Approvals",
+            "issue": "headline and reality differ and rationale is empty",
+        },
+    ]
 
 
 def test_long_title_is_flagged_not_truncated():

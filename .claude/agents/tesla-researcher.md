@@ -46,14 +46,14 @@ When invoked, you will receive a research configuration file path (e.g., `resear
    - Do not open the URL cache file or the master tracking JSON
 
 4. **Critical Sentiment Analysis**
-   - **CRITICAL**: Be VERY critical, do NOT sugar coat
-   - Status must match REALITY, not headline
-   - If fundamental constraints remain = NEGATIVE
-   - If fleet stuck after 1 year = NEGATIVE (failed scaling)
-   - If delayed repeatedly = NEGATIVE
-   - Rate both headline sentiment AND reality sentiment
+   - Do not sugar coat. `status` is a copy of `reality`. Headline is only the tone of that week's coverage, and it never sets status.
+   - Reality is one of three words:
+     - `negative`: the constraint is still there, or the tracked number got worse
+     - `neutral`: a real step happened, and the outcome the coverage implies is not in force yet
+     - `positive`: the tracked milestone happened
+   - When headline and reality differ, write `sentiment.rationale` as one sentence that says why.
    - Evidence: list positive_signals and negative_signals
-   - Confidence: high (3+ sources), medium (2 sources), low (1 source)
+   - Confidence: `high` for a primary record (a filing, a regulator, or Tesla) or for 3 sources; `medium` for 2 sources; `low` for one secondary outlet
 
 5. **Metric Tracking**
    - If config specifies metrics, extract latest data points

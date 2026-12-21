@@ -9,7 +9,12 @@
         "date": "2026-09-04",
         "category": "Cybercab Production",
         "status": "neutral",
-        "sentiment": { "headline": "positive", "reality": "neutral", "confidence": "high" },
+        "sentiment": {
+          "headline": "positive",
+          "reality": "neutral",
+          "confidence": "high",
+          "rationale": "Paid rides started, and the dispatch pool is still unpublished."
+        },
         "evidence": {
           "positive_signals": ["Paid public Cybercab rides started in Austin on Sep 4"],
           "negative_signals": ["Dispatch pool unpublished"]

@@ -57,8 +57,8 @@
               "sentiment": {
                 "type": "object",
                 "properties": {
-                  "headline": { "type": "string" },
-                  "reality": { "type": "string" },
+                  "headline": { "type": "string", "enum": ["positive", "negative", "neutral"] },
+                  "reality": { "type": "string", "enum": ["positive", "negative", "neutral"] },
                   "confidence": { "type": "string", "enum": ["high", "medium", "low"] },
                   "rationale": { "type": "string" }
                 }

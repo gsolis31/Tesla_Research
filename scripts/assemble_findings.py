@@ -16,7 +16,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
-from lint_findings import TITLE_MAX, _lint_city_fleet_point  # noqa: E402
+from lint_findings import TITLE_MAX, _lint_city_fleet_point, load_prior_realities  # noqa: E402
 from merge_findings import looks_like_registration  # noqa: E402
 from paths import (  # noqa: E402
     RAW_DIR,
@@ -75,6 +75,7 @@ def assemble_payload(
     cache_urls: dict | None = None,
     last_week: list | None = None,
     gaps: list | None = None,
+    prior_realities: dict | None = None,
 ) -> tuple[dict, dict]:
     """Return (findings document, curator review). Does not write files."""
     error_titles = _lint_error_titles(lint_report)
@@ -88,6 +89,7 @@ def assemble_payload(
     dropped_dupes = []
     cache_hits = []
     must_fix = []
+    reality_changes = []
     metric_drops = []
     kept = []
     seen_this_week = set()
@@ -118,18 +120,40 @@ def assemble_payload(
             canonical = canonical_seen_url(source)
             cached = cache.get(canonical) if canonical else None
             if cached is not None:
-                cache_hits.append({
+                hit = {
                     "title": title,
                     "category": category,
                     "source": source,
                     "cachedTitle": cached.get("title") or "",
-                })
+                }
+                prior_on_hit = (prior_realities or {}).get((canonical, category))
+                if prior_on_hit:
+                    hit["priorReality"] = prior_on_hit
+                cache_hits.append(hit)
             sentiment = kc.get("sentiment") or {}
-            if kc.get("status") == "positive" and sentiment.get("reality") == "negative":
+            status = kc.get("status")
+            reality = (sentiment.get("reality") or "").strip()
+            headline = (sentiment.get("headline") or "").strip()
+            if status and reality and status != reality:
                 must_fix.append({
                     "title": title,
                     "category": category,
-                    "issue": "status=positive but reality=negative",
+                    "issue": f"status={status} but reality={reality}",
+                })
+            if headline and reality and headline != reality and not (sentiment.get("rationale") or "").strip():
+                must_fix.append({
+                    "title": title,
+                    "category": category,
+                    "issue": "headline and reality differ and rationale is empty",
+                })
+            prior = (prior_realities or {}).get((canonical, category))
+            if prior and reality and prior != reality:
+                reality_changes.append({
+                    "title": title,
+                    "category": category,
+                    "source": source,
+                    "priorReality": prior,
+                    "reality": reality,
                 })
             if len(title) > TITLE_MAX:
                 must_fix.append({
@@ -253,6 +277,7 @@ def assemble_payload(
     }
     review = {
         "mustFix": must_fix,
+        "realityChanges": reality_changes,
         "cacheHits": cache_hits,
         "droppedLintErrors": dropped_lint,
         "droppedDuplicates": dropped_dupes,
@@ -305,6 +330,7 @@ def write_draft(date: str, week_of: str, *, date_from: str | None = None, date_t
         cache_urls=load_cache().get("urls", {}),
         last_week=last_week,
         gaps=gaps,
+        prior_realities=load_prior_realities(),
     )
     output = curated_findings_path(date)
     output.write_text(json.dumps(findings, indent=2) + "\n")

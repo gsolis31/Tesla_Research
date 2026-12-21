@@ -65,7 +65,7 @@ class TestSep6RegistrationAsFleet:
 class TestAug22NevadaPositive:
     def test_status_ahead_of_reality_is_warning(self):
         result = _lint_raw("raw/aug22_nevada_positive.json")
-        assert "STATUS_AHEAD_OF_REALITY" in _codes(result, "warning")
+        assert "STATUS_REALITY_MISMATCH" in _codes(result, "warning")
         assert "MORE_NEGATIVE_THAN_STATUS" in _codes(result, "warning")
         assert result.errors == []
         assert result.status == "ok"
@@ -167,6 +167,32 @@ class TestCurated:
         result = lint_curated_file(data, path="registration_in_fleet.json")
         assert "REGISTRATION_AS_FLEET" in _codes(result, "error")
         assert result.status == "lint_error"
+
+    def test_status_must_copy_reality_once_curated(self):
+        data = _load("curated/good_minimal.json")
+        kc = data["findings"]["keyChanges"][0]
+        kc["status"] = "positive"
+        result = lint_curated_file(data, path="status_mismatch.json")
+        assert "STATUS_REALITY_MISMATCH" in _codes(result, "error")
+        assert result.status == "lint_error"
+
+    def test_missing_rationale_is_error_once_curated(self):
+        data = _load("curated/good_minimal.json")
+        data["findings"]["keyChanges"][0]["sentiment"].pop("rationale")
+        result = lint_curated_file(data, path="missing_rationale.json")
+        assert "MISSING_RATIONALE" in _codes(result, "error")
+
+    def test_reality_label_change_is_warning(self):
+        data = _load("curated/good_minimal.json")
+        source = data["findings"]["keyChanges"][0]["source"]
+        result = lint_curated_file(
+            data,
+            path="reality_changed.json",
+            prior_realities={("https://teslarati.com/tesla-opens-cybercab-rides-to-the-public-with-no-steering-wheel-or-pedals", "Cybercab Production"): "negative"},
+        )
+        assert "REALITY_LABEL_CHANGED" in _codes(result, "warning")
+        assert result.errors == []
+        assert source
 
     def test_title_too_long_is_error_once_curated(self):
         raw = _load("raw/title_too_long.json")

@@ -13,8 +13,8 @@ const ServiceTypeEnum = z.enum(['unsupervised', 'mixed', 'safety-monitor-only'])
 
 // Weekly Summary schemas
 const SentimentSchema = z.object({
-  headline: z.string(),
-  reality: z.string(),
+  headline: StatusEnum,
+  reality: StatusEnum,
   confidence: ConfidenceEnum,
   rationale: z.string().optional(),
 })

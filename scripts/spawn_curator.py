@@ -138,6 +138,7 @@ def main():
     print(f"  Draft keyChanges: {review['keyChangeCount']}")
     print(f"  cacheHits: {len(review['cacheHits'])} (not the full URL cache)")
     print(f"  mustFix: {len(review['mustFix'])}")
+    print(f"  realityChanges: {len(review.get('realityChanges') or [])}")
     print(f"  metricDrops: {len(review['metricDrops'])}")
     lint_path = lint_raw_path(date)
     print(f"  lintReport: {lint_path} ({'exists' if lint_path.exists() else 'missing — run lint_findings.py --raw'})")

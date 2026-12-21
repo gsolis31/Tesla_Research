@@ -313,12 +313,22 @@ def lint_key_change(
     if not isinstance(neg, list):
         neg = []
 
-    if status == "positive" and reality == "negative":
-        add("error" if curated else "warning", "STATUS_REALITY_MISMATCH",
-            "status=positive but reality=negative")
-    elif status == "positive" and reality == "neutral":
-        add("warning", "STATUS_AHEAD_OF_REALITY",
-            "status=positive but reality=neutral")
+    headline = (sentiment.get("headline") or "").strip()
+    reality_word = (reality or "").strip() if isinstance(reality, str) else ""
+    rationale = (sentiment.get("rationale") or "").strip()
+    words = {"positive", "negative", "neutral"}
+    if status in words and reality_word in words and status != reality_word:
+        add(
+            "error" if curated else "warning",
+            "STATUS_REALITY_MISMATCH",
+            f"status={status} but reality={reality_word}; status must copy reality",
+        )
+    if headline in words and reality_word in words and headline != reality_word and not rationale:
+        add(
+            "error" if curated else "warning",
+            "MISSING_RATIONALE",
+            "headline and reality differ and rationale is empty",
+        )
 
     if status == "positive" and len(neg) > len(pos):
         add("warning", "MORE_NEGATIVE_THAN_STATUS",
@@ -470,12 +480,33 @@ def _resolve_curated_category_key(kc: dict) -> Optional[str]:
     return None
 
 
+def load_prior_realities(tracking_path: Optional[Path] = None) -> dict[tuple[str, str], str]:
+    """Newest reality word for each (canonical source URL, category) already on file."""
+    path = tracking_path or TRACKING_DATA
+    if not path.exists():
+        return {}
+    try:
+        data = json.loads(path.read_text())
+    except (OSError, json.JSONDecodeError):
+        return {}
+    index: dict[tuple[str, str], str] = {}
+    for week in data.get("weeklySummaries") or []:
+        for kc in week.get("keyChanges") or []:
+            url = canonical_seen_url(kc.get("source") or "")
+            category = (kc.get("category") or "").strip()
+            reality = ((kc.get("sentiment") or {}).get("reality") or "").strip()
+            if url and category and reality and (url, category) not in index:
+                index[(url, category)] = reality
+    return index
+
+
 def lint_curated_file(
     data: dict,
     *,
     path: str = "",
     date_from: Optional[str] = None,
     date_to: Optional[str] = None,
+    prior_realities: Optional[dict[tuple[str, str], str]] = None,
 ) -> FileLintResult:
     result = FileLintResult(path=path, category="curated")
     findings = data.get("findings") or {}
@@ -511,6 +542,19 @@ def lint_curated_file(
                 curated=True,
             )
         )
+        if prior_realities:
+            url = canonical_seen_url(kc.get("source") or "")
+            category = (kc.get("category") or "").strip()
+            prior = prior_realities.get((url, category))
+            reality = ((kc.get("sentiment") or {}).get("reality") or "").strip()
+            if prior and reality and prior != reality:
+                add(
+                    "warning",
+                    "REALITY_LABEL_CHANGED",
+                    f"reality is {reality}; last filing of this URL in {category} was {prior}",
+                    title=(kc.get("title") or "").strip() or None,
+                    category=category,
+                )
 
     metrics = findings.get("metrics") or {}
     for series in ("cybercab", "robotaxiFleet"):
@@ -1120,6 +1164,7 @@ def main() -> int:
         path=str(curated_path),
         date_from=args.date_from,
         date_to=args.date_to or data.get("date") or date,
+        prior_realities=load_prior_realities(),
     )
     _print_summary([result], "curated")
     if args.write_logs:
