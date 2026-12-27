@@ -1,0 +1,180 @@
+{
+  "date": "2026-12-27",
+  "weekOf": "2026-12-21",
+  "stage": "curated",
+  "agents": {
+    "cybercab": {
+      "status": "ok",
+      "filed": 3,
+      "queries": 6,
+      "fetched": 29,
+      "considered": 10,
+      "skipped": 7,
+      "lintErrors": 0,
+      "lintWarnings": 1,
+      "skipReason": null,
+      "errorCodes": []
+    },
+    "fsd": {
+      "status": "ok",
+      "filed": 2,
+      "queries": 6,
+      "fetched": 22,
+      "considered": 9,
+      "skipped": 7,
+      "lintErrors": 0,
+      "lintWarnings": 3,
+      "skipReason": null,
+      "errorCodes": []
+    },
+    "optimus": {
+      "status": "ok",
+      "filed": 2,
+      "queries": 6,
+      "fetched": 24,
+      "considered": 7,
+      "skipped": 5,
+      "lintErrors": 0,
+      "lintWarnings": 0,
+      "skipReason": null,
+      "errorCodes": []
+    },
+    "fsdv15": {
+      "status": "ok",
+      "filed": 3,
+      "queries": 6,
+      "fetched": 25,
+      "considered": 7,
+      "skipped": 4,
+      "lintErrors": 0,
+      "lintWarnings": 0,
+      "skipReason": null,
+      "errorCodes": []
+    },
+    "productionDelivery": {
+      "status": "ok",
+      "filed": 2,
+      "queries": 6,
+      "fetched": 23,
+      "considered": 7,
+      "skipped": 5,
+      "lintErrors": 0,
+      "lintWarnings": 2,
+      "skipReason": null,
+      "errorCodes": []
+    },
+    "aiChip": {
+      "status": "empty",
+      "filed": 0,
+      "queries": 6,
+      "fetched": 27,
+      "considered": 9,
+      "skipped": 9,
+      "lintErrors": 0,
+      "lintWarnings": 0,
+      "skipReason": "No AI5 or AI6 tape-out, yield, sample, or shipment in the date window. Cars stay on AI4. Closest in-window items were a Samsung strategy recap with no new Tesla chip milestone, Terafab grant stories owned by terafab, and recaps of already-seen AI4.5 and Synopsys news.",
+      "errorCodes": []
+    },
+    "battery4680": {
+      "status": "empty",
+      "filed": 0,
+      "queries": 6,
+      "fetched": 19,
+      "considered": 6,
+      "skipped": 6,
+      "lintErrors": 0,
+      "lintWarnings": 0,
+      "skipReason": "No significant new 4680 output, yield, dry-electrode, or cell-line development confirmed in the date range",
+      "errorCodes": []
+    },
+    "terafab": {
+      "status": "empty",
+      "filed": 0,
+      "queries": 6,
+      "fetched": 23,
+      "considered": 6,
+      "skipped": 6,
+      "lintErrors": 0,
+      "lintWarnings": 1,
+      "skipReason": "No significant Terafab construction, permit, JETI, or grant development in the date range. In-window hits were recaps of the Dec 18 Austin research-fab grant or a TSMC/A&M story with only a hiring aside.",
+      "errorCodes": []
+    },
+    "jobPostings": {
+      "status": "ok",
+      "filed": 2,
+      "queries": 6,
+      "fetched": 26,
+      "considered": 10,
+      "skipped": 8,
+      "lintErrors": 0,
+      "lintWarnings": 1,
+      "skipReason": null,
+      "errorCodes": []
+    }
+  },
+  "lint": {
+    "rawErrors": 0,
+    "rawWarnings": 8,
+    "report": "/agent/repos/Tesla_Research/research/logs/2026-12-27/lint-raw.json",
+    "curatedErrors": 0,
+    "curatedWarnings": 3,
+    "curatedReport": "/agent/repos/Tesla_Research/research/logs/2026-12-27/lint-curated.json"
+  },
+  "coverage": {
+    "status": "ok",
+    "candidates": 11,
+    "covered": 4,
+    "ignored": 0,
+    "gapCount": 7,
+    "queries": 6,
+    "gaps": [
+      {
+        "title": "Switzerland approves Tesla Assisted Driving and rollout starts",
+        "url": "https://www.teslarati.com/tesla-assisted-driving-newest-approval-europe-switzerland/",
+        "likelyCategory": "fsd"
+      },
+      {
+        "title": "Tesla app 4.64.0 adds personal Cybercab support and a Banish-style drop-off flow",
+        "url": "https://www.teslarati.com/tesla-app-cybercab-banish-drop-off/",
+        "likelyCategory": "cybercab"
+      },
+      {
+        "title": "Tesla says Texas construction began on an Optimus factory, $8B chip fab, and $10.1B solar fab",
+        "url": "https://theevreport.com/tesla-texas-25000-jobs-25-billion-investment",
+        "likelyCategory": "terafab"
+      },
+      {
+        "title": "Fort Bend Crystal Sun solar factory moves from site prep to foundation caissons",
+        "url": "https://teslanorth.com/2026/12/24/tesla-crystal-sun-solar-factory-construction-december-2026/",
+        "likelyCategory": "unknown"
+      },
+      {
+        "title": "Tesla Semi 2026.44.25.9 adds fleet preconditioning; Indiana's first Megacharger opens",
+        "url": "https://teslanorth.com/2026/12/26/tesla-semi-scheduled-preconditioning-software-update/",
+        "likelyCategory": "productionDelivery"
+      },
+      {
+        "title": "Giga Berlin expects thousands more hires as it prepares Cybercab production; Model Y leads Europe in November",
+        "url": "https://www.theteslaspace.com/p/tesla-newsletter-154",
+        "likelyCategory": "jobPostings"
+      },
+      {
+        "title": "Tesla launches Powershare V2L in France, limited to late-2026 Model 3 and Model Y",
+        "url": "https://www.numerama.com/vroom/2406863-tesla-lance-powershare-v2l-en-france-pourquoi-votre-model-3-ou-model-y-ny-aura-pas-droit.html",
+        "likelyCategory": "productionDelivery"
+      }
+    ]
+  },
+  "curator": {
+    "accepted": 17,
+    "duplicatesRemoved": 0,
+    "sentimentCorrected": 0,
+    "weakClaimsRejected": 0,
+    "totalKeyChanges": 17,
+    "lintErrors": 0,
+    "lintWarnings": 3,
+    "errorCodes": [],
+    "skipReason": null,
+    "trends": 4
+  }
+}

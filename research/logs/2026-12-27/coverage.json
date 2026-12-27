@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-27",
+  "weekOf": "2026-12-21",
+  "dateFrom": "2026-12-19",
+  "dateTo": "2026-12-27",
+  "candidates": [
+    {
+      "title": "First personal Cybercab delivered itself to an Austin owner",
+      "url": "https://www.teslarati.com/tesla-cybercab-drives-itself-owners-house-completing-first-delivery-autonomously/",
+      "date": "2026-12-23",
+      "likelyCategory": "cybercab",
+      "whyItMightMatter": "First confirmed customer handover of a no-controls Cybercab, after last week's missed Dec 15 contract date"
+    },
+    {
+      "title": "Germany recognizes RDW type approval and starts Tesla Assisted Driving rollout",
+      "url": "https://www.teslarati.com/tesla-assisted-driving-gets-first-approval-following-eu-wide-green-light-germany/",
+      "date": "2026-12-22",
+      "likelyCategory": "fsd",
+      "whyItMightMatter": "First EU-country live TAD rollout after last week's vote; Commission act still expected mid-January"
+    },
+    {
+      "title": "Switzerland approves Tesla Assisted Driving and rollout starts",
+      "url": "https://www.teslarati.com/tesla-assisted-driving-newest-approval-europe-switzerland/",
+      "date": "2026-12-21",
+      "likelyCategory": "fsd",
+      "whyItMightMatter": "Non-EU national approval and live supervised TAD deployment at CHF 99/month"
+    },
+    {
+      "title": "FSD v15.2 ships Tap to Go and Grok Self-Driving controls to early access",
+      "url": "https://www.notateslaapp.com/news/5263/tesla-releases-fsd-v152-with-tap-to-drive-and-grok-fsd-controls",
+      "date": "2026-12-26",
+      "likelyCategory": "fsdv15",
+      "whyItMightMatter": "New FSD point release after last week's v15.1.x; still early-access, not a wide release"
+    },
+    {
+      "title": "Germany clears Tesla purchase of EMAG machine-tool assets for Optimus",
+      "url": "https://teslanorth.com/2026/12/23/tesla-emag-germany-optimus-acquisition-approved/",
+      "date": "2026-12-23",
+      "likelyCategory": "optimus",
+      "whyItMightMatter": "Cartel Office clearance for precision tooling and personnel tied to Optimus scale-up; close date and price undisclosed"
+    },
+    {
+      "title": "Tesla app 4.64.0 adds personal Cybercab support and a Banish-style drop-off flow",
+      "url": "https://www.teslarati.com/tesla-app-cybercab-banish-drop-off/",
+      "date": "2026-12-19",
+      "likelyCategory": "cybercab",
+      "whyItMightMatter": "Owner controls for personally owned Cybercabs appeared in the main app ahead of first deliveries"
+    },
+    {
+      "title": "Tesla says Texas construction began on an Optimus factory, $8B chip fab, and $10.1B solar fab",
+      "url": "https://theevreport.com/tesla-texas-25000-jobs-25-billion-investment",
+      "date": "2026-12-21",
+      "likelyCategory": "terafab",
+      "whyItMightMatter": "Company post confirms 2026 construction start on the Giga Texas semiconductor research fab and Optimus factory; Optimus site still has no dollar figure"
+    },
+    {
+      "title": "Fort Bend Crystal Sun solar factory moves from site prep to foundation caissons",
+      "url": "https://teslanorth.com/2026/12/24/tesla-crystal-sun-solar-factory-construction-december-2026/",
+      "date": "2026-12-24",
+      "likelyCategory": "unknown",
+      "whyItMightMatter": "Drone footage shows foundation work at Tesla's $10.1B Texas solar-cell plant; Musk aims for volume production within 12 months"
+    },
+    {
+      "title": "Tesla Semi 2026.44.25.9 adds fleet preconditioning; Indiana's first Megacharger opens",
+      "url": "https://teslanorth.com/2026/12/26/tesla-semi-scheduled-preconditioning-software-update/",
+      "date": "2026-12-26",
+      "likelyCategory": "productionDelivery",
+      "whyItMightMatter": "Fleet software and a new Semi charging site, still with no Semi production or delivery volume"
+    },
+    {
+      "title": "Giga Berlin expects thousands more hires as it prepares Cybercab production; Model Y leads Europe in November",
+      "url": "https://www.theteslaspace.com/p/tesla-newsletter-154",
+      "date": "2026-12-25",
+      "likelyCategory": "jobPostings",
+      "whyItMightMatter": "Plant manager cites a four-digit hiring increase for a 2029 Cybercab line; same week Model Y was Europe's best-selling car in November"
+    },
+    {
+      "title": "Tesla launches Powershare V2L in France, limited to late-2026 Model 3 and Model Y",
+      "url": "https://www.numerama.com/vroom/2406863-tesla-lance-powershare-v2l-en-france-pourquoi-votre-model-3-ou-model-y-ny-aura-pas-droit.html",
+      "date": "2026-12-23",
+      "likelyCategory": "productionDelivery",
+      "whyItMightMatter": "Europe V2L needs a hardware inverter, so most existing cars are excluded and V2H stays US-only"
+    }
+  ],
+  "searchLog": {
+    "queries": [
+      { "q": "Teslarati Tesla news December 19-27 2026", "tool": "web_search", "hits": 5 },
+      { "q": "TeslaNorth Tesla news December 2026", "tool": "web_search", "hits": 5 },
+      { "q": "Tesla Oracle Tesla news December 19 2026", "tool": "web_search", "hits": 5 },
+      { "q": "Tesla NHTSA NTSB Cybercab FSD Optimus December 2026", "tool": "web_search", "hits": 5 },
+      { "q": "Tesla ir.tesla.com tesla.com news December 19-27 2026", "tool": "web_search", "hits": 5 },
+      { "q": "Tesla December 19-27 2026 robotaxi FSD Optimus AI5 4680 Terafab deliveries", "tool": "web_search", "hits": 5 }
+    ],
+    "fetched": [
+      { "url": "https://www.teslarati.com/tesla-cybercab-drives-itself-owners-house-completing-first-delivery-autonomously/", "kept": true },
+      { "url": "https://www.teslarati.com/tesla-assisted-driving-gets-first-approval-following-eu-wide-green-light-germany/", "kept": true },
+      { "url": "https://www.teslarati.com/tesla-assisted-driving-newest-approval-europe-switzerland/", "kept": true },
+      { "url": "https://www.teslarati.com/tesla-app-cybercab-banish-drop-off/", "kept": true },
+      { "url": "https://teslanorth.com/2026/12/23/tesla-emag-germany-optimus-acquisition-approved/", "kept": true },
+      { "url": "https://teslanorth.com/2026/12/26/tesla-semi-scheduled-preconditioning-software-update/", "kept": true },
+      { "url": "https://teslanorth.com/2026/12/24/tesla-crystal-sun-solar-factory-construction-december-2026/", "kept": true },
+      { "url": "https://www.teslarati.com/text-messaging-tesla-grok-just-got-so-much-better/", "kept": false },
+      { "url": "https://www.teslaoracle.com/2026/12/19/2026-tesla-holiday-update-features-santa-mode-driving-visuals-rearview-camera-in-fsd-blind-spot-camera-for-legacy-model-s-x-more/", "kept": false },
+      { "url": "https://www.notateslaapp.com/news/5263/tesla-releases-fsd-v152-with-tap-to-drive-and-grok-fsd-controls", "kept": true },
+      { "url": "https://theevreport.com/tesla-texas-25000-jobs-25-billion-investment", "kept": true },
+      { "url": "https://www.theteslaspace.com/p/tesla-newsletter-154", "kept": true },
+      { "url": "https://www.elektroauto-news.net/news/assisted-driving-tesla-zulassung-deutschland", "kept": false },
+      { "url": "https://www.numerama.com/vroom/2406863-tesla-lance-powershare-v2l-en-france-pourquoi-votre-model-3-ou-model-y-ny-aura-pas-droit.html", "kept": true },
+      { "url": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/", "kept": false }
+    ]
+  }
+}

@@ -469,6 +469,32 @@ class TestMergeCategoryUpdates:
         assert any(p.startswith("Next milestone:") for p in cat["keyPoints"])
         assert cat["latestUpdate"] == "2026-07-17"
 
+    def test_concerns_replace_stale_keypoints(self, main_data):
+        main_data["categories"]["cybercab"]["keyPoints"] = [
+            "Personal Cybercab deliveries remain unconfirmed after the December 15 contract date",
+            "Next milestone: old milestone",
+        ]
+        findings = make_findings(
+            category_updates={
+                "cybercab": {
+                    "latestStatus": "First private Cybercab delivered in Austin",
+                    "concerns": [
+                        "Private Cybercab ownership is invite-only and geofenced",
+                        "Texas roster growth still does not equal cars in service",
+                    ],
+                    "nextMilestone": "Additional invited private deliveries before year-end",
+                }
+            }
+        )
+        out = merge_category_updates(main_data, findings)
+        kps = out["categories"]["cybercab"]["keyPoints"]
+        assert kps == [
+            "Private Cybercab ownership is invite-only and geofenced",
+            "Texas roster growth still does not equal cars in service",
+            "Next milestone: Additional invited private deliveries before year-end",
+        ]
+        assert "Personal Cybercab deliveries remain unconfirmed after the December 15 contract date" not in kps
+
     def test_next_milestone_replaces_stale_bullets(self, main_data):
         main_data["categories"]["cybercab"]["keyPoints"] = [
             "Paid rides opened in Austin",

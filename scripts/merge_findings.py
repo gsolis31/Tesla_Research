@@ -663,7 +663,9 @@ def merge_category_updates(main_data: dict, findings: dict) -> dict:
     and curator-schema fields (latestStatus, nextMilestone, concerns).
 
     nextMilestone replaces any prior "Next milestone:" bullet so stale weeks
-    do not accumulate. Timeline events come from newTimelineEvent when present
+    do not accumulate. A non-empty concerns list replaces the rest of
+    keyPoints so last week's bullets cannot contradict this week's Latest.
+    Timeline events come from newTimelineEvent when present
     and from this week's keyChanges, because later curator packages stopped
     emitting newTimelineEvent.
     """
@@ -697,6 +699,17 @@ def merge_category_updates(main_data: dict, findings: dict) -> dict:
         if supports_points:
             if 'keyPoints' not in category:
                 category['keyPoints'] = []
+
+            # This week's concerns are the current keyPoints. Leaving last
+            # week's bullets in place lets Latest and Key Points disagree.
+            concerns = updates.get('concerns')
+            if isinstance(concerns, list) and concerns:
+                category['keyPoints'] = [
+                    str(point).strip()
+                    for point in concerns
+                    if str(point).strip()
+                ]
+                print(f"✓ Replaced {resolved}.keyPoints from this week's concerns")
 
             # A new nextMilestone replaces older next-milestone bullets.
             if updates.get('nextMilestone'):

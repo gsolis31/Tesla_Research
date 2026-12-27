@@ -1,0 +1,223 @@
+{
+  "categoryKey": "fsd",
+  "date": "2026-12-27",
+  "filed": 2,
+  "skipReason": null,
+  "status": "ok",
+  "searchLog": {
+    "queries": [
+      {
+        "q": "Tesla FSD Assisted Driving EU Commission RDW approval December 2026",
+        "tool": "web_search",
+        "hits": 5
+      },
+      {
+        "q": "Tesla FSD country approval regulatory NHTSA NTSB December 2026",
+        "tool": "web_search",
+        "hits": 5
+      },
+      {
+        "q": "Tesla FSD Supervised Korea Switzerland Japan China approval December 2026",
+        "tool": "web_search",
+        "hits": 5
+      },
+      {
+        "q": "Tesla Assisted Driving Germany approved December 22 2026 BMV KBA Teslarati TeslaNorth",
+        "tool": "web_search",
+        "hits": 5
+      },
+      {
+        "q": "Switzerland FEDRO ASTRA Tesla Assisted Driving approved December 21 2026",
+        "tool": "web_search",
+        "hits": 5
+      },
+      {
+        "q": "Tesla FSD NHTSA NTSB crash probe OR Sweden existing cars OR Japan MLIT December 2026",
+        "tool": "web_search",
+        "hits": 5
+      }
+    ],
+    "fetched": [
+      {
+        "url": "https://www.rdw.nl/en/news/2026/rdw-explanation-of-european-type-approval-for-tesla-assisted-driving",
+        "kept": false,
+        "reason": "seenUrl; 15 December recap that EU-wide validity is not yet in force"
+      },
+      {
+        "url": "https://electrek.co/2026/12/15/tesla-assisted-driving-fsd-eu-approval-vote/",
+        "kept": false,
+        "reason": "15 December vote recap, outside date window"
+      },
+      {
+        "url": "https://ev.guru/en-us/magazine/tesla-fsd-eu-approval-assisted-driving-january-decision/",
+        "kept": false,
+        "reason": "18 December recap of the vote; Commission decision still January"
+      },
+      {
+        "url": "https://www.electrive.com/2026/12/15/tesla-assisted-driving-set-to-gain-eu-wide-approval/",
+        "kept": false,
+        "reason": "15 December vote recap, already covered last week"
+      },
+      {
+        "url": "https://ec.europa.eu/transparency/comitology-register/screen/documents/120276/1",
+        "kept": false,
+        "reason": "comitology page empty; 15 December positive opinion already filed"
+      },
+      {
+        "url": "https://www.electrive.com/2026/12/23/germany-approves-teslas-driver-assistance-system/",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo",
+        "kept": false,
+        "reason": "15 December EU vote recap"
+      },
+      {
+        "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008881599",
+        "kept": false,
+        "reason": "7 December Korea filing recap, before date window"
+      },
+      {
+        "url": "https://teslanewswire.com/articles/nhtsa-ea26-002-tesla-fsd-reduced-visibility-engineering-analysis-open-dec-2026",
+        "kept": false,
+        "reason": "13 December status note; no new NHTSA action in window"
+      },
+      {
+        "url": "https://dig.watch/updates/tesla-assisted-driving-switzerland-approval",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://www.koreaherald.com/article/10979804",
+        "kept": false,
+        "reason": "24 December forum recap; China-built exemption still under review, no decision"
+      },
+      {
+        "url": "https://www.bmv.de/SharedDocs/DE/Pressemitteilungen/2026/118-bilger-wichtiger-schritt-fuer-die-mobilitaet-der-zukunft-in-europa.html",
+        "kept": true,
+        "reason": "same URL as last week's vote story, but 22 December update is a new national approval"
+      },
+      {
+        "url": "https://www.teslarati.com/tesla-assisted-driving-gets-first-approval-following-eu-wide-green-light-germany/",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://teslanorth.com/2026/12/22/germany-tesla-assisted-driving-approval/",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://www.srf.ch/news/schweiz/assisted-driving-tesla-bringt-neuen-fahrassistenten-in-die-schweiz",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://www.swissinfo.ch/eng/various/tesla-receives-swiss-approval-for-driver-assistance-systems/92582040",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://www.nzz.ch/mobilitaet/tesla-bekommt-vor-weihnachten-gruenes-licht-fuers-teilautonome-fahren-in-deutschland-und-der-schweiz-ld.10100469",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://www.bluewin.ch/en/news/tesla-gets-the-green-light-for-driver-assistance-system-in-switzerland-li.3722199",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://www.rts.ch/info/suisse/2026/article/conduite-assistee-l-ofrou-homologue-le-systeme-de-tesla-29455871.html",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://dailyvolt.se/swedens-transport-agency-on-tesla-assisted-driving-the-eu-decision-covers-new-vehicles-only-agency-is-reviewing-how-cars-already-on-the-road-could-get-it/",
+        "kept": false,
+        "reason": "16 December recap of last week's Sweden existing-cars finding"
+      },
+      {
+        "url": "https://static.nhtsa.gov/odi/inv/2026/INOA-EA26002-10023.pdf",
+        "kept": false,
+        "reason": "EA26-002 opening resume dated 18 March 2026; no new action"
+      },
+      {
+        "url": "https://try.vin/recalls/investigations/pe25012",
+        "kept": false,
+        "reason": "PE25-012 still listed open on 26 December; no new NHTSA action"
+      }
+    ],
+    "considered": [
+      {
+        "title": "Switzerland Approved Tesla Assisted Driving; Swiss Owners Still Wait for the Software",
+        "url": "https://www.swissinfo.ch/eng/various/tesla-receives-swiss-approval-for-driver-assistance-systems/92582040",
+        "decision": "file",
+        "reason": "new country approval in date window; last week Switzerland still had only an application"
+      },
+      {
+        "title": "Germany Recognized Dutch TAD Approval; National Use Starts Before the EU-Wide Act",
+        "url": "https://teslanorth.com/2026/12/22/germany-tesla-assisted-driving-approval/",
+        "decision": "file",
+        "reason": "genuine new development after last week's TCMV yes vote; BMV national recognition on 22 December"
+      },
+      {
+        "title": "EU Committee Voted Yes; EU-Wide TAD Approval Is Still Not in Force",
+        "url": "https://www.rdw.nl/en/news/2026/rdw-explanation-of-european-type-approval-for-tesla-assisted-driving",
+        "decision": "skip",
+        "reason": "seenUrl / last-week recap; Commission decision still January"
+      },
+      {
+        "title": "Germany Voted Yes, and Said the Commission Act Still Has to Follow",
+        "url": "https://www.electrive.com/2026/12/15/tesla-assisted-driving-set-to-gain-eu-wide-approval/",
+        "decision": "skip",
+        "reason": "last-week vote recap; national recognition is filed separately"
+      },
+      {
+        "title": "What will it take to unlock FSD on Chinese-made Teslas in Korea?",
+        "url": "https://www.koreaherald.com/article/10979804",
+        "decision": "skip",
+        "reason": "no new ministry decision; exemption still under review, same constraint as last week"
+      },
+      {
+        "title": "Sweden Says the EU Vote Covers New Cars; Existing Teslas Still Wait",
+        "url": "https://dailyvolt.se/swedens-transport-agency-on-tesla-assisted-driving-the-eu-decision-covers-new-vehicles-only-agency-is-reviewing-how-cars-already-on-the-road-could-get-it/",
+        "decision": "skip",
+        "reason": "16 December recap of last week's Sweden finding; no new agency action in window"
+      },
+      {
+        "title": "NHTSA is still probing Tesla FSD in fog and glare",
+        "url": "https://teslanewswire.com/articles/nhtsa-ea26-002-tesla-fsd-reduced-visibility-engineering-analysis-open-dec-2026",
+        "decision": "skip",
+        "reason": "investigation still open; no new NHTSA or NTSB action dated 19-27 December"
+      },
+      {
+        "title": "Tesla FSD worldwide tracker notes on Japan, Taiwan, UK, Chile",
+        "url": "https://notanfsdtracker.com/",
+        "decision": "skip",
+        "reason": "tracker homepage, not a citable article; Japan 27 December standards change is not an FSD approval; Taiwan/UK/LatAm claims lacked a fetched primary article"
+      },
+      {
+        "title": "FSD v15 North America rollout and robotaxi city ops",
+        "url": "https://superchargeddaily.com/fsd.html",
+        "decision": "skip",
+        "reason": "ownership: software versions go to fsdv15; robotaxi ops go to cybercab"
+      }
+    ],
+    "metricCandidates": [
+      {
+        "series": "fsdApprovals",
+        "count": 6,
+        "decision": "reject",
+        "reason": "hotContext latestMetric totalCountries 6 / Denmark 2026-06-09 is stale versus later national recognitions; not re-filed"
+      },
+      {
+        "series": "fsdApprovals",
+        "count": 13,
+        "decision": "reject",
+        "reason": "tracker and Assistenz-Atlas say Germany is the 13th EU country, but RDW on 15 December counted the Netherlands plus ten other member states, and BBC listed 12 before Germany; no single official total this week"
+      }
+    ]
+  }
+}

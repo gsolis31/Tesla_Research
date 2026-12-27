@@ -1,0 +1,197 @@
+{
+  "categoryKey": "terafab",
+  "date": "2026-12-27",
+  "filed": 0,
+  "skipReason": "No significant Terafab construction, permit, JETI, or grant development in the date range. In-window hits were recaps of the Dec 18 Austin research-fab grant or a TSMC/A&M story with only a hiring aside.",
+  "status": "empty",
+  "searchLog": {
+    "queries": [
+      {
+        "q": "Tesla Terafab Grimes County December 2026",
+        "tool": "web_search",
+        "hits": 5
+      },
+      {
+        "q": "site:teslarati.com Terafab 2026",
+        "tool": "web_search",
+        "hits": 5
+      },
+      {
+        "q": "site:teslanorth.com Terafab December 2026",
+        "tool": "web_search",
+        "hits": 5
+      },
+      {
+        "q": "KBTX Terafab Grimes County December 19 2026 OR December 20 2026 OR December 21 2026 OR December 22 2026 OR December 23 2026 OR December 24 2026 OR December 25 2026 OR December 26 2026",
+        "tool": "web_search",
+        "hits": 5
+      },
+      {
+        "q": "Tesla Giga Texas research fab OR North Campus chip fab December 2026 grant permit",
+        "tool": "web_search",
+        "hits": 5
+      },
+      {
+        "q": "Tesla Terafab JETI OR Abbott OR groundwater OR permit Grimes County this week December 2026",
+        "tool": "web_search",
+        "hits": 5
+      }
+    ],
+    "fetched": [
+      {
+        "url": "https://www.kxxv.com/news/local-news/in-your-neighborhood/grimes-county/spacex-terafab-breaks-ground-in-grimes-county-as-construction-permits-advance-for-major-project",
+        "kept": false,
+        "reason": "seenUrl; Dec 4 permit-window story, outside date range"
+      },
+      {
+        "url": "https://teslanewswire.com/terafab-tracker",
+        "kept": false,
+        "reason": "tracker updated Dec 26 but latest dated milestone is Dec 10; no new construction, permit, or grant step in window"
+      },
+      {
+        "url": "https://www.kbtx.com/2026/12/17/new-satellite-images-reveal-terafab-development-amid-new-gibbons-creek-transmission-station-plans/",
+        "kept": false,
+        "reason": "seenUrl; last-week satellite/land-clearing story"
+      },
+      {
+        "url": "https://teslanorth.com/2026/12/03/tesla-2026-shareholder-meeting-transcript-what-elon-musk-said/",
+        "kept": false,
+        "reason": "Dec 3 shareholder recap, outside date range"
+      },
+      {
+        "url": "https://www.teslarati.com/elon-musk-lanuches-terafab-tesla-spacexai-chip-factory/",
+        "kept": false,
+        "reason": "March 2026 launch story, outside date range"
+      },
+      {
+        "url": "https://www.teslarati.com/space-finally-faced-the-people-living-next-to-its-next-terafab-mega-project/",
+        "kept": false,
+        "reason": "seenUrl; August 2026 site confirmation"
+      },
+      {
+        "url": "https://www.teslarati.com/elon-musk-shuts-down-talk-of-tsmc-taking-over-terafab/",
+        "kept": false,
+        "reason": "seenUrl; October 2026 TSMC comment"
+      },
+      {
+        "url": "https://www.teslarati.com/elon-musk-terafab-project-everything-you-need-to-know/",
+        "kept": false,
+        "reason": "March 2026 explainer, outside date range"
+      },
+      {
+        "url": "https://www.teslarati.com/tesla-terafab-ai-chip-factory/",
+        "kept": false,
+        "reason": "March 2026 launch preview, outside date range"
+      },
+      {
+        "url": "https://teslanorth.com/2026/12/02/tesla-intel-terafab-backup-chip-report/",
+        "kept": false,
+        "reason": "seenUrl; Dec 2 Intel backup report, outside date range"
+      },
+      {
+        "url": "https://teslanorth.com/2026/12/03/tesla-terafab-first-test-chip-june-2027/",
+        "kept": false,
+        "reason": "Dec 3 test-chip timeline, outside date range; test-chip/volume dates also lean aiChip"
+      },
+      {
+        "url": "https://teslanorth.com/2026/12/06/spacex-skilled-trades-pay-shotwell-terafab/",
+        "kept": false,
+        "reason": "Dec 6 Shotwell wages remark, outside date range"
+      },
+      {
+        "url": "https://teslanorth.com/2026/12/11/tesla-terafab-samsung-taylor-chip-hiring/",
+        "kept": false,
+        "reason": "Dec 11 Samsung Taylor hiring report, outside date range"
+      },
+      {
+        "url": "https://www.kbtx.com/2026/12/19/texas-am-regents-chairman-says-university-helped-draw-tsmc-brazos-county/",
+        "kept": false,
+        "reason": "TSMC Brazos County story; Terafab mention is a hiring aside, not a construction or permit step"
+      },
+      {
+        "url": "https://gov.texas.gov/news/post/governor-abbott-announces-texas-semiconductor-innovation-fund-grant-to-tesla",
+        "kept": false,
+        "reason": "seenUrl; last-week $40M / $8B grant already filed"
+      },
+      {
+        "url": "https://longhaulledger.com/projects/tesla-research-fab/",
+        "kept": false,
+        "reason": "tracker last checked Dec 20; only restates Dec 18 grant, no new construction milestone"
+      },
+      {
+        "url": "https://www.kxan.com/technology/tesla-gets-40m-grant-for-semiconductor-research-fabrication-learning-facility/",
+        "kept": false,
+        "reason": "Dec 20 recap of Dec 18 grant already in recentKeyChanges"
+      },
+      {
+        "url": "https://www.fox7austin.com/news/tesla-gets-40m-texas-grant-build-semiconductor-facility",
+        "kept": false,
+        "reason": "Dec 18 grant recap already filed last week"
+      },
+      {
+        "url": "https://txdatacenterwatch.com/county/grimes/",
+        "kept": false,
+        "reason": "checked Dec 26; JETI already signed, concrete-plant permit still pending from Nov 25, no new dated record"
+      },
+      {
+        "url": "https://grimesgrowthwatch.beehiiv.com/p/spacex-pays-grimes-20-million-a-year-what-will-tsmc-pay-brazos",
+        "kept": false,
+        "reason": "Dec 15 newsletter, outside date range; recaps June tax deal and pending concrete-plant review"
+      },
+      {
+        "url": "https://www.statesman.com/business/article/tesla-semiconductor-grant-austin-22587953.php",
+        "kept": false,
+        "reason": "fetch failed 402; search snippet is Dec 18 grant recap already filed"
+      },
+      {
+        "url": "https://www.houstonchronicle.com/news/houston-texas/space/article/spacex-terafab-texas-residents-22476927.php",
+        "kept": false,
+        "reason": "fetch failed 402; search snippet dated Dec 10, outside date range"
+      },
+      {
+        "url": "https://www.houstonchronicle.com/news/houston-texas/space/article/elon-musk-terafab-grimes-county-growth-22476919.php",
+        "kept": false,
+        "reason": "seenUrl; fetch failed 402; Dec 10 growth story outside date range"
+      }
+    ],
+    "considered": [
+      {
+        "title": "KXAN recap: Tesla gets $40M grant for Giga Texas research fab",
+        "url": "https://www.kxan.com/technology/tesla-gets-40m-grant-for-semiconductor-research-fabrication-learning-facility/",
+        "decision": "skip",
+        "reason": "in-window recap of last-week keyChange; grant already filed from gov.texas.gov"
+      },
+      {
+        "title": "Texas A&M regents chairman says university helped draw TSMC to Brazos County",
+        "url": "https://www.kbtx.com/2026/12/19/texas-am-regents-chairman-says-university-helped-draw-tsmc-brazos-county/",
+        "decision": "skip",
+        "reason": "TSMC campus story; Musk/Terafab engineer comment is not a construction, permit, or JETI development"
+      },
+      {
+        "title": "Terafab Tracker last updated Dec 26 with no new in-window milestone",
+        "url": "https://teslanewswire.com/terafab-tracker",
+        "decision": "skip",
+        "reason": "tracker refresh only; latest listed milestone is Dec 10 recruiting report"
+      },
+      {
+        "title": "Grimes County chip-plant tracker checked Dec 26",
+        "url": "https://txdatacenterwatch.com/county/grimes/",
+        "decision": "skip",
+        "reason": "no new TCEQ air permit for the fab or power; concrete batch plant still pending from Nov 25"
+      },
+      {
+        "title": "Satellite images show Terafab land clearing and a concrete structure, still no fab shell",
+        "url": "https://www.kbtx.com/2026/12/17/new-satellite-images-reveal-terafab-development-amid-new-gibbons-creek-transmission-station-plans/",
+        "decision": "skip",
+        "reason": "seenUrl / last-week recap"
+      },
+      {
+        "title": "Texas puts Tesla's Austin research fab at $8 billion and awards a $40 million grant",
+        "url": "https://gov.texas.gov/news/post/governor-abbott-announces-texas-semiconductor-innovation-fund-grant-to-tesla",
+        "decision": "skip",
+        "reason": "seenUrl / last-week recap"
+      }
+    ],
+    "metricCandidates": []
+  }
+}
