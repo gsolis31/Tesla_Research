@@ -1,0 +1,190 @@
+{
+  "categoryKey": "battery4680",
+  "date": "2026-12-27",
+  "filed": 0,
+  "skipReason": "No significant new 4680 output, yield, dry-electrode, or cell-line development confirmed in the date range",
+  "status": "empty",
+  "searchLog": {
+    "queries": [
+      {
+        "q": "Tesla 4680 battery cell production December 2026",
+        "tool": "web_search",
+        "hits": 5
+      },
+      {
+        "q": "Tesla 4680 Giga Texas yield dry electrode December 2026",
+        "tool": "web_search",
+        "hits": 5
+      },
+      {
+        "q": "Tesla Berlin 4680 cell manufacturing December 2026",
+        "tool": "web_search",
+        "hits": 5
+      },
+      {
+        "q": "Tesla 4680 teslarati teslanorth basenor December 2026",
+        "tool": "web_search",
+        "hits": 5
+      },
+      {
+        "q": "Tesla dry electrode cathode 4680 December 2026",
+        "tool": "web_search",
+        "hits": 5
+      },
+      {
+        "q": "Tesla Giga Texas 4680 production yield December 19 2026",
+        "tool": "web_search",
+        "hits": 5
+      }
+    ],
+    "fetched": [
+      {
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN202610221830778098_1.pdf",
+        "kept": false,
+        "reason": "Q3 2026 deck recap; outside date window; already in seen context"
+      },
+      {
+        "url": "https://autoplantbrief.com/articles/40-gwh-tesla-battery-expansion-amid-leadership-turnover",
+        "kept": false,
+        "reason": "2026-12-12 recap of Eggleston exit and >40 GWh installed capacity"
+      },
+      {
+        "url": "https://electrek.co/2026/12/08/tesla-4680-battery-chief-bonne-eggleston-leaves/",
+        "kept": false,
+        "reason": "2026-12-08; outside date window; last-week leadership story"
+      },
+      {
+        "url": "https://mechanicdaily.com/articles/tesla-s-battery-boss-is-gone-4680-ramp-now-runs-through-kohn",
+        "kept": false,
+        "reason": "2026-12-12 recap; outside date window"
+      },
+      {
+        "url": "https://nexacurrent.com/business/reported-tesla-battery-exit-tests-4680-scale-up-5b187cea.html",
+        "kept": false,
+        "reason": "2026-12-09 recap; outside date window"
+      },
+      {
+        "url": "https://elonosphere.com/Articles/3427/tesla-scraps-ai4-5-as-4680-capacity-tops-40-gwh-with-yield-still-undisclosed",
+        "kept": false,
+        "reason": "2026-12-03; yield still undisclosed; outside date window"
+      },
+      {
+        "url": "https://www.automotiveworld.com/news/teslas-4680-battery-production-chief-leaves-the-company/",
+        "kept": false,
+        "reason": "2026-12-08; outside date window; dry-cathode scrap recap"
+      },
+      {
+        "url": "https://www.chosun.com/english/industry-en/2026/12/24/JB75K7GMFRFKRDEFLUEYCHLEM4/",
+        "kept": false,
+        "reason": "in-window URL; fetch returned empty; used ChosunBiz English twin instead"
+      },
+      {
+        "url": "https://biz.chosun.com/en/en-industry/2026/12/24/FMYXQ7SL7BB2XIDZKYMGFJENQ4/",
+        "kept": false,
+        "reason": "in-window speculation that Tesla may buy wet cathodes; no Tesla confirmation"
+      },
+      {
+        "url": "https://teslanorth.com/2026/11/12/tesla-giga-berlin-battery-cell-production-mid-2027/",
+        "kept": false,
+        "reason": "2026-11-12; Berlin still not finishing cells; outside date window"
+      },
+      {
+        "url": "https://slidedeck.co/library/tesla-investor-update-2026/",
+        "kept": false,
+        "reason": "Q3 2026 deck recap; Berlin 4680 still Construction"
+      },
+      {
+        "url": "https://cryptobriefing.com/tesla-battery-cell-production-germany-2027/",
+        "kept": false,
+        "reason": "2026-11-11 Berlin mid-2027 target; outside date window"
+      },
+      {
+        "url": "https://carboratory.com/news/tesla-berlin-battery-cell-production-mid-2027",
+        "kept": false,
+        "reason": "2026-11-11 Berlin recap; outside date window"
+      },
+      {
+        "url": "https://eletric-vehicles.com/tesla/tesla-assigns-musks-25-guns-task-force-to-cybercab-and-giga-berlin-expansion/",
+        "kept": false,
+        "reason": "2026-12-23 in window; Cybercab hiring and Berlin hall; 4680 mention is recap of mid-2027 cell start"
+      },
+      {
+        "url": "https://teslanorth.com/2026/12/10/tesla-matthews-dry-battery-settlement/",
+        "kept": false,
+        "reason": "2026-12-10 Matthews settlement; outside date window; already in hotContext"
+      },
+      {
+        "url": "https://www.basenor.com/blogs/news/giga-texas-runs-all-product-lines-as-4680-deliveries-arrive",
+        "kept": false,
+        "reason": "2026-11-30 drone footage of wrapped 4680 deliveries; outside date window; no output number"
+      },
+      {
+        "url": "https://elonosphere.com/Articles/3475/tesla-folds-4680-team-into-core-manufacturing-after-battery-chief-exits",
+        "kept": false,
+        "reason": "2026-12-08 team reorganization recap; outside date window"
+      },
+      {
+        "url": "https://www.sina.cn/news/detail/5374893042436449.html",
+        "kept": false,
+        "reason": "2026-12-11 Weibo commentary; unofficial ~90% dry-cathode yield claim; outside date window"
+      },
+      {
+        "url": "https://www.sina.cn/weibo/detail/5377758112779214.html",
+        "kept": false,
+        "reason": "2026-12-19 in-window Weibo chronicle; recap of already-known December leadership and team changes"
+      }
+    ],
+    "considered": [
+      {
+        "title": "Tesla battery strategy shift could benefit Korean suppliers",
+        "url": "https://biz.chosun.com/en/en-industry/2026/12/24/FMYXQ7SL7BB2XIDZKYMGFJENQ4/",
+        "decision": "skip",
+        "reason": "in-window 2026-12-24 analysis; industry observers speculate Tesla may source wet cathodes; no Tesla statement, yield, or output; single secondary outlet"
+      },
+      {
+        "title": "Tesla Assigns Musk's '25 Guns' Task Force to Cybercab and Giga Berlin Expansion",
+        "url": "https://eletric-vehicles.com/tesla/tesla-assigns-musks-25-guns-task-force-to-cybercab-and-giga-berlin-expansion/",
+        "decision": "skip",
+        "reason": "in-window 2026-12-23; Cybercab jobs and unpermitted hall belong to cybercab/jobPostings; 4680 cell start still mid-2027 recap"
+      },
+      {
+        "title": "Tesla 4680 six-year Weibo chronicle",
+        "url": "https://www.sina.cn/weibo/detail/5377758112779214.html",
+        "decision": "skip",
+        "reason": "in-window 2026-12-19 recap of Eggleston exit and 4680 team dissolution already in hotContext; no new metric"
+      },
+      {
+        "title": "Tesla Ends Two-Year Battery Battle With Its Equipment Supplier",
+        "url": "https://teslanorth.com/2026/12/10/tesla-matthews-dry-battery-settlement/",
+        "decision": "skip",
+        "reason": "Matthews settlement already in hotContext; 2026-12-10 is before dateFrom"
+      },
+      {
+        "title": "Tesla's 4680 battery chief exits as cells hold back vehicle production",
+        "url": "https://electrek.co/2026/12/08/tesla-4680-battery-chief-bonne-eggleston-leaves/",
+        "decision": "skip",
+        "reason": "last-week leadership story; Bloomberg source already in seenUrls; outside date window"
+      },
+      {
+        "title": "Tesla Targets Mid-2027 for Berlin Battery Cell Production",
+        "url": "https://teslanorth.com/2026/11/12/tesla-giga-berlin-battery-cell-production-mid-2027/",
+        "decision": "skip",
+        "reason": "November recap; Berlin still ships electrodes to Texas; no in-window cell-line change"
+      }
+    ],
+    "metricCandidates": [
+      {
+        "series": "battery4680",
+        "count": 40,
+        "decision": "reject",
+        "reason": "Texas >40 GWh is Q3 installed capacity, not a run rate or new in-window output; already standing context"
+      },
+      {
+        "series": "battery4680",
+        "count": 90,
+        "decision": "reject",
+        "reason": "unofficial Weibo ~90% dry-cathode yield from 2026-12-11; not a Tesla or regulator figure; outside date window"
+      }
+    ]
+  }
+}

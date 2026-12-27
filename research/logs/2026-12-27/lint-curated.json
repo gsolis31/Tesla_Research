@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-27",
+  "errorCount": 0,
+  "warningCount": 3,
+  "file": {
+    "path": "research/findings/2026-12-27.json",
+    "category": "curated",
+    "status": "ok",
+    "filed": 17,
+    "skipReason": null,
+    "errorCount": 0,
+    "warningCount": 3,
+    "issues": [
+      {
+        "level": "warning",
+        "code": "MORE_NEGATIVE_THAN_STATUS",
+        "message": "4 negative vs 3 positive signals but status=positive",
+        "category": "fsd",
+        "title": "Switzerland Approved Tesla Assisted Driving; Swiss Owners Still Wait for the Software",
+        "path": "research/findings/2026-12-27.json"
+      },
+      {
+        "level": "warning",
+        "code": "MORE_NEGATIVE_THAN_STATUS",
+        "message": "5 negative vs 3 positive signals but status=positive",
+        "category": "fsd",
+        "title": "Germany Recognized Dutch TAD Approval; National Use Starts Before the EU-Wide Act",
+        "path": "research/findings/2026-12-27.json"
+      },
+      {
+        "level": "warning",
+        "code": "REALITY_LABEL_CHANGED",
+        "message": "reality is negative; last filing of this URL in Job Postings was neutral",
+        "category": "Job Postings",
+        "title": "Robot-training listings at 177, down from 183 on 20 Dec",
+        "path": "research/findings/2026-12-27.json"
+      }
+    ]
+  }
+}

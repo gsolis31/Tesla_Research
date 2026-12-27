@@ -1,0 +1,312 @@
+{
+  "categoryKey": "cybercab",
+  "date": "2026-12-27",
+  "filed": 3,
+  "skipReason": null,
+  "status": "ok",
+  "searchLog": {
+    "queries": [
+      {
+        "q": "Tesla Cybercab robotaxi December 2026 teslarati",
+        "tool": "web_search",
+        "hits": 5
+      },
+      {
+        "q": "Tesla robotaxi Texas roster Cybercab teslanorth December 2026",
+        "tool": "web_search",
+        "hits": 5
+      },
+      {
+        "q": "Tesla Cybercab Round Rock Pflugerville robotaxi crash service December 2026",
+        "tool": "web_search",
+        "hits": 5
+      },
+      {
+        "q": "Tesla Cybercab first customer delivery December 23 2026 Austin",
+        "tool": "web_search",
+        "hits": 5
+      },
+      {
+        "q": "Tesla Robotaxi Round Rock Pflugerville service restored December 2026",
+        "tool": "web_search",
+        "hits": 5
+      },
+      {
+        "q": "Robotaxi Tracker Tesla Austin Dallas Miami fleet sightings December 2026",
+        "tool": "web_search",
+        "hits": 5
+      }
+    ],
+    "fetched": [
+      {
+        "url": "https://www.teslarati.com/tesla-expands-driverless-cybercab-robotaxi-miami/",
+        "kept": false,
+        "reason": "before date window; Miami Cybercab launch already prior context"
+      },
+      {
+        "url": "https://www.teslarati.com/tesla-cybercab-deliveries-starting-autonomous-vehicle-makes-its-way-first-customer/",
+        "kept": false,
+        "reason": "pre-delivery plan story; superseded by confirmed December 23 handover article"
+      },
+      {
+        "url": "https://www.teslarati.com/tesla-cybercab-deliveries-nearing-fine-print-says/",
+        "kept": false,
+        "reason": "seenUrl / last-week recap"
+      },
+      {
+        "url": "https://www.teslarati.com/tesla-cybercab-29990-december-deliveries/",
+        "kept": false,
+        "reason": "before date window"
+      },
+      {
+        "url": "https://www.teslarati.com/welcome-to-vice-city-tesla-cybercab-gets-a-miami-launch-date/",
+        "kept": false,
+        "reason": "seenUrl / before date window"
+      },
+      {
+        "url": "https://teslanorth.com/2026/12/23/tesla-416-cybercabs-texas-driverless-registry/",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://teslanorth.com/2026/12/18/tesla-cybercabs-waymo-texas-driverless-registry/",
+        "kept": false,
+        "reason": "seenUrl / last-week recap"
+      },
+      {
+        "url": "https://teslanorth.com/2026/12/03/tesla-texas-robotaxi-registry-1958-cybercabs/",
+        "kept": false,
+        "reason": "seenUrl / before date window"
+      },
+      {
+        "url": "https://teslanorth.com/2026/12/13/tesla-robotaxi-wait-times-cybercab-fleet-expansion/",
+        "kept": false,
+        "reason": "before date window"
+      },
+      {
+        "url": "https://teslanorth.com/2026/12/03/tesla-robotaxi-next-three-cities-shareholder-meeting/",
+        "kept": false,
+        "reason": "seenUrl / before date window"
+      },
+      {
+        "url": "https://www.kxan.com/news/local/cybercab-service-paused-in-round-rock-pflugerville-after-crash/",
+        "kept": false,
+        "reason": "seenUrl / last-week recap"
+      },
+      {
+        "url": "https://cbsaustin.com/news/local/tesla-robotaxi-app-blocks-rides-in-round-rock-and-pflugerville-after-cybercab-crash",
+        "kept": false,
+        "reason": "December 18 block recap; last week already filed the pause"
+      },
+      {
+        "url": "https://electrek.co/2026/12/16/tesla-suspends-robotaxi-in-round-rock-tx-after-crash-just-2-weeks-into-service/",
+        "kept": false,
+        "reason": "before date window / last-week crash recap"
+      },
+      {
+        "url": "https://teslanewswire.com/articles/tesla-robotaxi-round-rock-pflugerville-cybercab-guardrail-crash-45-mph-roads-blocked-dec-2026",
+        "kept": false,
+        "reason": "December 17 recap of last week\u2019s block"
+      },
+      {
+        "url": "https://driveteslacanada.ca/news/tesla-robotaxi-round-rock-cybercab-crash/",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://electrek.co/2026/12/23/tesla-first-cybercab-delivery-mkbhd-bet-stunt/",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://www.teslarati.com/tesla-cybercab-drives-itself-owners-house-completing-first-delivery-autonomously/",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://www.businessinsider.com/tesla-cybercab-first-consumer-delivery-2026-12",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://www.notateslaapp.com/news/5213/tesla-pulls-robotaxis-from-45-mph-roads-after-cybercab-crash-dividing-service-areas",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://www.world-today-news.com/tesla-suspends-robotaxi-service-round-rock-pflugerville-cybercab-hits/",
+        "kept": false,
+        "reason": "aggregator recap; NHTSA crash investigation owned by fsd"
+      },
+      {
+        "url": "https://cybercabtrackr.com/news/austin-cybercab-sightings-867-lowest-since-nov-30/",
+        "kept": false,
+        "reason": "daily camera/sighting events, not a 30-day distinct-vehicle city floor"
+      },
+      {
+        "url": "https://cybercabtrackr.com/news/where-tesla-is-sending-cybercabs-austin-dallas-miami/",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://robotaxitracker.com/permits/texas",
+        "kept": false,
+        "reason": "live registration totals unavailable"
+      },
+      {
+        "url": "https://robotaxitracker.com/",
+        "kept": false,
+        "reason": "live fleet totals unavailable"
+      },
+      {
+        "url": "https://robotaxitracker.com/cybercab",
+        "kept": false,
+        "reason": "live city and roster totals unavailable on fetch"
+      },
+      {
+        "url": "https://robotaxitracker.com/vehicles",
+        "kept": false,
+        "reason": "vehicle list unavailable"
+      },
+      {
+        "url": "https://robotaxitracker.com/government",
+        "kept": false,
+        "reason": "government totals unavailable"
+      }
+    ],
+    "considered": [
+      {
+        "title": "First private Cybercab delivered in Austin; ownership still geofenced and invite-only",
+        "url": "https://teslarati.com/tesla-cybercab-drives-itself-owners-house-completing-first-delivery-autonomously/",
+        "decision": "file",
+        "reason": "new confirmed handover in date window; last week filed no confirmed personal delivery"
+      },
+      {
+        "title": "Texas roster hits 2,862 after 416 more Cybercab authorizations",
+        "url": "https://teslanorth.com/2026/12/23/tesla-416-cybercabs-texas-driverless-registry/",
+        "decision": "file",
+        "reason": "roster count changed from hotContext 2,446; authorization, not in-service"
+      },
+      {
+        "title": "Round Rock robotaxi rides partly return; 45 mph roads still split Austin service",
+        "url": "https://driveteslacanada.ca/news/tesla-robotaxi-round-rock-cybercab-crash/",
+        "decision": "file",
+        "reason": "genuine new development after last week\u2019s full suburban block"
+      },
+      {
+        "title": "Tesla Cybercab deliveries are starting: planned December 23 handover",
+        "url": "https://www.teslarati.com/tesla-cybercab-deliveries-starting-autonomous-vehicle-makes-its-way-first-customer/",
+        "decision": "skip",
+        "reason": "superseded by confirmed delivery article the next day"
+      },
+      {
+        "title": "Cybercab service paused in Round Rock, Pflugerville after crash",
+        "url": "https://www.kxan.com/news/local/cybercab-service-paused-in-round-rock-pflugerville-after-crash/",
+        "decision": "skip",
+        "reason": "seenUrl / last-week recap"
+      },
+      {
+        "title": "Texas roster 2,446 / Cybercabs edge past Waymo",
+        "url": "https://teslanorth.com/2026/12/18/tesla-cybercabs-waymo-texas-driverless-registry/",
+        "decision": "skip",
+        "reason": "seenUrl / last-week recap"
+      },
+      {
+        "title": "California DMV reviewing Tesla driverless testing permit",
+        "url": "https://electrek.co/2026/12/16/tesla-california-driverless-testing-permit",
+        "decision": "skip",
+        "reason": "seenUrl / last-week recap; no new in-window California permit development found"
+      },
+      {
+        "title": "Austin Cybercab daily sightings fall to 867",
+        "url": "https://cybercabtrackr.com/news/austin-cybercab-sightings-867-lowest-since-nov-30/",
+        "decision": "skip",
+        "reason": "camera/event sighting count, not a city fleet floor"
+      },
+      {
+        "title": "NHTSA gathering information on Round Rock Cybercab crash",
+        "url": "https://driveteslacanada.ca/news/tesla-robotaxi-round-rock-cybercab-crash/",
+        "decision": "skip",
+        "reason": "NHTSA/NTSB crash investigations owned by fsd"
+      },
+      {
+        "title": "Tesla Robotaxi passes 17 million estimated autonomous miles",
+        "url": "https://teslanorth.com/2026/12/23/tesla-416-cybercabs-texas-driverless-registry/",
+        "decision": "skip",
+        "reason": "cumulative miles owned by fsdv15"
+      }
+    ],
+    "metricCandidates": [
+      {
+        "series": "robotaxiRegistered",
+        "count": 2862,
+        "decision": "file",
+        "reason": "Texas DMV authorization roster changed from 2,446 to 2,862; tracker live page unavailable, TeslaNorth/FSD Database used"
+      },
+      {
+        "series": "robotaxiRegistered",
+        "count": 2128,
+        "decision": "reject",
+        "reason": "Cybercab-only Texas authorization count, not the full Tesla roster total"
+      },
+      {
+        "series": "cybercab",
+        "count": 2172,
+        "decision": "reject",
+        "reason": "no new official production or VIN-floor figure in date window"
+      },
+      {
+        "series": "robotaxiFleet",
+        "count": 1407,
+        "decision": "reject",
+        "reason": "Robotaxi Tracker live network in-service total unavailable; do not re-file unchanged hotContext figure"
+      },
+      {
+        "series": "robotaxiFleet",
+        "count": 3451,
+        "decision": "reject",
+        "reason": "search snippet of tracker vehicles page; live fetch showed unavailable, and plate-directory estimates are not a confirmed in-service census"
+      },
+      {
+        "series": "cityFleet",
+        "count": 789,
+        "decision": "reject",
+        "reason": "Austin 30-day sighting floor could not be re-read; tracker live city totals unavailable"
+      },
+      {
+        "series": "cityFleet",
+        "count": 1373,
+        "decision": "reject",
+        "reason": "Tesla VIN-lookup assigned Cybercabs in Austin, not a 30-day distinct-vehicle sighting floor or Tesla in-service figure"
+      },
+      {
+        "series": "cityFleet",
+        "count": 882,
+        "decision": "reject",
+        "reason": "Robotaxi Log Cybercab-only active estimate for Austin; not the mixed-fleet 30-day sighting-floor series"
+      },
+      {
+        "series": "cityFleet",
+        "count": 867,
+        "decision": "reject",
+        "reason": "Austin daily Cybercab camera/sighting events, not distinct vehicles"
+      },
+      {
+        "series": "cityFleet",
+        "count": 624,
+        "decision": "reject",
+        "reason": "all-time cars logged by riders in Austin, not a 30-day sighting floor"
+      }
+    ]
+  }
+}

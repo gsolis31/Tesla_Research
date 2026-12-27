@@ -1,0 +1,273 @@
+{
+  "categoryKey": "jobPostings",
+  "date": "2026-12-27",
+  "filed": 2,
+  "skipReason": null,
+  "status": "ok",
+  "searchLog": {
+    "queries": [
+      {
+        "q": "Tesla LinkedIn job postings count December 2026",
+        "tool": "web_search",
+        "hits": 5
+      },
+      {
+        "q": "Tesla hiring Optimus job postings 2026",
+        "tool": "web_search",
+        "hits": 5
+      },
+      {
+        "q": "Tesla careers AI robotics FSD hiring December 2026",
+        "tool": "web_search",
+        "hits": 5
+      },
+      {
+        "q": "Tesla Optimus hiring robottraining.jobs December 2026",
+        "tool": "web_search",
+        "hits": 5
+      },
+      {
+        "q": "Tesla job postings Teslarati TeslaNorth December 2026",
+        "tool": "web_search",
+        "hits": 5
+      },
+      {
+        "q": "Tesla LinkedIn job postings 7261 OR 7271 AltIndex December 2026",
+        "tool": "web_search",
+        "hits": 5
+      }
+    ],
+    "fetched": [
+      {
+        "url": "https://altindex.com/ticker/tsla/job-posts",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://altindex.com/ticker/tsla/employees-linkedin",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://donutapply.com/companies/tesla/",
+        "kept": false,
+        "reason": "US-only careers count; includes service and parts roles"
+      },
+      {
+        "url": "https://data.stapply.ai/sources/tesla",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://www.kazuha.ai/sources/robostrategy/posts/tesla-has-412-optimus-jobs-open-who-else-survives",
+        "kept": false,
+        "reason": "published about 1 December, outside date window"
+      },
+      {
+        "url": "https://robotics.farantzos.com/companies/tesla/",
+        "kept": false,
+        "reason": "416 Optimus roles; notable-postings block still dated 9 November"
+      },
+      {
+        "url": "https://aresume.ai/jobs/1432110/si-engineer-whole-body-controls-optimus-palo-alto",
+        "kept": false,
+        "reason": "single SI posting, not a count or cluster signal"
+      },
+      {
+        "url": "https://aresume.ai/jobs/1412595/si-engineer-model-pre-training-tesla-si-palo-alto",
+        "kept": false,
+        "reason": "single SI posting, not a count or cluster signal"
+      },
+      {
+        "url": "https://www.jointaro.com/jobs/tesla/machine-learning-engineer-destination-and-special-behaviors-self-driving-tesla-si-dac0ad6c/",
+        "kept": false,
+        "reason": "single SI posting, not a count or cluster signal"
+      },
+      {
+        "url": "https://justjobs.com/career/10679335/Ai-Research-Engineer-Data-Quality-Tesla-Bot-California-Palo-Alto",
+        "kept": false,
+        "reason": "posted 16 December, outside date window"
+      },
+      {
+        "url": "https://www.veteranjobs.net/career/15318812/Ai-Engineer-Reinforcement-Learning-Self-Driving-California-Palo-Alto",
+        "kept": false,
+        "reason": "posted 16 December, outside date window"
+      },
+      {
+        "url": "https://aresume.ai/jobs/1160278/sr-machine-learning-integration-engineer-tesla-si-palo-alto",
+        "kept": false,
+        "reason": "posted 1 December, outside date window"
+      },
+      {
+        "url": "https://www.linkedin.com/posts/chris-piekarski_robotics-sensor-design-engineer-tactile-activity-7537373076456448000-TEwY",
+        "kept": false,
+        "reason": "posted 12 December, outside date window"
+      },
+      {
+        "url": "https://robottraining.jobs/research/tesla-optimus-hiring-data",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://robottraining.jobs/tesla-optimus-jobs",
+        "kept": false,
+        "reason": "job listing page; used only as supporting count"
+      },
+      {
+        "url": "https://robottraining.jobs/platforms/tesla-optimus",
+        "kept": false,
+        "reason": "platform listing page; 177 count taken from research page"
+      },
+      {
+        "url": "https://robottraining.jobs/jobs/tesla-optimus/data-collection-coordinator-optimus",
+        "kept": false,
+        "reason": "single posting first seen about a month ago"
+      },
+      {
+        "url": "https://robottraining.jobs/platforms/tesla-optimus/jobs",
+        "kept": false,
+        "reason": "job search listing page"
+      },
+      {
+        "url": "https://teslanorth.com/2026/12/09/tesla-robotaxi-night-shift-jobs-florida/",
+        "kept": false,
+        "reason": "9 December, outside date window"
+      },
+      {
+        "url": "https://teslanorth.com/2026/12/11/tesla-terafab-samsung-taylor-chip-hiring/",
+        "kept": false,
+        "reason": "Terafab hiring belongs to terafab; also outside date window"
+      },
+      {
+        "url": "https://teslanorth.com/2026/12/03/tesla-us-solar-factory-100-gw/",
+        "kept": false,
+        "reason": "solar factory narrative, outside date window"
+      },
+      {
+        "url": "https://teslanorth.com/2026/12/04/tesla-emag-zerbst-factory-job-offers/",
+        "kept": false,
+        "reason": "factory conversion without a Tesla hiring metric; outside date window"
+      },
+      {
+        "url": "https://nerranetwork.com/blog/tesla/ep673.html",
+        "kept": false,
+        "reason": "22 November podcast recap, outside date window"
+      },
+      {
+        "url": "https://altindex.com/earnings-calendar/tsla",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://altindex.com/ticker/tsla",
+        "kept": false,
+        "reason": "ticker overview; job-posts page is the series source"
+      },
+      {
+        "url": "https://altindex.com/stock-comparison/tsla-vs-gm",
+        "kept": false,
+        "reason": "monthly-average comparison, not the live LinkedIn count"
+      }
+    ],
+    "considered": [
+      {
+        "title": "LinkedIn postings at 7,261, down 84 from 7,345",
+        "url": "https://altindex.com/ticker/tsla/job-posts",
+        "decision": "file",
+        "reason": "seenUrl but live count changed from 7,345 to 7,261; genuine new development"
+      },
+      {
+        "title": "Robot-training listings at 177, down from 183 on 20 Dec",
+        "url": "https://robottraining.jobs/research/tesla-optimus-hiring-data",
+        "decision": "file",
+        "reason": "seenUrl but 25 December snapshot is a new count versus the 20 December week close of 183"
+      },
+      {
+        "title": "LinkedIn postings at 7,345, down 1,120 from 8,465",
+        "url": "https://altindex.com/ticker/tsla/job-posts",
+        "decision": "skip",
+        "reason": "last-week keyChange; superseded by this week's 7,261 count"
+      },
+      {
+        "title": "22 Optimus data-collection roles, including Robotaxi cities",
+        "url": "https://eletric-vehicles.com/tesla/tesla-workers-seen-in-camera-rigs-gather-optimus-data-at-torrance-site/",
+        "decision": "skip",
+        "reason": "last-week recap; this week's data-collection slice is covered in the 177-role filing"
+      },
+      {
+        "title": "Tesla Has 412 Optimus Jobs Open",
+        "url": "https://www.kazuha.ai/sources/robostrategy/posts/tesla-has-412-optimus-jobs-open-who-else-survives",
+        "decision": "skip",
+        "reason": "outside date window"
+      },
+      {
+        "title": "RoboWeekly 416 Optimus roles",
+        "url": "https://robotics.farantzos.com/companies/tesla/",
+        "decision": "skip",
+        "reason": "page updated 22 December but notable-postings count is still dated 9 November"
+      },
+      {
+        "title": "Tesla Robotaxi Night-Shift Jobs in Florida",
+        "url": "https://teslanorth.com/2026/12/09/tesla-robotaxi-night-shift-jobs-florida/",
+        "decision": "skip",
+        "reason": "outside date window"
+      },
+      {
+        "title": "Tesla Is Recruiting Samsung Chip Talent for Terafab",
+        "url": "https://teslanorth.com/2026/12/11/tesla-terafab-samsung-taylor-chip-hiring/",
+        "decision": "skip",
+        "reason": "doesNotOwn Terafab hiring; outside date window"
+      },
+      {
+        "title": "SI Engineer, Whole Body Controls, Optimus",
+        "url": "https://aresume.ai/jobs/1432110/si-engineer-whole-body-controls-optimus-palo-alto",
+        "decision": "skip",
+        "reason": "single posting; not a hiring-count signal"
+      },
+      {
+        "title": "DonutApply 5,767 open US Tesla jobs",
+        "url": "https://donutapply.com/companies/tesla/",
+        "decision": "skip",
+        "reason": "US-only mix includes service and parts; not the LinkedIn series"
+      }
+    ],
+    "metricCandidates": [
+      {
+        "series": "jobPostings",
+        "count": 7261,
+        "decision": "file",
+        "reason": "AltIndex live LinkedIn count on 2026-12-27 fetch; changed from 7,345"
+      },
+      {
+        "series": "jobPostings",
+        "count": 7271,
+        "decision": "reject",
+        "reason": "search snippet only; live AltIndex fetch and 26 December earnings calendar both show 7,261"
+      },
+      {
+        "series": "jobPostings",
+        "count": 8408,
+        "decision": "reject",
+        "reason": "Stapply careers-site count, not the tracked LinkedIn series"
+      },
+      {
+        "series": "jobPostings",
+        "count": 5767,
+        "decision": "reject",
+        "reason": "DonutApply US-only open jobs, not the LinkedIn series"
+      },
+      {
+        "series": "jobPostings",
+        "count": 177,
+        "decision": "reject",
+        "reason": "robot-training subset, not the company-wide LinkedIn total"
+      },
+      {
+        "series": "jobPostings",
+        "count": 416,
+        "decision": "reject",
+        "reason": "Optimus-title careers count; notable-postings block dated 9 November"
+      }
+    ]
+  }
+}

@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-12-19",
+  "lastUpdated": "2026-12-27",
   "urls": {
     "https://electrek.co/2026/07/06/tesla-cybercab-production-before-autonomy": {
       "originalUrl": "https://electrek.co/2026/07/06/tesla-cybercab-production-before-autonomy/",
@@ -1671,7 +1671,7 @@
     "https://altindex.com/ticker/tsla/job-posts": {
       "originalUrl": "https://altindex.com/ticker/tsla/job-posts",
       "firstSeen": "2026-09-16",
-      "lastSeen": "2026-12-19",
+      "lastSeen": "2026-12-27",
       "category": "Job Postings",
       "title": "Tesla LinkedIn US job index jumps to 7,000+ in mid-September \u2014 bulk driven by service/sales, not AI/robotics"
     },
@@ -3204,7 +3204,7 @@
     "https://robottraining.jobs/research/tesla-optimus-hiring-data": {
       "originalUrl": "https://robottraining.jobs/research/tesla-optimus-hiring-data",
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-12-05",
+      "lastSeen": "2026-12-27",
       "category": "Job Postings",
       "title": "Robot-training listings net +5 in four weeks, not a ramp"
     },
@@ -3732,23 +3732,128 @@
       "lastSeen": "2026-12-19",
       "category": "Terafab In-House Chip Manufacturing",
       "title": "Satellite images show Terafab land clearing and a concrete structure, still no fab shell"
+    },
+    "https://teslarati.com/tesla-cybercab-drives-itself-owners-house-completing-first-delivery-autonomously": {
+      "originalUrl": "https://teslarati.com/tesla-cybercab-drives-itself-owners-house-completing-first-delivery-autonomously/",
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27",
+      "category": "Cybercab Production",
+      "title": "First private Cybercab delivered in Austin; ownership still geofenced and invite-only"
+    },
+    "https://teslanorth.com/2026/12/23/tesla-416-cybercabs-texas-driverless-registry": {
+      "originalUrl": "https://teslanorth.com/2026/12/23/tesla-416-cybercabs-texas-driverless-registry/",
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27",
+      "category": "Cybercab Production",
+      "title": "Texas roster hits 2,862 after 416 more Cybercab authorizations"
+    },
+    "https://driveteslacanada.ca/news/tesla-robotaxi-round-rock-cybercab-crash": {
+      "originalUrl": "https://driveteslacanada.ca/news/tesla-robotaxi-round-rock-cybercab-crash/",
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27",
+      "category": "Cybercab Production",
+      "title": "Round Rock robotaxi rides partly return; 45 mph roads still split Austin service"
+    },
+    "https://www.teslarati.com/tesla-app-cybercab-banish-drop-off": {
+      "originalUrl": "https://www.teslarati.com/tesla-app-cybercab-banish-drop-off/",
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27",
+      "category": "Cybercab Production",
+      "title": "Tesla app 4.64.0 adds personal Cybercab drop-off; owners still wait for the controls"
+    },
+    "https://www.swissinfo.ch/eng/various/tesla-receives-swiss-approval-for-driver-assistance-systems/92582040": {
+      "originalUrl": "https://www.swissinfo.ch/eng/various/tesla-receives-swiss-approval-for-driver-assistance-systems/92582040",
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27",
+      "category": "FSD Country Approvals",
+      "title": "Switzerland Approved Tesla Assisted Driving; Swiss Owners Still Wait for the Software"
+    },
+    "https://teslanorth.com/2026/12/22/germany-tesla-assisted-driving-approval": {
+      "originalUrl": "https://teslanorth.com/2026/12/22/germany-tesla-assisted-driving-approval/",
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27",
+      "category": "FSD Country Approvals",
+      "title": "Germany Recognized Dutch TAD Approval; National Use Starts Before the EU-Wide Act"
+    },
+    "https://teslanorth.com/2026/12/23/tesla-emag-germany-optimus-acquisition-approved": {
+      "originalUrl": "https://teslanorth.com/2026/12/23/tesla-emag-germany-optimus-acquisition-approved/",
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27",
+      "category": "Optimus Production",
+      "title": "Germany clears Tesla to buy EMAG machine-tool assets for Optimus"
+    },
+    "https://www.nextbigfuture.com/2026/12/tesla-optimus-production-report-by-p-equity.html": {
+      "originalUrl": "https://www.nextbigfuture.com/2026/12/tesla-optimus-production-report-by-p-equity.html",
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27",
+      "category": "Optimus Production",
+      "title": "Unconfirmed P Equity summary claims 1,000 Optimus a week and 10,000 built"
+    },
+    "https://teslanorth.com/2026/12/23/tesla-model-s-x-fsd-v15-1-6-holiday-update": {
+      "originalUrl": "https://teslanorth.com/2026/12/23/tesla-model-s-x-fsd-v15-1-6-holiday-update/",
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27",
+      "category": "FSD v15 Software",
+      "title": "AI4 Model S and Model X start receiving FSD v15.1.6; HW3 S/X stay on v14.3 Lite"
+    },
+    "https://www.notateslaapp.com/news/5263/tesla-releases-fsd-v152-with-tap-to-drive-and-grok-fsd-controls": {
+      "originalUrl": "https://www.notateslaapp.com/news/5263/tesla-releases-fsd-v152-with-tap-to-drive-and-grok-fsd-controls",
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27",
+      "category": "FSD v15 Software",
+      "title": "FSD v15.2 adds Tap to Go and Grok Self-Driving controls; still Early Access only"
+    },
+    "https://www.basenor.com/pages/tesla-software-2026-44-25-12": {
+      "originalUrl": "https://www.basenor.com/pages/tesla-software-2026-44-25-12",
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27",
+      "category": "FSD v15 Software",
+      "title": "FSD v15.1.6 rollout accelerates on HW4; still short of a confirmed wide release"
+    },
+    "https://247wallst.com/investing/2026/12/24/wall-street-is-split-down-the-middle-on-whether-tesla-breaks-its-2023-record": {
+      "originalUrl": "https://247wallst.com/investing/2026/12/24/wall-street-is-split-down-the-middle-on-whether-tesla-breaks-its-2023-record/",
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27",
+      "category": "Vehicle Production & Delivery",
+      "title": "JPMorgan lifts Q4 delivery estimate to 496,000; consensus still short of a record year"
+    },
+    "https://teslanorth.com/2026/12/22/tesla-europe-november-2026-registrations": {
+      "originalUrl": "https://teslanorth.com/2026/12/22/tesla-europe-november-2026-registrations/",
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27",
+      "category": "Vehicle Production & Delivery",
+      "title": "ACEA: Tesla Europe registrations hit 38,923 in November, up 70.7%"
+    },
+    "https://teslanorth.com/2026/12/26/tesla-semi-scheduled-preconditioning-software-update": {
+      "originalUrl": "https://teslanorth.com/2026/12/26/tesla-semi-scheduled-preconditioning-software-update/",
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27",
+      "category": "Vehicle Production & Delivery",
+      "title": "Semi fleet software adds preconditioning; Indiana opens first Megacharger"
+    },
+    "https://theevreport.com/tesla-texas-25000-jobs-25-billion-investment": {
+      "originalUrl": "https://theevreport.com/tesla-texas-25000-jobs-25-billion-investment",
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27",
+      "category": "Terafab In-House Chip Manufacturing",
+      "title": "Tesla says Giga Texas chip-fab construction began in 2026; no production date"
     }
   },
   "stats": {
-    "totalUrls": 533,
+    "totalUrls": 548,
     "categoryCounts": {
       "Research": 9,
-      "Optimus Production": 42,
-      "Cybercab Production": 99,
-      "FSD v15 Software": 59,
-      "Vehicle Production & Delivery": 93,
+      "Optimus Production": 44,
+      "Cybercab Production": 103,
+      "FSD v15 Software": 62,
+      "Vehicle Production & Delivery": 96,
       "unknown": 52,
-      "FSD Country Approvals": 63,
+      "FSD Country Approvals": 65,
       "4680 Battery Cell Production": 14,
       "Terafab Manufacturing": 4,
       "AI Chip Production": 25,
       "Job Postings": 32,
-      "Terafab In-House Chip Manufacturing": 41
+      "Terafab In-House Chip Manufacturing": 42
     }
   }
 }

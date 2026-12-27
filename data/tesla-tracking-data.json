@@ -1,6 +1,536 @@
 {
-  "lastUpdated": "2026-12-19",
+  "lastUpdated": "2026-12-27",
   "weeklySummaries": [
+    {
+      "weekOf": "2026-12-21",
+      "keyChanges": [
+        {
+          "title": "First private Cybercab delivered in Austin; ownership still geofenced and invite-only",
+          "description": "On December 23, 2026, Tesla handed a Cybercab to Matt Holm in Austin, the first private-customer delivery. Musk called it the first Cybercab delivery to an external customer, and Holm posted video of the car arriving. The $29,990 two-seater still requires a $299 monthly Autonomy Subscription, operates only inside Tesla Robotaxi geofences (Austin, Dallas, Miami), cannot be used commercially or resold without Tesla consent, and needed an on-screen joystick to finish the driveway park. Coverage framed a consumer launch; the product in force is one invited Austin handover with heavy operating limits. Last week\u2019s finding that the December 15 contract date passed with no confirmed handover is superseded by this delivery.",
+          "date": "2026-12-23",
+          "category": "Cybercab Production",
+          "status": "neutral",
+          "sentiment": {
+            "headline": "positive",
+            "reality": "neutral",
+            "confidence": "high",
+            "rationale": "Headlines treat the first private handover as a consumer launch, but only one invited Austin delivery is confirmed and the car remains geofenced, subscription-locked, and barred from commercial use."
+          },
+          "evidence": {
+            "positive_signals": [
+              "Musk and Holm confirmed the first external Cybercab delivery on December 23 in Austin",
+              "Teslarati, TechCrunch, The Verge, and Business Insider independently reported the handover",
+              "Tesla had promised some customer deliveries before year-end after last week\u2019s missed December 15 confirmation"
+            ],
+            "negative_signals": [
+              "Invite-only sale; only Holm and MKBHD were identified as buyers this week",
+              "Mandatory $299/month Autonomy Subscription; car will not operate without it",
+              "Geofenced to Robotaxi areas; personal use only; Tesla buyback and no-transfer clauses remain",
+              "Holm needed a 1\u20132 mph on-screen joystick to move the car into the driveway",
+              "Holm said the car cannot charge in his driveway and must Supercharge"
+            ],
+            "key_metrics": {
+              "actual": "1 confirmed private Cybercab delivery (Matt Holm, Austin, 2026-12-23)",
+              "target": "Customer deliveries promised by end of 2026",
+              "trajectory": "First handover completed; broader private sales not in force"
+            }
+          },
+          "source": "https://teslarati.com/tesla-cybercab-drives-itself-owners-house-completing-first-delivery-autonomously/",
+          "impact": "high"
+        },
+        {
+          "title": "Texas roster hits 2,862 after 416 more Cybercab authorizations",
+          "description": "TeslaNorth reported that Texas added 416 Cybercabs to Tesla\u2019s driverless authorization roster on December 23, lifting the statewide total from 2,446 to 2,862 (2,128 Cybercab + 734 Model Y). The latest batch is 2027 model-year Cybercabs. Texas authorization is not a count of cars in service, and Tesla has not said when the newest cars will take fares. Robotaxi Tracker\u2019s live Texas permits page was unavailable this run; the 2,862 figure is from TeslaNorth citing FSD Database snapshots of TxDMV records, with CybercabTrackr independently citing 2,128 authorized Cybercabs.",
+          "date": "2026-12-23",
+          "category": "Cybercab Production",
+          "status": "neutral",
+          "sentiment": {
+            "headline": "positive",
+            "reality": "neutral",
+            "confidence": "medium",
+            "rationale": "A 416-car roster jump is a real authorization step, but the Texas list still does not show how many vehicles are carrying passengers."
+          },
+          "evidence": {
+            "positive_signals": [
+              "Statewide Tesla roster rose from 2,446 to 2,862 on December 23",
+              "Cybercab authorizations rose to 2,128; Model Y count stayed 734",
+              "Largest single-day Cybercab add in the FSD Database series cited by TeslaNorth"
+            ],
+            "negative_signals": [
+              "Roster counts authorization, not in-service dispatch",
+              "Tesla has not announced when the new 2027 Cybercabs will take fares",
+              "Robotaxi Tracker live permits page returned unavailable, so the tracker total could not be re-read this run"
+            ],
+            "key_metrics": {
+              "actual": "2,862 Texas-authorized vehicles (2,128 Cybercab + 734 Model Y)",
+              "target": "Convert authorizations into bookable in-service cars",
+              "trajectory": "Roster still rising; in-service conversion unconfirmed this week"
+            }
+          },
+          "source": "https://teslanorth.com/2026/12/23/tesla-416-cybercabs-texas-driverless-registry/",
+          "impact": "medium"
+        },
+        {
+          "title": "Round Rock robotaxi rides partly return; 45 mph roads still split Austin service",
+          "description": "Drive Tesla reported on December 20 that Robotaxi rides, including Cybercab and Model Y, were bookable again to some Round Rock destinations after the December 15 unoccupied Cybercab crash, while other areas remained inaccessible. Not a Tesla App and later recaps said Tesla stopped using roads with 45 mph or higher limits across Austin, which cuts Round Rock off from the core Austin zone even when local trips work. Last week\u2019s finding recorded the Round Rock and Pflugerville block; this week the constraint is still in force. Pflugerville restoration was not confirmed in the in-window sources fetched.",
+          "date": "2026-12-20",
+          "category": "Cybercab Production",
+          "status": "negative",
+          "sentiment": {
+            "headline": "positive",
+            "reality": "negative",
+            "confidence": "medium",
+            "rationale": "Coverage highlighted rides returning to parts of Round Rock, but 45 mph road limits still split the Austin service area and full suburban restoration is not confirmed."
+          },
+          "evidence": {
+            "positive_signals": [
+              "December 20 rider screenshots showed some Round Rock Cybercab and Model Y trips bookable again",
+              "Round Rock police said the unoccupied Cybercab took evasive action; no injuries and no citations"
+            ],
+            "negative_signals": [
+              "Some Round Rock destinations remained inaccessible as of December 20",
+              "Robotaxis still avoiding 45 mph+ roads, making Austin\u2013Round Rock trips nearly impossible",
+              "Pflugerville restoration not confirmed in fetched in-window reporting",
+              "Tesla issued no public statement on when full service or faster roads will return",
+              "NHTSA requested information; crash investigation remains open (regulatory track owned by fsd)"
+            ],
+            "key_metrics": {
+              "actual": "Partial Round Rock local rides restored; 45 mph+ roads still restricted",
+              "target": "Restore the December 2 Austin geofence including Round Rock and Pflugerville",
+              "trajectory": "Partial local recovery; suburban and faster-road constraint still in force"
+            }
+          },
+          "source": "https://driveteslacanada.ca/news/tesla-robotaxi-round-rock-cybercab-crash/",
+          "impact": "high"
+        },
+        {
+          "title": "Tesla app 4.64.0 adds personal Cybercab drop-off; owners still wait for the controls",
+          "description": "Tesla app 4.64.0, published December 19, 2026, lists Cybercab support. A teardown by Whitaker Bennett, reported by Teslarati, found a drop-off flow for personally owned Cybercabs: after the owner exits, the app offers Find parking, Go home, Circle nearby, or Stay parked, plus parking-pin and entrance/curb/airport drop-off settings. Bennett said the update moves Personal Cybercab into the main app instead of a separate Robotaxi app. Tesla still does not call the feature Banish, and version 4.64.0 does not give the same drop-off flow to Model S, 3, X, Y, or Cybertruck. Tesla has not said when owners will get the new controls. The first confirmed private Cybercab handover was December 23; this app build is owner software in the store, not proof that every invited buyer can already run the drop-off flow.",
+          "date": "2026-12-19",
+          "category": "Cybercab Production",
+          "status": "neutral",
+          "sentiment": {
+            "headline": "positive",
+            "reality": "neutral",
+            "confidence": "medium",
+            "rationale": "Coverage treats the app teardown as Banish arriving for Cybercab owners, but Tesla has not said when buyers will get the controls and the flow is limited to personally owned Cybercabs."
+          },
+          "evidence": {
+            "positive_signals": [
+              "Tesla app 4.64.0 release notes list Cybercab support",
+              "Teardown found an Upon Exit drop-off flow with Find parking, Go home, Circle nearby, and Stay parked",
+              "Personal Cybercab is moving into the main Tesla app rather than a separate Robotaxi app"
+            ],
+            "negative_signals": [
+              "Tesla has not said when owners will get the new controls",
+              "Tesla does not call the feature Banish",
+              "Model S, 3, X, Y, and Cybertruck do not get the same drop-off flow in 4.64.0",
+              "First confirmed private Cybercab delivery was still a single invited Austin handover on December 23"
+            ],
+            "key_metrics": {
+              "actual": "App 4.64.0 Cybercab support and drop-off UI found in teardown; owner availability unconfirmed",
+              "target": "Working owner controls on delivered personal Cybercabs",
+              "trajectory": "Software is in the store; live owner use not confirmed this week"
+            }
+          },
+          "source": "https://www.teslarati.com/tesla-app-cybercab-banish-drop-off/",
+          "impact": "medium"
+        },
+        {
+          "title": "Switzerland Approved Tesla Assisted Driving; Swiss Owners Still Wait for the Software",
+          "description": "On 21 December 2026, Switzerland's Federal Roads Office (ASTRA/FEDRO/OFROU) approved Tesla Assisted Driving, the supervised Level 2 system formerly sold in Europe as FSD Supervised. ASTRA spokesperson Thomas Rohrbach confirmed the approval to Keystone-SDA. Tesla said eligible cars would receive the system shortly by over-the-air update at CHF 99 a month. The application arrived at the end of November; ASTRA reviewed road safety and whether the system reads Swiss signs correctly. Switzerland is not in the EU, so the 15 December TCMV vote did not apply there. Last week's tracker still listed only a Swiss application. Approval is in force; customer activation was still described as coming soon, HW4-only in Swiss coverage, and drivers remain fully responsible.",
+          "date": "2026-12-21",
+          "category": "FSD Country Approvals",
+          "status": "positive",
+          "sentiment": {
+            "headline": "positive",
+            "reality": "positive",
+            "confidence": "high"
+          },
+          "evidence": {
+            "positive_signals": [
+              "ASTRA spokesperson Thomas Rohrbach confirmed the approval on 21 December 2026",
+              "Tesla said Swiss owners would get the system by software update at CHF 99 a month",
+              "SRF, swissinfo, Bluewin, RTS, NZZ, and Digital Watch all reported the same ASTRA confirmation"
+            ],
+            "negative_signals": [
+              "The system remains supervised Level 2; ASTRA and Tesla said it is not autonomous",
+              "Swiss coverage said activation would follow shortly, not that every eligible car already had it",
+              "NZZ reported HW4-only eligibility; HW3 cars stay excluded",
+              "Switzerland still requires hands on the wheel; an EU approval does not travel across the border"
+            ]
+          },
+          "source": "https://www.swissinfo.ch/eng/various/tesla-receives-swiss-approval-for-driver-assistance-systems/92582040",
+          "impact": "high"
+        },
+        {
+          "title": "Germany Recognized Dutch TAD Approval; National Use Starts Before the EU-Wide Act",
+          "description": "Germany's Federal Ministry of Transport updated its 15 December release: since 22 December 2026, Tesla Assisted Driving is approved in Germany because Germany accepts the Dutch RDW type approval under Article 39(5) of Regulation (EU) 2018/858. Tesla Europe posted that the German rollout starts now. The ministry said drivers can use the system once Tesla ships the software, with activation rolling out in stages over a few days. Last week Germany had only voted yes at TCMV and said the Commission act still had to follow. This week Berlin used the national recognition route instead of waiting for the January implementing decision. EU-wide validity is still not in force. TAD remains supervised Level 2, HW4/AI4 only, and is offered in Europe as a subscription reported at \u20ac99 a month.",
+          "date": "2026-12-22",
+          "category": "FSD Country Approvals",
+          "status": "positive",
+          "sentiment": {
+            "headline": "positive",
+            "reality": "positive",
+            "confidence": "high"
+          },
+          "evidence": {
+            "positive_signals": [
+              "BMV update of 22 December 2026: TAD is approved in Germany from that date via national recognition of the RDW approval",
+              "Tesla Europe announced the German rollout had started",
+              "Teslarati, TeslaNorth, electrive, and NZZ corroborated the BMV recognition and the staged software activation"
+            ],
+            "negative_signals": [
+              "The Commission implementing act and RDW EU-wide conversion are still expected in January 2027",
+              "RDW said on 15 December that EU-wide validity is not yet in force",
+              "HW3 cars remain outside the RDW approval",
+              "The ministry said activation may take several days, so not every German car had the software on day one",
+              "TAD is still supervised Level 2; the driver remains responsible"
+            ]
+          },
+          "source": "https://teslanorth.com/2026/12/22/germany-tesla-assisted-driving-approval/",
+          "impact": "high"
+        },
+        {
+          "title": "Germany clears Tesla to buy EMAG machine-tool assets for Optimus",
+          "description": "On December 23, 2026, Germany's Federal Cartel Office cleared Tesla Inc. to acquire selected assets of EMAG GmbH & Co. KG in Salach, case B5-132/26, filed November 23. The package covers manufacturing systems and high-precision machine tools for metal workpieces, electrochemical machining and laser-processing equipment, plus related intellectual property and personnel. Cartel office president Andreas Mundt said there were no competition concerns. The regulator said Tesla already uses such machines to make components for its products, including humanoid robots, and that Tesla and EMAG had already worked closely together. TeslaNorth, Drive Tesla, Heise, Humanoids Daily, and The Robot Daily all reported the clearance. Musk wrote on X that many machines are needed to make the machines. Price, closing date, sites included, and transferring headcount were not disclosed. Clearance is permission to close, not confirmation that the purchase has closed. Tesla still has not published an official Optimus weekly output figure.",
+          "date": "2026-12-23",
+          "category": "Optimus Production",
+          "status": "neutral",
+          "sentiment": {
+            "headline": "positive",
+            "reality": "neutral",
+            "confidence": "high",
+            "rationale": "Coverage treats the cartel-office clearance as a production win, but the purchase has not closed and Tesla still has not disclosed Optimus output."
+          },
+          "evidence": {
+            "positive_signals": [
+              "Bundeskartellamt cleared Tesla's EMAG asset purchase on December 23 within the one-month review, with no competition concerns.",
+              "The regulator said Tesla already uses EMAG-type machines to make components for humanoid robots and that the two firms had worked closely together.",
+              "TeslaNorth, Drive Tesla, Heise, Humanoids Daily, and The Robot Daily independently reported the same clearance."
+            ],
+            "negative_signals": [
+              "Price, closing date, included sites, and transferring headcount were not disclosed.",
+              "Clearance is a regulatory step; the transaction has not been confirmed as closed.",
+              "Tesla still has not published an official Optimus weekly production count."
+            ]
+          },
+          "source": "https://teslanorth.com/2026/12/23/tesla-emag-germany-optimus-acquisition-approved/",
+          "impact": "high"
+        },
+        {
+          "title": "Unconfirmed P Equity summary claims 1,000 Optimus a week and 10,000 built",
+          "description": "On December 26, 2026, NextBigFuture published a P Equity Research expert-call summary claiming Tesla Optimus V3 weekly output has stabilized at 1,000 units, that cumulative off-line builds passed 10,000 by the end of November, that line automation sits at 40-50 percent, and that a late-December push to 2,000-2,500 units a week is a yield stress test. The same summary says a late-October volume push collapsed yield and that November was spent stabilizing process and tooling. Tesla has not confirmed any of these figures. Last week's circulating 1,000- and 2,500-a-week claims also lacked an official Tesla count. Ulsa restated the NextBigFuture write-up and is not an independent source. Fremont remains an internal ramp with no disclosed weekly production number, and Tesla News Wire's December 26 tracker still lists Optimus output as not disclosed and robots sold as zero.",
+          "date": "2026-12-26",
+          "category": "Optimus Production",
+          "status": "negative",
+          "sentiment": {
+            "headline": "positive",
+            "reality": "negative",
+            "confidence": "low",
+            "rationale": "Coverage treats 1,000 a week as a production milestone, but Tesla has not confirmed the figure and the same summary describes yield trouble and 40-50 percent automation."
+          },
+          "evidence": {
+            "positive_signals": [
+              "The P Equity summary claims V3 weekly output has stabilized at 1,000 units.",
+              "The same summary claims cumulative off-line units passed 10,000 by the end of November, all internal Alpha builds."
+            ],
+            "negative_signals": [
+              "Tesla has not confirmed the 1,000-a-week, 10,000-unit, or 2,000-2,500 stress-test figures.",
+              "The summary itself says a late-October volume push collapsed yield because bottlenecked stations and low automation could not keep up.",
+              "The summary puts line automation at 40-50 percent, versus 80-90 percent or higher in car plants, with dexterous-hand and actuator stations as weak points.",
+              "Tesla News Wire's December 26 tracker still lists Optimus output as not disclosed and robots sold to outside customers as zero."
+            ]
+          },
+          "source": "https://www.nextbigfuture.com/2026/12/tesla-optimus-production-report-by-p-equity.html",
+          "impact": "medium"
+        },
+        {
+          "title": "AI4 Model S and Model X start receiving FSD v15.1.6; HW3 S/X stay on v14.3 Lite",
+          "description": "On December 23, 2026, Tesla began sending FSD (Supervised) v15.1.6 in software 2026.44.25.12 to AI4 Model S and Model X, the first v15 build for those models, along with the 2026 Holiday Update and Reality View. TeslaNorth, citing Teslascope, reported a completed install on a 2024 Model S Plaid and pending installs in the U.S. and Canada; Tesla had not given a timeline for all eligible S/X owners. Drive Tesla Canada confirmed the same AI4-only rollout across North America, including Canada, and that HW3 Model S and Model X remain on FSD v14.3 Lite. Teslascope later recorded Model S and Model X among 2026.44.25.12 installs. Point-release notes do not describe new driving behavior versus earlier v15.1 builds.",
+          "date": "2026-12-23",
+          "category": "FSD v15 Software",
+          "status": "neutral",
+          "sentiment": {
+            "headline": "positive",
+            "reality": "neutral",
+            "confidence": "medium",
+            "rationale": "Coverage treats Model S and X finally getting v15 as a holiday win, but the drop is an early AI4 wave with no all-owner timeline, and HW3 S/X still cannot run v15."
+          },
+          "evidence": {
+            "positive_signals": [
+              "AI4 Model S and Model X began receiving FSD v15.1.6 and Reality View on December 23",
+              "Teslascope recorded a completed 2024 Model S Plaid install plus pending U.S. and Canada installs",
+              "Later Teslascope fleet data for 2026.44.25.12 includes Model S and Model X installs"
+            ],
+            "negative_signals": [
+              "Tesla has not announced when all eligible Model S and X owners will get the update",
+              "HW3 Model S and Model X remain on FSD v14.3 Lite with no v15 build",
+              "v15.1.6 notes do not spell out driving changes specific to this point release",
+              "FSD remains Supervised and still requires an attentive driver"
+            ]
+          },
+          "source": "https://teslanorth.com/2026/12/23/tesla-model-s-x-fsd-v15-1-6-holiday-update/",
+          "impact": "high"
+        },
+        {
+          "title": "FSD v15.2 adds Tap to Go and Grok Self-Driving controls; still Early Access only",
+          "description": "Tesla released FSD v15.2 in software 2026.44.25.15: employees on December 24, Early Access owners on December 25. Official notes add Tap to Go (tap anywhere in Reality View so FSD will park, pull over, or exit a garage; tap the hologram to flip orientation) and Start Self-Driving with Grok (start FSD, change speed profile, reroute, add a stop, or change destination). Tap to Go is limited to below 15 mph on roads posted 25 mph or less. Not a Tesla App, TeslaNorth, and Teslarati all report the build is Early Access / HW4 only; Not a Tesla App tracker showed 26 vehicles (0.5% of its tracked fleet) on 2026.44.25.15 as of December 27. FSD remains Supervised.",
+          "date": "2026-12-26",
+          "category": "FSD v15 Software",
+          "status": "neutral",
+          "sentiment": {
+            "headline": "positive",
+            "reality": "neutral",
+            "confidence": "high",
+            "rationale": "Headlines sell a chauffeur-like Grok drive and tap-to-park, but v15.2 is still an Early Access HW4 drop covering a fraction of a percent of tracked cars, and the system is still Supervised."
+          },
+          "evidence": {
+            "positive_signals": [
+              "Tesla release notes for 2026.44.25.15 document Tap to Go and Start Self-Driving with Grok on HW4 S, 3, X, Y, and Cybertruck",
+              "Not a Tesla App, TeslaNorth, and Teslarati independently confirmed the v15.2 Early Access rollout",
+              "Owner and Teslarati clips showed Tap to Go selecting a Supercharger stall and Grok starting a supervised trip"
+            ],
+            "negative_signals": [
+              "v15.2 is Early Access only; Tesla has not announced a wide-release date",
+              "Not a Tesla App tracker: 26 vehicles / 0.5% of tracked fleet on 2026.44.25.15 as of December 27",
+              "Tap to Go works only below 15 mph on roads with speed limits of 25 mph or less",
+              "Starting FSD by voice does not change the Supervised requirement to watch the road"
+            ]
+          },
+          "source": "https://www.notateslaapp.com/news/5263/tesla-releases-fsd-v152-with-tap-to-drive-and-grok-fsd-controls",
+          "impact": "high"
+        },
+        {
+          "title": "FSD v15.1.6 rollout accelerates on HW4; still short of a confirmed wide release",
+          "description": "Software 2026.44.25.12 with FSD v15.1.6 released December 22. BASENOR, citing TeslaFi, counted 1,469 tracked cars (12.3% of that tracked fleet) on the build as of December 26, up from 74 cars (0.6%) on December 23, with 913 installs that day. Teslascope recorded 695 installs of 2026.44.25.12, including 551 on December 26, across AI4 Model S, 3, X, Y, and Cybertruck, almost all in the United States. Not a Tesla App's 2026.44.25.11 / v15.1.4 page showed only 15 vehicles (0.3%) with unchanged notes. Tesla has not declared a formal wide release; HW3 remains off the v15 branch.",
+          "date": "2026-12-26",
+          "category": "FSD v15 Software",
+          "status": "negative",
+          "sentiment": {
+            "headline": "positive",
+            "reality": "negative",
+            "confidence": "medium",
+            "rationale": "Install counts jumped after Christmas, but Tesla still has not called a wide release and HW4 v15 remains a minority of tracked cars more than a month after the first public v15 build."
+          },
+          "evidence": {
+            "positive_signals": [
+              "TeslaFi via BASENOR: 1,469 cars / 12.3% of tracked fleet on 2026.44.25.12 as of December 26",
+              "Teslascope: 551 installs of v15.1.6 on December 26 alone, across S/3/X/Y/Cybertruck AI4",
+              "Model S and Model X joined the v15.1.6 wave"
+            ],
+            "negative_signals": [
+              "12.3% of a TeslaFi tracked fleet is not a wide release",
+              "Tesla has not announced a formal wide-release declaration for v15.1.6",
+              "v15.1.4 reached only 15 tracked vehicles with unchanged driving notes",
+              "HW3 cars remain excluded from every v15 build"
+            ]
+          },
+          "source": "https://www.basenor.com/pages/tesla-software-2026-44-25-12",
+          "impact": "medium"
+        },
+        {
+          "title": "JPMorgan lifts Q4 delivery estimate to 496,000; consensus still short of a record year",
+          "description": "On Dec. 21-22, several banks revised Q4 2026 delivery forecasts while Tesla still had not published production, deliveries, or a company-compiled consensus. JPMorgan raised its estimate to about 496,000 from about 466,000, citing Europe. Deutsche Bank sat at 495,000. UBS forecast 485,000, about 2% above the Visible Alpha consensus of 477,000, with 95,000-100,000 Europe deliveries, nearly 145,000 in the U.S., and 120,000-130,000 in China. Piper Sandler cut its estimate to about 482,500 from just under 489,000 because of China. Visible Alpha consensus of about 477,000-479,600 would put full-year 2026 near 1.804 million, below the 1,808,581 deliveries Tesla recorded in 2023. Tesla needs about 483,900 Q4 deliveries to match that annual record after 1,324,681 through Q3. Goldman Sachs remains the high outlier at about 510,000. Tesla's Q4 2026 company-compiled consensus had not appeared as of Dec. 23. Results are widely expected around Jan. 2, 2027, which Tesla has not confirmed.",
+          "date": "2026-12-22",
+          "category": "Vehicle Production & Delivery",
+          "status": "neutral",
+          "sentiment": {
+            "headline": "positive",
+            "reality": "neutral",
+            "confidence": "high",
+            "rationale": "Coverage treats the bank upgrades as a likely record year, but these are forecasts, Tesla has not published Q4 production or deliveries, and the street consensus still sits below the 483,900 units needed to beat 2023."
+          },
+          "evidence": {
+            "positive_signals": [
+              "JPMorgan raised its Q4 delivery estimate to about 496,000 from about 466,000 on Dec. 22",
+              "Deutsche Bank at 495,000 and UBS at 485,000 also sit above the 477,000 Visible Alpha consensus",
+              "UBS expects Europe Q4 deliveries of 95,000-100,000, up about 50% year over year"
+            ],
+            "negative_signals": [
+              "Visible Alpha consensus of about 477,000-479,600 would leave 2026 about 6,900 deliveries short of the 2023 annual record",
+              "Piper Sandler cut its Q4 estimate to about 482,500 from just under 489,000, citing China",
+              "Tesla had not posted Q4 production, deliveries, or a company-compiled consensus as of Dec. 23-26",
+              "China retail sales fell 25.37% year over year in November to 54,591, the sixth straight monthly decline"
+            ],
+            "key_metrics": {
+              "actual": "Q4 2026 production and deliveries unpublished; Visible Alpha consensus about 477,000-479,600",
+              "target": "483,900 Q4 deliveries to match the 2023 annual record of 1,808,581",
+              "trajectory": "Bank estimates range from about 482,500 to 510,000; official Q4 print expected around Jan. 2, 2027"
+            }
+          },
+          "source": "https://247wallst.com/investing/2026/12/24/wall-street-is-split-down-the-middle-on-whether-tesla-breaks-its-2023-record/",
+          "impact": "high"
+        },
+        {
+          "title": "ACEA: Tesla Europe registrations hit 38,923 in November, up 70.7%",
+          "description": "ACEA figures released Dec. 22 show Tesla registered 38,923 vehicles across the EU, EFTA, and UK in November 2026, up 70.7% from 22,798 a year earlier. EU-only registrations more than doubled to 29,183, up 140.7% from 12,125. Tesla's share of new-car registrations rose from 2.1% to 3.4% in the wider region and from 1.4% to 3.1% in the EU. Through 11 months, Tesla registered 311,753 vehicles in the wider European market, up 53.3%. Germany registrations more than tripled to 6,292, and Model 3 led UK new-car registrations with 3,503. The gain comes off a weak November 2025 base. Norway registrations fell about 30% and the Netherlands slipped 14.8%. ACEA counts registrations, not Tesla's global delivery total. December Europe figures are due in January.",
+          "date": "2026-12-22",
+          "category": "Vehicle Production & Delivery",
+          "status": "neutral",
+          "sentiment": {
+            "headline": "positive",
+            "reality": "neutral",
+            "confidence": "high",
+            "rationale": "Headlines treat the 71% November registration jump as a Q4 delivery win, but ACEA counts registrations, the 2025 comparison month was weak, and Tesla has not published Q4 deliveries."
+          },
+          "evidence": {
+            "positive_signals": [
+              "ACEA: 38,923 Tesla registrations in EU+EFTA+UK in November, up 70.7% year over year",
+              "EU-only Tesla registrations rose 140.7% to 29,183",
+              "January-November wider-Europe registrations reached 311,753, up 53.3%",
+              "Germany November registrations more than tripled to 6,292"
+            ],
+            "negative_signals": [
+              "November 2025 was a weak comparison month, so the percentage gain overstates the run-rate",
+              "Norway November registrations fell about 30% and the Netherlands fell 14.8%",
+              "Registrations are not Tesla's global delivery count, and December ACEA data is not out",
+              "BYD registered 42,275 cars in Europe in November, including plug-in hybrids"
+            ],
+            "key_metrics": {
+              "actual": "38,923 November registrations in EU+EFTA+UK, up 70.7%",
+              "target": "Q4 global deliveries, unpublished until early January 2027",
+              "trajectory": "Europe is carrying Q4 after a weak 2025 base; December registrations still pending"
+            }
+          },
+          "source": "https://teslanorth.com/2026/12/22/tesla-europe-november-2026-registrations/",
+          "impact": "high"
+        },
+        {
+          "title": "Semi fleet software adds preconditioning; Indiana opens first Megacharger",
+          "description": "Tesla Semi software 2026.44.25.9, first detected December 23 and reported December 26, adds scheduled cabin and battery preconditioning for AI4 Semis in North America. Fleet managers can set repeating or one-time departures through Tesla for Business or the app; drivers can schedule a one-time departure up to 36 hours ahead and cannot change a fleet-set schedule. Teslascope still showed pending installs, so fleet-wide reach is unconfirmed. Tesla also opened Indiana's first Semi Megacharger, after last week's Bloomington expansion to 18 stalls. HMD Trucking received its first 50 Semis in November. Tesla still published no Semi production or delivery volume.",
+          "date": "2026-12-26",
+          "category": "Vehicle Production & Delivery",
+          "status": "neutral",
+          "sentiment": {
+            "headline": "positive",
+            "reality": "neutral",
+            "confidence": "medium",
+            "rationale": "Fleet preconditioning and a new Indiana Megacharger are real Semi-network steps, but Tesla still published no Semi production or delivery volume and the software reach is unconfirmed."
+          },
+          "evidence": {
+            "positive_signals": [
+              "Semi software 2026.44.25.9 adds scheduled cabin and battery preconditioning for fleets and drivers",
+              "Indiana's first Semi Megacharger opened this week",
+              "HMD Trucking received its first 50 Semis in November"
+            ],
+            "negative_signals": [
+              "Teslascope still showed pending installs, so the update is not confirmed fleet-wide",
+              "Tesla published no Semi production or delivery volume",
+              "Tesla gave no figures for time or energy saved by scheduled preconditioning"
+            ],
+            "key_metrics": {
+              "actual": "Semi software 2026.44.25.9 detected; Indiana Megacharger opened; Semi volume undisclosed",
+              "target": "Disclosed Semi production and delivery counts",
+              "trajectory": "Fleet software and charging sites advancing; volume still unpublished"
+            }
+          },
+          "source": "https://teslanorth.com/2026/12/26/tesla-semi-scheduled-preconditioning-software-update/",
+          "impact": "medium"
+        },
+        {
+          "title": "Tesla says Giga Texas chip-fab construction began in 2026; no production date",
+          "description": "On December 19, 2026, Tesla posted on X that construction began in 2026 on a semiconductor research fab at Gigafactory Texas, an Optimus factory also at Giga Texas, and a solar cell fab in Fort Bend County. Tesla put the research fab at $8 billion and 500 or more employees by 2030, matching last week's Texas grant filing, and gave the Optimus factory no dollar figure beyond '$ billions' and thousands of employees. The EV Report summarized the post on December 21. Last week Texas awarded a $40 million grant and satellite images showed land clearing without a fab shell. This week's company post confirms a 2026 construction start; it still gives no production start date, wafer output, or tool-install milestone for the research fab.",
+          "date": "2026-12-21",
+          "category": "Terafab In-House Chip Manufacturing",
+          "status": "neutral",
+          "sentiment": {
+            "headline": "positive",
+            "reality": "neutral",
+            "confidence": "medium",
+            "rationale": "Tesla's Texas post confirms 2026 construction on the $8 billion research fab, but it still gives no production start date and last week already recorded the $8 billion figure."
+          },
+          "evidence": {
+            "positive_signals": [
+              "Tesla said construction began in 2026 on the Giga Texas semiconductor research fab",
+              "Tesla restated an $8 billion investment and 500 or more employees by 2030",
+              "The same post said an Optimus factory at Giga Texas is also under construction"
+            ],
+            "negative_signals": [
+              "The post gave no production start date for the research fab",
+              "Last week already recorded the $8 billion figure and the Texas grant",
+              "Satellite coverage last week still showed no fab shell",
+              "Optimus factory investment was described only as '$ billions,' with no specific figure"
+            ],
+            "key_metrics": {
+              "actual": "Company confirmation of 2026 construction start on the $8 billion Giga Texas research fab",
+              "target": "Fab shell, tool install, and a production start date",
+              "trajectory": "Construction start claimed; production timeline still unpublished"
+            }
+          },
+          "source": "https://theevreport.com/tesla-texas-25000-jobs-25-billion-investment",
+          "impact": "high"
+        },
+        {
+          "title": "LinkedIn postings at 7,261, down 84 from 7,345",
+          "description": "AltIndex's live count of Tesla active LinkedIn job postings was 7,261 on the 27 December fetch, down 84 (1.1%) from 7,345 on 19 December. The page still has no as-of timestamp; the unlabeled 0.1% badge is not a confirmed day-over-day move. AltIndex's 26 December earnings-calendar snapshot also lists 7,261, down 10.3% over three months. Mix over the past six months is unchanged: Service & Vehicle 28%, Sales & Delivery 14%, Recruiting & People 8%, Engineering 7%, Autonomy & Robotaxi 6%, Manufacturing 4%. A careers-site tracker showed 8,408 open Tesla jobs on 26 December, versus about 8,450 last week. Engineering and autonomy remain a small share of openings while the company-wide LinkedIn count keeps falling.",
+          "date": "2026-12-27",
+          "category": "Job Postings",
+          "status": "negative",
+          "sentiment": {
+            "headline": "neutral",
+            "reality": "negative",
+            "confidence": "low",
+            "rationale": "AltIndex still describes hiring as relatively stable, but the tracked LinkedIn count fell again from 7,345 to 7,261."
+          },
+          "evidence": {
+            "positive_signals": [
+              "AltIndex LinkedIn headcount remains 95,734, up 4.8% over three months",
+              "Engineering is still 7% of the mix and Autonomy & Robotaxi is still 6%"
+            ],
+            "negative_signals": [
+              "LinkedIn postings fell from 7,345 on 19 December to 7,261 on 27 December",
+              "Three-month LinkedIn posting trend is down 9.2% to 10.3% depending on the AltIndex page",
+              "Careers-site tracker count eased from about 8,450 to 8,408"
+            ],
+            "key_metrics": {
+              "actual": "7,261 LinkedIn postings",
+              "target": "Hold or rebuild from the 19 December count of 7,345",
+              "trajectory": "Down 84 week over week after last week's 1,120 drop from 8,465"
+            }
+          },
+          "source": "https://altindex.com/ticker/tsla/job-posts",
+          "impact": "medium"
+        },
+        {
+          "title": "Robot-training listings at 177, down from 183 on 20 Dec",
+          "description": "RobotTraining.jobs counted 177 Tesla robot-training roles on 25 December, down from 183 at the 20 December week close and from a 6 December high of 204. Over 28 November to 25 December Tesla posted 52 listings and removed 71. Mix: 104 Robot Fleet Operations (58.8%), 58 AV and drone operators (32.8%), and 15 Data and Demonstration Collection roles (8.5%). A separate Optimus operator page listed 14 open data-collection postings in 9 US locations. Last week's dashboard item was 22 Optimus data-collection roles, so the data-collection slice is smaller on this week's tracker, though the two counts may not use the same city-versus-role method.",
+          "date": "2026-12-25",
+          "category": "Job Postings",
+          "status": "negative",
+          "sentiment": {
+            "headline": "neutral",
+            "reality": "negative",
+            "confidence": "low",
+            "rationale": "The tracker page is a factual daily count, and the open robot-training total fell from 183 on 20 December to 177 on 25 December."
+          },
+          "evidence": {
+            "positive_signals": [
+              "Tesla still had 177 open robot-training roles, 2nd among tracked employers",
+              "Data and Demonstration Collection roles still posted a $35/hr median versus $30/hr at other employers"
+            ],
+            "negative_signals": [
+              "Open robot-training roles fell from 183 on 20 December to 177 on 25 December",
+              "28-day window: 52 new listings versus 71 removals",
+              "Data and Demonstration Collection is 15 roles, below last week's 22 Optimus data-collection count"
+            ],
+            "key_metrics": {
+              "actual": "177 robot-training roles; 15 data-collection roles",
+              "target": "Hold the 20 December week-close of 183",
+              "trajectory": "Down from 204 on 6 December and 183 on 20 December"
+            }
+          },
+          "source": "https://robottraining.jobs/research/tesla-optimus-hiring-data",
+          "impact": "medium"
+        }
+      ],
+      "trends": [
+        "Cybercab Production: First private Cybercab delivered in Austin; ownership still geofenced and invite-only",
+        "FSD Country Approvals: Germany recognized Dutch TAD approval and Switzerland approved TAD; EU-wide validity still not in force",
+        "FSD v15 Software: FSD v15.2 is Early Access only; HW4 v15.1.6 is expanding but still short of a confirmed wide release",
+        "Optimus Production: Germany cleared Tesla to buy EMAG machine-tool assets; the deal has not closed and output is still undisclosed"
+      ]
+    },
     {
       "weekOf": "2026-12-14",
       "keyChanges": [
@@ -17834,6 +18364,12 @@
           "count": 7345,
           "note": "AltIndex live count of Tesla active LinkedIn job postings was 7,345 on the 2026-12-19 fetch (page has no as-of timestamp; unlabeled 12.1% badge is not a confirmed day-over-day). -1,120 / -13.2% vs 8,465 on 2026-12-12. Mix: Service & Vehicle 28%, Sales & Delivery 14%, Engineering 7%, Autonomy & Robotaxi 6%. Page text says down 6.9% over three months.",
           "source": "https://altindex.com/ticker/tsla/job-posts"
+        },
+        {
+          "date": "2026-12-27",
+          "count": 7261,
+          "note": "AltIndex live count of Tesla active LinkedIn job postings was 7,261 on the 2026-12-27 fetch (page has no as-of timestamp; unlabeled 0.1% badge is not a confirmed day-over-day). -84 / -1.1% vs 7,345 on 2026-12-19. Mix: Service & Vehicle 28%, Sales & Delivery 14%, Recruiting & People 8%, Engineering 7%, Autonomy & Robotaxi 6%, Manufacturing 4%. AltIndex earnings-calendar snapshot updated 2026-12-26 also lists 7,261.",
+          "source": "https://altindex.com/ticker/tsla/job-posts"
         }
       ]
     },
@@ -17867,6 +18403,12 @@
         },
         {
           "date": "2026-12-19",
+          "count": 1407,
+          "note": "City sighting-floor sum 1407: 1351 unsupervised/mixed + 56 safety-monitor. Includes Bay Area safety-monitor service. Not an official Tesla dispatch census and not the Texas authorization roster. Miami 103 (as of 2026-12-19); Dallas 231 (as of 2026-12-19); Houston 89 (as of 2026-12-19); Austin 789 (as of 2026-12-19); Bay Area 56 (safety-monitor, as of 2026-12-12); Orlando 11 (as of 2026-12-19); Tampa 29 (as of 2026-12-19); Fort Worth 63 (as of 2026-12-19); San Antonio 36 (as of 2026-12-19)",
+          "source": "https://robotaxitracker.com/"
+        },
+        {
+          "date": "2026-12-27",
           "count": 1407,
           "note": "City sighting-floor sum 1407: 1351 unsupervised/mixed + 56 safety-monitor. Includes Bay Area safety-monitor service. Not an official Tesla dispatch census and not the Texas authorization roster. Miami 103 (as of 2026-12-19); Dallas 231 (as of 2026-12-19); Houston 89 (as of 2026-12-19); Austin 789 (as of 2026-12-19); Bay Area 56 (safety-monitor, as of 2026-12-12); Orlando 11 (as of 2026-12-19); Tampa 29 (as of 2026-12-19); Fort Worth 63 (as of 2026-12-19); San Antonio 36 (as of 2026-12-19)",
           "source": "https://robotaxitracker.com/"
@@ -18211,6 +18753,12 @@
           "count": 2446,
           "note": "Texas authorization roster for Tesla Robotaxi LLC, not cars in service. Robotaxi Tracker permits page on 2026-12-19 shows 2,446: 1,712 Cybercab and 734 Model Y. Up 151 from 2,295 on 2026-12-11; both December 18 steps were Cybercab additions.",
           "source": "https://robotaxitracker.com/permits/texas"
+        },
+        {
+          "date": "2026-12-23",
+          "count": 2862,
+          "note": "Texas authorization roster for Tesla Robotaxi LLC, not cars in service. TeslaNorth citing FSD Database TxDMV snapshots: 2,862 on 2026-12-23 (2,128 Cybercab + 734 Model Y), up 416 from 2,446. Robotaxi Tracker permits/texas live totals were unavailable this run.",
+          "source": "https://teslanorth.com/2026/12/23/tesla-416-cybercabs-texas-driverless-registry/"
         }
       ]
     }
@@ -18284,33 +18832,17 @@
     },
     "cybercab": {
       "title": "Cybercab Production",
-      "latestUpdate": "2026-12-19",
-      "criticalNews": "Cybercab rides remain live in Austin, Dallas and Miami, but Round Rock and Pflugerville were blocked after a December 15 unoccupied crash. The Texas authorization roster rose to 2,446. Personal deliveries still have no confirmed handover. California's DMV is reviewing a Tesla driverless testing application; Bay Area service still uses a safety driver.",
+      "latestUpdate": "2026-12-27",
+      "criticalNews": "Cybercab rides remain live in Austin, Dallas, and Miami. First private Cybercab was delivered in Austin on December 23 under invite-only, geofenced terms. Tesla app 4.64.0 added Cybercab support and a drop-off flow; Tesla has not said when owners get those controls. Texas authorization roster rose to 2,862. Round Rock service is only partly restored, and 45 mph+ road limits still split the Austin zone.",
       "keyPoints": [
-        "Unoccupied Cybercab crash led Tesla to pull service from two Austin suburbs with no restart date",
-        "Authorization growth is not showing up as shorter waits or a matching city sighting floor",
-        "Personal Cybercab deliveries remain unconfirmed after the December 15 contract date",
-        "Miami launch waits and curbside friction remain unresolved in follow-up field reporting",
-        "California driverless testing is only an application under review; deployment and CPUC permits would still be required",
-        "Next milestone: Restore Round Rock and Pflugerville service, complete the first personal Cybercab handover, and get a California DMV decision on the driverless testing application."
+        "Private Cybercab ownership is invite-only, geofenced, subscription-locked, and barred from commercial robotaxi use",
+        "Texas roster growth still does not equal cars in service",
+        "Austin suburban service remains constrained after the December 15 crash",
+        "Robotaxi Tracker live fleet and permit totals were unavailable this run",
+        "App 4.64.0 drop-off controls are in a teardown; Tesla has not confirmed owner availability",
+        "Next milestone: Additional invited private deliveries before year-end, owner access to the app drop-off controls, and restoration of Round Rock/Pflugerville plus 45 mph roads."
       ],
       "timeline": [
-        {
-          "date": "2026-11-11",
-          "event": "Robotaxi hours go 24/7 in current cities, without new cars or new markets"
-        },
-        {
-          "date": "2026-11-14",
-          "event": "Invite-only Cybercab orders open at $29,990, but the car will not run without a $299 subscription"
-        },
-        {
-          "date": "2026-11-19",
-          "event": "Dallas Cybercab rides open in the existing zone, with no Tesla fleet count"
-        },
-        {
-          "date": "2026-11-26",
-          "event": "Texas roster hits 1,841, and 1,107 Cybercabs are still not riders"
-        },
         {
           "date": "2026-12-02",
           "event": "Austin Robotaxi map grows to 690 square miles; highways are still not in service"
@@ -18354,22 +18886,36 @@
         {
           "date": "2026-12-18",
           "event": "Texas roster hits 2,446 after 151 more Cybercab authorizations"
+        },
+        {
+          "date": "2026-12-19",
+          "event": "Tesla app 4.64.0 adds personal Cybercab drop-off; owners still wait for the controls"
+        },
+        {
+          "date": "2026-12-20",
+          "event": "Round Rock robotaxi rides partly return; 45 mph roads still split Austin service"
+        },
+        {
+          "date": "2026-12-23",
+          "event": "First private Cybercab delivered in Austin; ownership still geofenced and invite-only"
+        },
+        {
+          "date": "2026-12-23",
+          "event": "Texas roster hits 2,862 after 416 more Cybercab authorizations"
         }
       ]
     },
     "fsd": {
       "title": "FSD Country Approvals",
-      "latestUpdate": "2026-12-19",
-      "criticalNews": "TCMV voted on 15 December to allow an EU type-approval path for Tesla Assisted Driving. Germany voted yes. EU-wide validity is not in force until the Commission decision expected in January and the RDW conversion. Sweden says existing cars are outside the decision. Korea still has not started tests on China-built cars. Switzerland still has only an application.",
+      "latestUpdate": "2026-12-27",
+      "criticalNews": "Switzerland approved Tesla Assisted Driving on 21 December. Germany recognized the Dutch type approval on 22 December and Tesla started the German rollout. EU-wide validity still waits on the Commission decision, Official Journal publication, and RDW conversion expected in January 2027. Korea's China-built exemption is still under review. NHTSA EA26-002 and PE25-012 remain open with no new action in this window.",
       "keyPoints": [
-        "Headlines treat the committee vote as a completed EU approval",
-        "RDW's 15 December page contradicts itself on whether EU-wide validity started that day",
-        "National traffic rules can still block use after type-approval",
-        "Sweden has no date for cars already on the road",
-        "Korea's China-built exemption file is still incomplete",
-        "Switzerland's ASTRA position is still pending and the EU vote does not apply there",
-        "Fatal U.S. crash filings still hide which Tesla system was engaged",
-        "Next milestone: European Commission implementing decision, reported for January 2027, then RDW conversion of the Dutch approval and Official Journal publication."
+        "EU-wide TAD validity is still not in force after the 15 December vote",
+        "HW3 cars remain excluded from the European approval",
+        "Korea still has not cleared China-built Teslas, about 77% of the local fleet",
+        "Sweden still has no path or timeline for cars already on the road",
+        "NHTSA reduced-visibility EA26-002 and traffic-violation PE25-012 remain open",
+        "Next milestone: European Commission implementing decision authorizing RDW to grant EU-wide TAD type approval, expected January 2027, then Official Journal publication and the RDW amendment."
       ],
       "activeCountries": [
         "United States",
@@ -18385,14 +18931,6 @@
         "Japan (End 2026)"
       ],
       "timeline": [
-        {
-          "date": "2026-05-10",
-          "event": "Ireland Department of Transport confirms FSD approval talks with Tesla"
-        },
-        {
-          "date": "2026-05-15",
-          "event": "Belgium Flanders region approves 5,000km FSD pilot test"
-        },
         {
           "date": "2026-05-20",
           "event": "Lithuania approves FSD Supervised via mutual recognition"
@@ -18448,6 +18986,14 @@
           "event": "Draft Oct 6 TCMV agenda lists the Dutch Article 39 FSD request as discussion only, not a vote; Czechia recognised the same Dutch file on Sept 21"
         },
         {
+          "date": "2026-12-21",
+          "event": "Switzerland Approved Tesla Assisted Driving; Swiss Owners Still Wait for the Software"
+        },
+        {
+          "date": "2026-12-22",
+          "event": "Germany Recognized Dutch TAD Approval; National Use Starts Before the EU-Wide Act"
+        },
+        {
           "date": "2026-Summer",
           "event": "EU-wide rollout expected via mutual recognition"
         }
@@ -18474,14 +19020,13 @@
     },
     "jobPostings": {
       "title": "Job Postings",
-      "latestUpdate": "2026-12-19",
-      "criticalNews": "Company-wide LinkedIn postings were 7,345 on 19 December, down 1,120 from 8,465 on 12 December. Engineering is still 7% of the mix and autonomy/robotaxi 6%. Careers-site trackers stayed near 8,450. Tesla listed 22 Optimus data-collection roles, including leads in Robotaxi cities.",
+      "latestUpdate": "2026-12-27",
+      "criticalNews": "LinkedIn postings 7,261 on 27 December, down 84 from 7,345. Engineering still 7% of mix; autonomy/robotaxi still 6%. Robot-training listings 177 on 25 December. Careers-site tracker 8,408 on 26 December.",
       "keyPoints": [
-        "LinkedIn count dropped 13.2% in a week while careers-site trackers did not",
-        "AltIndex three-month job-post change disagrees across its own pages",
-        "Hiring mix remains service and sales, not AI or robotics",
-        "Optimus hiring visible this week is data collection, not a published engineering ramp",
-        "Next milestone: Next AltIndex LinkedIn count, plus any official Tesla AI/Optimus hiring total"
+        "Company-wide LinkedIn postings are still falling after last week's 1,120 drop",
+        "Engineering and autonomy remain a small share of openings",
+        "Robot-training listings are below the 6 December high of 204",
+        "Next milestone: Watch whether the LinkedIn count stabilizes above 7,000 and whether Optimus data-collection listings rebuild from 14-15."
       ],
       "roleTypes": [
         "AI Engineers (manipulation, world modeling, video generation)",
@@ -18506,31 +19051,29 @@
         {
           "date": "2026-09-06",
           "event": "Optimus/FSD hiring remains data-ops, depot labor, and NPI; still no production-associate or Autopilot SWE cluster"
+        },
+        {
+          "date": "2026-12-25",
+          "event": "Robot-training listings at 177, down from 183 on 20 Dec"
+        },
+        {
+          "date": "2026-12-27",
+          "event": "LinkedIn postings at 7,261, down 84 from 7,345"
         }
       ]
     },
     "optimus": {
       "title": "Optimus Production",
-      "latestUpdate": "2026-12-19",
-      "criticalNews": "Fremont Optimus remains an internal ramp with no official weekly count. Circulating 1,000- and 2,500-a-week figures are unconfirmed Kalshi claims. Staff in sensor suits are collecting training data; V3 is still unrevealed; Musk still puts a useful robot at scale around Q4 2027.",
+      "latestUpdate": "2026-12-27",
+      "criticalNews": "Fremont Optimus remains an internal early ramp with no official weekly count. Germany cleared Tesla's EMAG asset purchase on December 23; the deal has not been confirmed as closed. V3 is still unrevealed. Circulating 1,000- and 2,500-a-week figures remain unconfirmed.",
       "keyPoints": [
-        "No Tesla-confirmed weekly Optimus production number",
-        "Rumored Alpha output stays internal, with no customers to verify deliveries",
-        "V3 still unrevealed, with no price or orders",
-        "Human mocap collection shows the robot is not yet doing the filmed service-center tasks",
-        "Useful robot at scale still guided to roughly Q4 2027",
-        "Next milestone: Tesla Q4 2026 update with any official Optimus production figure; any public V3 or useful-work demo; whether a late-December Fremont stress test is confirmed."
+        "No official Tesla Optimus weekly output figure",
+        "Unconfirmed 1,000- and 2,500-a-week claims still circulating",
+        "EMAG clearance is not a closed acquisition",
+        "Optimus V3 still has no public reveal date",
+        "Next milestone: EMAG transaction close, an official Optimus production figure, or a public V3 reveal. Musk still puts a useful robot at scale around Q4 2027."
       ],
       "timeline": [
-        {
-          "date": "2026-05-09",
-          "event": "Last Model S and Model X produced at Fremont",
-          "details": "Model S 14-year run complete, Model X 11-year run complete. Production line to be converted for Optimus Gen 3 production starting late July/August 2026."
-        },
-        {
-          "date": "2026-05-13",
-          "event": "Giga Texas North Campus foundation work visible progress (drone footage)"
-        },
         {
           "date": "2026-05-Early",
           "event": "Last Model S and X production - line conversion begins"
@@ -18558,6 +19101,14 @@
         {
           "date": "2026-09-25",
           "event": "The Information reported Fremont Optimus output of several hundred a week in August; Tesla did not comment, and the robots are internal units that do not generalize"
+        },
+        {
+          "date": "2026-12-23",
+          "event": "Germany clears Tesla to buy EMAG machine-tool assets for Optimus"
+        },
+        {
+          "date": "2026-12-26",
+          "event": "Unconfirmed P Equity summary claims 1,000 Optimus a week and 10,000 built"
         },
         {
           "date": "2026-Late",
@@ -18592,8 +19143,8 @@
     },
     "productionDelivery": {
       "title": "Vehicle Production & Delivery",
-      "latestUpdate": "2026-12-19",
-      "criticalNews": "Q4 2026 production and deliveries are unpublished. Street estimates cluster around 477,000-485,000, with Goldman at about 510,000. Tesla still has no Q4 company-compiled consensus or delivery guide. China November retail weakness is already on the books; December CPCA data is not out. Europe November registrations were strong versus a weak 2025 base. Semi charging expanded in California, but Tesla still reports no Semi volume. The House sent a China-built car ban to President Trump; U.S.-built Teslas would stay on lots if it is enacted.",
+      "latestUpdate": "2026-12-27",
+      "criticalNews": "Q4 2026 production and deliveries remain unpublished. Street consensus clusters around 477,000-479,600, with bank estimates from about 482,500 to 510,000. ACEA November Europe registrations were 38,923, up 70.7%. Semi software 2026.44.25.9 added fleet preconditioning and Indiana opened its first Semi Megacharger; Tesla still reports no Semi volume. China December CPCA data is not out.",
       "totalProduction": "10,224,271",
       "totalDeliveries": "10,150,606",
       "quarterlyData": [
@@ -18903,15 +19454,13 @@
     },
     "terafab": {
       "title": "Terafab In-House Chip Manufacturing",
-      "latestUpdate": "2026-12-19",
-      "criticalNews": "Grimes County Terafab remains in early civil work: cleared land, access roads, and a concrete pad, with county permits still in review. Texas awarded Tesla a $40 million grant for the Giga Texas research fab and put that Austin learning facility at $8 billion, more than double Musk's April estimate. No test chip, production tool, or groundwater permit was announced this week.",
+      "latestUpdate": "2026-12-27",
+      "criticalNews": "Tesla said on December 19 that construction began in 2026 on the $8 billion Giga Texas semiconductor research fab. No production start date, wafer output, or tool-install milestone was given. Last week Texas recorded the $8 billion figure, a $40 million grant, and satellite images of land clearing without a fab shell.",
       "keyPoints": [
-        "Austin research-fab cost now stated at $8 billion versus Musk's April $3 billion-ish figure, with scope not reconciled",
-        "Grimes County site still shows clearing and a concrete pad, not a fab building",
-        "County permits and the concrete-plant air registration remain pending",
-        "No disclosed industrial groundwater permit and no published water-use volume",
-        "Road-survey and escrow records required by the June road agreement are still not public",
-        "Next milestone: County and TCEQ decisions on Terafab construction and concrete-batch-plant permits; Austin research-fab equipment commissioning in the first half of 2027 and a first test chip around June 2027."
+        "Company post confirms construction start but still gives no production date",
+        "Last week's satellite images showed land clearing and a concrete structure, still no fab shell",
+        "Optimus factory on the same campus still has no dollar figure",
+        "Next milestone: Visible fab shell, tool install, or a stated production start date for the Giga Texas research fab."
       ],
       "timeline": [
         {
@@ -18944,6 +19493,10 @@
         {
           "date": "2026-09-23",
           "event": "Grimes County judge said Abbott's data-center permit freeze does not cover Terafab; Abbott's office and TCEQ did not confirm an exemption"
+        },
+        {
+          "date": "2026-12-21",
+          "event": "Tesla says Giga Texas chip-fab construction began in 2026; no production date"
         }
       ],
       "risks": [
@@ -19014,16 +19567,14 @@
     },
     "fsdv15": {
       "title": "FSD v15 Software",
-      "latestUpdate": "2026-12-19",
-      "criticalNews": "FSD v15.1.1\u2013v15.1.3 reached HW4 Model 3, Model Y, and Cybertruck owners with the Holiday Update, still short of a confirmed wide release. HW3 remains on v14.3 Lite. Model S and Model X still have no v15. Tesla's safety-report counter is past 19 billion supervised miles.",
+      "latestUpdate": "2026-12-27",
+      "criticalNews": "AI4 Model S and X joined FSD v15 via v15.1.6; v15.2 with Tap to Go and Grok controls is Early Access only; HW4 v15.1.6 is expanding but not a confirmed wide release; HW3 stays on v14.3 Lite.",
       "keyPoints": [
-        "Musk's December wide-release promise is still unmet as of 19 December",
-        "v15.1.2 and v15.1.3 shipped without documented driving-note changes",
-        "HW3 remains capped at v14.3 Lite with no v15 announcement",
-        "Model S and Model X still excluded; only an engineer hint of S/X v15 before Christmas",
-        "25x critical-intervention claim still has no published base rate",
-        "Point-to-drive still missing from v15.1 builds",
-        "Next milestone: Confirmed wide release of FSD v15 to eligible HW4 cars; a v15 build for Model S/X; any HW3 path beyond v14.3 Lite; point-to-drive."
+        "v15.2 Tap to Go and Grok controls are still Early Access, not fleet-wide",
+        "TeslaFi share of 12.3% on v15.1.6 is still short of a wide release",
+        "HW3 cars remain on v14.3 Lite with no v15 build",
+        "FSD is still Supervised; Grok voice start does not remove driver responsibility",
+        "Next milestone: Wide release of a current HW4 v15 build (v15.1.6 or v15.2) beyond Early Access, plus any HW3 v15 or hardware-upgrade path."
       ],
       "timeline": [
         {
@@ -19053,6 +19604,18 @@
         {
           "date": "2026-09-23",
           "event": "FSD v14.3.10 widened on firmware 2026.27.11 with unchanged v14.3.9 notes; false camera-service alerts on v14.3.9 are a Tesla-acknowledged bug"
+        },
+        {
+          "date": "2026-12-23",
+          "event": "AI4 Model S and Model X start receiving FSD v15.1.6; HW3 S/X stay on v14.3 Lite"
+        },
+        {
+          "date": "2026-12-26",
+          "event": "FSD v15.2 adds Tap to Go and Grok Self-Driving controls; still Early Access only"
+        },
+        {
+          "date": "2026-12-26",
+          "event": "FSD v15.1.6 rollout accelerates on HW4; still short of a confirmed wide release"
         }
       ]
     }

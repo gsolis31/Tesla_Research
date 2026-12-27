@@ -1,0 +1,234 @@
+{
+  "categoryKey": "productionDelivery",
+  "date": "2026-12-27",
+  "filed": 2,
+  "skipReason": null,
+  "status": "ok",
+  "searchLog": {
+    "queries": [
+      {
+        "q": "Tesla Q4 2026 production deliveries IR consensus December 2026",
+        "tool": "web_search",
+        "hits": 5
+      },
+      {
+        "q": "Tesla China December 2026 CPCA sales deliveries",
+        "tool": "web_search",
+        "hits": 5
+      },
+      {
+        "q": "Tesla Q4 2026 delivery estimates Goldman Morgan Stanley December 2026",
+        "tool": "web_search",
+        "hits": 5
+      },
+      {
+        "q": "Tesla IR company-compiled Q4 2026 delivery consensus site:ir.tesla.com",
+        "tool": "web_search",
+        "hits": 5
+      },
+      {
+        "q": "Tesla Semi production volume December 2026 deliveries",
+        "tool": "web_search",
+        "hits": 5
+      },
+      {
+        "q": "Tesla Europe December 2026 registrations China-built car ban Trump Tesla",
+        "tool": "web_search",
+        "hits": 5
+      }
+    ],
+    "fetched": [
+      {
+        "url": "https://www.fool.com/investing/2026/12/24/wall-street-expects-tesla-to-deliver-about-479-600-vehicles-in-q4-this-is-the-number-that-would-make-2026-a-record-year/",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://premarketletter.com/en-us/tesla-q4-2026-deliveries-preview",
+        "kept": false,
+        "reason": "secondary preview; used only as corroboration of consensus range"
+      },
+      {
+        "url": "https://teslanewswire.com/articles/goldman-sachs-tesla-q4-2026-deliveries-510000-vs-477000-consensus-neutral-360-target-dec-9-2026",
+        "kept": false,
+        "reason": "Dec. 12 Goldman recap, outside date window"
+      },
+      {
+        "url": "https://admiralmarkets.com/analytics/traders-blog/tesla-q4-2026-deliveries",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://www.vantagemarkets.com/market-analysis/tsla-stock-tesla-monthly-outlook-key-levels/",
+        "kept": false,
+        "reason": "Dec. 14 stock outlook, outside date window"
+      },
+      {
+        "url": "https://247wallst.com/investing/2026/12/24/wall-street-is-split-down-the-middle-on-whether-tesla-breaks-its-2023-record/",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://driveteslacanada.ca/news/tesla-q4-2026-delivery-forecast-ubs/",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://statesherald.com/business/companies/tesla-needs-483901-q4-deliveries-to-set-an-annual-record/",
+        "kept": false,
+        "reason": "secondary recap of the same bank estimates"
+      },
+      {
+        "url": "https://cnevpost.com/2026/12/02/tesla-china-nov-2026-wholesale-sales/",
+        "kept": false,
+        "reason": "seenUrl / November China data already on the books"
+      },
+      {
+        "url": "https://cnevpost.com/2026/12/08/tesla-china-retail-shanghai-plant-exports-nov-2026/",
+        "kept": false,
+        "reason": "seenUrl / November China retail already on the books"
+      },
+      {
+        "url": "https://www.scmp.com/business/china-business/article/3377414/tesla-posts-sales-rebound-china-easing-downturn-concern-worlds-largest-ev-market",
+        "kept": false,
+        "reason": "Dec. 9 November China recap, outside date window"
+      },
+      {
+        "url": "https://www.washingtonpost.com/technology/2026/12/22/elon-musk-is-ready-transform-trucking-will-it-work/",
+        "kept": false,
+        "reason": "paywalled Semi feature; no official Tesla volume figure"
+      },
+      {
+        "url": "https://shattered.io/tesla-europe-registrations-jump-71-percent-38923-november-acea-dec-22/",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://teslanorth.com/2026/12/22/tesla-europe-november-2026-registrations/",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://www.investing.com/news/stock-market-news/us-house-votes-overwhelmingly-to-approve-chinese-car-ban-5093220",
+        "kept": false,
+        "reason": "Dec. 17 House vote already filed last week"
+      },
+      {
+        "url": "https://electrek.co/2026/12/01/tesla-semi-delivery-roadex-america-port-drayage/",
+        "kept": false,
+        "reason": "Dec. 1 RoadEx delivery; seenUrl teslanorth.com/2026/12/01/roadex-first-four-tesla-semis"
+      },
+      {
+        "url": "https://www.linkedin.com/posts/jasonroycht_less-than-30-days-left-in-2026-tesla-semi-activity-7534636843825475584-lxE3",
+        "kept": false,
+        "reason": "Dec. 4 LinkedIn tally, outside date window; not an official Tesla volume"
+      },
+      {
+        "url": "https://carnewschina.com/2026/12/08/byd-outsold-tesla-in-four-european-markets-in-november-2026/",
+        "kept": false,
+        "reason": "Dec. 8 country-level November recap, outside date window"
+      },
+      {
+        "url": "https://www.automotiveworld.com/news/tesla-leans-on-shanghai-exports-as-china-demand-weakens/",
+        "kept": false,
+        "reason": "Dec. 9 November China recap, outside date window"
+      },
+      {
+        "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066738/exhibit9914.htm",
+        "kept": false,
+        "reason": "Q3 2026 8-K, outside date window"
+      },
+      {
+        "url": "https://ir.tesla.com/_flysystem/s3/sec/000162828026046717/tsla-20260702-gen.pdf",
+        "kept": false,
+        "reason": "Q2 2026 P&D filing, outside date window"
+      },
+      {
+        "url": "https://ir.tesla.com/_flysystem/s3/sec/000162828026049213/tsla-20260722-gen.pdf",
+        "kept": false,
+        "reason": "Q2 2026 earnings 8-K, outside date window"
+      },
+      {
+        "url": "https://ir.tesla.com/_flysystem/s3/sec/000162828026022956/tsla-20260402-gen.pdf",
+        "kept": false,
+        "reason": "Q1 2026 P&D filing, outside date window"
+      }
+    ],
+    "considered": [
+      {
+        "title": "JPMorgan lifts Q4 delivery estimate to 496,000; consensus still short of a record year",
+        "url": "https://247wallst.com/investing/2026/12/24/wall-street-is-split-down-the-middle-on-whether-tesla-breaks-its-2023-record/",
+        "decision": "file",
+        "reason": "new Dec. 21-22 bank revisions in date window; Tesla Q4 print still unpublished"
+      },
+      {
+        "title": "ACEA: Tesla Europe registrations hit 38,923 in November, up 70.7%",
+        "url": "https://teslanorth.com/2026/12/22/tesla-europe-november-2026-registrations/",
+        "decision": "file",
+        "reason": "ACEA regional bulletin dated Dec. 22; not in recentKeyChanges or seenUrls"
+      },
+      {
+        "title": "Morgan Stanley lifts Q4 delivery forecast to 485,000, still short of a record year",
+        "url": "https://unhidea.com/en/articles/morgan-stanley-eu-member-states-support-pan-european-fsd-058c439d",
+        "decision": "skip",
+        "reason": "same title + category as last week's keyChange"
+      },
+      {
+        "title": "House sends China-built car ban to Trump; U.S.-built Teslas stay on lots",
+        "url": "https://www.investing.com/news/stock-market-news/us-house-votes-overwhelmingly-to-approve-chinese-car-ban-5093220",
+        "decision": "skip",
+        "reason": "last-week recap; no in-window signature or veto found"
+      },
+      {
+        "title": "Tesla China November wholesale and retail sales",
+        "url": "https://cnevpost.com/2026/12/08/tesla-china-retail-shanghai-plant-exports-nov-2026/",
+        "decision": "skip",
+        "reason": "seenUrl; December CPCA data not published"
+      },
+      {
+        "title": "Washington Post: Tesla Semi rollout still slow and sporadic",
+        "url": "https://www.washingtonpost.com/technology/2026/12/22/elon-musk-is-ready-transform-trucking-will-it-work/",
+        "decision": "skip",
+        "reason": "feature recap; Tesla still reports no Semi volume, already in criticalNews"
+      },
+      {
+        "title": "Goldman sees 510K Tesla Q4 deliveries vs 477K consensus",
+        "url": "https://teslanewswire.com/articles/goldman-sachs-tesla-q4-2026-deliveries-510000-vs-477000-consensus-neutral-360-target-dec-9-2026",
+        "decision": "skip",
+        "reason": "Dec. 12 recap, outside date window; Goldman figure already in criticalNews"
+      }
+    ],
+    "metricCandidates": [
+      {
+        "series": "quarterlyData",
+        "count": 477000,
+        "decision": "reject",
+        "reason": "Visible Alpha consensus, not an official Tesla Q4 production or delivery number"
+      },
+      {
+        "series": "quarterlyData",
+        "count": 479600,
+        "decision": "reject",
+        "reason": "Motley Fool / Visible Alpha consensus variant; not an official Tesla print"
+      },
+      {
+        "series": "quarterlyData",
+        "count": 496000,
+        "decision": "reject",
+        "reason": "JPMorgan estimate, not an official Tesla Q4 delivery number"
+      },
+      {
+        "series": "quarterlyData",
+        "count": 38923,
+        "decision": "reject",
+        "reason": "ACEA November Europe registrations, not quarterly production or deliveries"
+      },
+      {
+        "series": "quarterlyData",
+        "count": 50,
+        "decision": "reject",
+        "reason": "community Semi tracker confirmed-delivered count; Tesla reports no official Semi volume"
+      }
+    ]
+  }
+}

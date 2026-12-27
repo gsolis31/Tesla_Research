@@ -1,0 +1,235 @@
+{
+  "categoryKey": "aiChip",
+  "date": "2026-12-27",
+  "filed": 0,
+  "skipReason": "No AI5 or AI6 tape-out, yield, sample, or shipment in the date window. Cars stay on AI4. Closest in-window items were a Samsung strategy recap with no new Tesla chip milestone, Terafab grant stories owned by terafab, and recaps of already-seen AI4.5 and Synopsys news.",
+  "status": "empty",
+  "searchLog": {
+    "queries": [
+      {
+        "q": "Tesla AI5 AI6 chip news December 2026 site:teslarati.com OR site:teslanorth.com OR site:teslaoracle.com",
+        "tool": "web_search",
+        "hits": 5
+      },
+      {
+        "q": "Tesla AI5 AI6 Samsung TSMC 2nm foundry December 2026",
+        "tool": "web_search",
+        "hits": 5
+      },
+      {
+        "q": "Tesla Dojo AI chip Synopsys SoC December 2026",
+        "tool": "web_search",
+        "hits": 5
+      },
+      {
+        "q": "Tesla AI6 tape-out Samsung 2nm December 19-27 2026",
+        "tool": "web_search",
+        "hits": 5
+      },
+      {
+        "q": "Tesla AI5 AI6 chip news December 20 21 22 23 24 25 26 2026",
+        "tool": "web_search",
+        "hits": 5
+      },
+      {
+        "q": "Tesla Dojo 3 chip OR AI5 volume production OR Samsung Taylor Tesla yield December 2026 after:2026-12-18",
+        "tool": "web_search",
+        "hits": 5
+      }
+    ],
+    "fetched": [
+      {
+        "url": "https://teslanorth.com/2026/12/02/tesla-scraps-ai45-self-driving-chip-report/",
+        "kept": false,
+        "reason": "seenUrl / before date window"
+      },
+      {
+        "url": "https://teslanorth.com/2026/12/03/tesla-2026-shareholder-meeting-transcript-what-elon-musk-said/",
+        "kept": false,
+        "reason": "before date window; AI5 Q2 2027 volume hope already prior-week context"
+      },
+      {
+        "url": "https://teslanorth.com/2026/12/09/spacex-starlink-custom-chips-synopsys/",
+        "kept": false,
+        "reason": "seenUrl / Synopsys SoC milestone already in criticalNews"
+      },
+      {
+        "url": "https://teslanorth.com/2026/10/01/tesla-ai5-ai6-ram-cut/",
+        "kept": false,
+        "reason": "before date window"
+      },
+      {
+        "url": "https://www.teslarati.com/tesla-eyes-ai5-chip-exclusive-optimus-trait-not-needed-self-driving/",
+        "kept": false,
+        "reason": "before date window"
+      },
+      {
+        "url": "https://finance.yahoo.com/technology/ai/articles/musk-says-tesla-ai5-chip-173457562.html",
+        "kept": false,
+        "reason": "before date window; Dec 3 shareholder recap"
+      },
+      {
+        "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=277083",
+        "kept": false,
+        "reason": "before date window; September AI5 prototype production"
+      },
+      {
+        "url": "https://wccftech.com/tesla-pulls-2nm-ai-chip-production-onto-us-soil-splits-ai6-ai6-5-between-samsung-tsmc/",
+        "kept": false,
+        "reason": "before date window"
+      },
+      {
+        "url": "https://www.koreajoongangdaily.com/business/musk-confirms-samsung-tsmc-to-produce-future-ai6-chips/12606378",
+        "kept": false,
+        "reason": "before date window"
+      },
+      {
+        "url": "https://www.cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html",
+        "kept": false,
+        "reason": "before date window; Samsung Texas capex, no Tesla chip milestone"
+      },
+      {
+        "url": "https://www.investing.com/news/transcripts/earnings-call-transcript-synopsys-tops-q4-2026-forecasts-shares-jump-after-hours-93CH-5075008",
+        "kept": false,
+        "reason": "before date window; Synopsys Tesla SoC already in criticalNews"
+      },
+      {
+        "url": "https://www.theglobeandmail.com/investing/markets/markets-news/motley/9208252/synopsys-snps-q4-2026-earnings-call-transcript/",
+        "kept": false,
+        "reason": "before date window; Synopsys recap"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=HuN0vGI3xok",
+        "kept": false,
+        "reason": "before date window; Dec 3 shareholder meeting"
+      },
+      {
+        "url": "https://www.reuters.com/business/autos-transportation/musk-says-tesla-may-tape-out-next-generation-ai6-chips-december-2026-03-19/",
+        "kept": false,
+        "reason": "fetch failed 401; March 2026 AI6 December tape-out hope, before window"
+      },
+      {
+        "url": "https://eletric-vehicles.com/tesla/musk-details-ai6-and-ai6-5-chip-performance-and-production-plans/",
+        "kept": false,
+        "reason": "before date window; April AI6 December tape-out target"
+      },
+      {
+        "url": "https://biz.heraldcorp.com/article/10977970",
+        "kept": false,
+        "reason": "in window but no Tesla tape-out, yield, sample, or shipment"
+      },
+      {
+        "url": "https://news.jkn.co.kr/editions/english/post/1191906",
+        "kept": false,
+        "reason": "in window Samsung strategy recap; no new Tesla chip milestone"
+      },
+      {
+        "url": "https://www.etoday.co.kr/news/view/2663579",
+        "kept": false,
+        "reason": "in window; Taylor 1 still preparing Tesla chip supply, 2nm yield still being checked"
+      },
+      {
+        "url": "https://theelectricviking.com/tesla-s-most-powerful-ai5-chip-reserved-for-optimus-robot-not-cars-confirms-musk/",
+        "kept": false,
+        "reason": "in-window recap of November AI5-to-Optimus statement"
+      },
+      {
+        "url": "https://evxl.co/2026/12/19/tesla-texas-40-million-grant-giga-texas-chip-research-fab/",
+        "kept": false,
+        "reason": "Terafab / Abbott grant \u2014 terafab ownership"
+      },
+      {
+        "url": "https://www.akm.ru/eng/news/south-korean-samsung-electronics-has-signed-an-agreement-with-tesla-for-16-5-billion/",
+        "kept": false,
+        "reason": "stale recycle of 2025 Samsung-Tesla deal"
+      },
+      {
+        "url": "https://ytcjzk.com/en/article/22350",
+        "kept": false,
+        "reason": "AI4.5 recap; original seenUrl teslanorth 2026-12-02"
+      },
+      {
+        "url": "https://www.tparts.com/blogs/tesla-latest-news/tesla-reportedly-weighs-intel-as-a-backup-ai-chip-supplier-if-terafab-falls-behind",
+        "kept": false,
+        "reason": "undated Information recap; no announced Intel order; Terafab contingency"
+      },
+      {
+        "url": "https://www.rdworldonline.com/texas-awards-tesla-40m-grant-for-8b-semiconductor-rd-fab-at-gigafactory-texas/",
+        "kept": false,
+        "reason": "Terafab / Abbott grant \u2014 terafab ownership"
+      },
+      {
+        "url": "https://www.tomshardware.com/tech-industry/semiconductors/teslas-r-and-d-terafab-chip-fab-cost-jumps-167-percent-to-usd8-billion-in-under-eight-months-massive-2-million-square-foot-fab-is-larger-than-americas-largest-chip-research-complex",
+        "kept": false,
+        "reason": "Terafab construction / Abbott grant \u2014 terafab ownership"
+      },
+      {
+        "url": "https://heyday.news/articles/samsung-texas-chip-investment-133-billion-taylor-fabs-8bc53ee9",
+        "kept": false,
+        "reason": "before date window; Dec 17 Samsung Texas recap"
+      },
+      {
+        "url": "https://www.senmoney.co.kr/news/articleView.html?idxno=39650",
+        "kept": false,
+        "reason": "hiring anecdote; jobPostings / thin secondary sourcing"
+      }
+    ],
+    "considered": [
+      {
+        "title": "Samsung DS strategy meeting: Taylor 1 ramp for Tesla AI6",
+        "url": "https://biz.heraldcorp.com/article/10977970",
+        "decision": "skip",
+        "reason": "in window, but no AI5/AI6 tape-out, yield figure, sample, or shipment; mass production still next year"
+      },
+      {
+        "title": "Samsung Foundry Taylor plant scheduled to produce Tesla AI6",
+        "url": "https://news.jkn.co.kr/editions/english/post/1191906",
+        "decision": "skip",
+        "reason": "strategy recap; 2nm mass production for major clients still H2 2027; no Tesla milestone this week"
+      },
+      {
+        "title": "Samsung Taylor 1 Tesla chip supply prep and 2nm yield check",
+        "url": "https://www.etoday.co.kr/news/view/2663579",
+        "decision": "skip",
+        "reason": "yield still being stabilized; no new Tesla sample or volume number"
+      },
+      {
+        "title": "Texas $40M grant for $8B Giga Texas chip research fab",
+        "url": "https://www.tomshardware.com/tech-industry/semiconductors/teslas-r-and-d-terafab-chip-fab-cost-jumps-167-percent-to-usd8-billion-in-under-eight-months-massive-2-million-square-foot-fab-is-larger-than-americas-largest-chip-research-complex",
+        "decision": "skip",
+        "reason": "Terafab construction / Abbott grant \u2192 terafab"
+      },
+      {
+        "title": "Tesla reportedly weighs Intel as backup AI chip supplier",
+        "url": "https://www.tparts.com/blogs/tesla-latest-news/tesla-reportedly-weighs-intel-as-a-backup-ai-chip-supplier-if-terafab-falls-behind",
+        "decision": "skip",
+        "reason": "no new primary source or order; Terafab contingency; prior Intel mystery-chip URL already seen"
+      },
+      {
+        "title": "Tesla cuts off AI4.5 chip",
+        "url": "https://ytcjzk.com/en/article/22350",
+        "decision": "skip",
+        "reason": "recap of seenUrl AI4.5 cancellation; no new Tesla confirmation"
+      },
+      {
+        "title": "AI5 reserved for Optimus, cars stay on AI4",
+        "url": "https://theelectricviking.com/tesla-s-most-powerful-ai5-chip-reserved-for-optimus-robot-not-cars-confirms-musk/",
+        "decision": "skip",
+        "reason": "in-window recap of November Musk statement; cars still on AI4"
+      },
+      {
+        "title": "Synopsys Tesla final SoC milestone in under 12 months",
+        "url": "https://teslanorth.com/2026/12/09/spacex-starlink-custom-chips-synopsys/",
+        "decision": "skip",
+        "reason": "seenUrl / last-week criticalNews; no production date"
+      },
+      {
+        "title": "AI6 December tape-out still unconfirmed",
+        "url": "https://eletric-vehicles.com/tesla/musk-details-ai6-and-ai6-5-chip-performance-and-production-plans/",
+        "decision": "skip",
+        "reason": "searched this week; no report that AI6 taped out in the Dec 19-27 window"
+      }
+    ],
+    "metricCandidates": []
+  }
+}

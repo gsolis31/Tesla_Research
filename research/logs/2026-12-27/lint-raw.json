@@ -1,0 +1,166 @@
+{
+  "date": "2026-12-27",
+  "errorCount": 0,
+  "warningCount": 8,
+  "files": [
+    {
+      "path": "/agent/repos/Tesla_Research/research/raw/findings-cybercab.json",
+      "category": "cybercab",
+      "status": "ok",
+      "filed": 3,
+      "skipReason": null,
+      "errorCount": 0,
+      "warningCount": 1,
+      "issues": [
+        {
+          "level": "warning",
+          "code": "COVERAGE_GAP",
+          "message": "scout listed unmatched story: Tesla app 4.64.0 adds personal Cybercab support and a Banish-style drop-off flow",
+          "category": "cybercab",
+          "title": "Tesla app 4.64.0 adds personal Cybercab support and a Banish-style drop-off flow",
+          "path": "/agent/repos/Tesla_Research/research/raw/findings-cybercab.json"
+        }
+      ]
+    },
+    {
+      "path": "/agent/repos/Tesla_Research/research/raw/findings-fsd.json",
+      "category": "fsd",
+      "status": "ok",
+      "filed": 2,
+      "skipReason": null,
+      "errorCount": 0,
+      "warningCount": 3,
+      "issues": [
+        {
+          "level": "warning",
+          "code": "MORE_NEGATIVE_THAN_STATUS",
+          "message": "4 negative vs 3 positive signals but status=positive",
+          "category": "fsd",
+          "title": "Switzerland Approved Tesla Assisted Driving; Swiss Owners Still Wait for the Software",
+          "path": "/agent/repos/Tesla_Research/research/raw/findings-fsd.json"
+        },
+        {
+          "level": "warning",
+          "code": "MORE_NEGATIVE_THAN_STATUS",
+          "message": "5 negative vs 3 positive signals but status=positive",
+          "category": "fsd",
+          "title": "Germany Recognized Dutch TAD Approval; National Use Starts Before the EU-Wide Act",
+          "path": "/agent/repos/Tesla_Research/research/raw/findings-fsd.json"
+        },
+        {
+          "level": "warning",
+          "code": "COVERAGE_GAP",
+          "message": "scout listed unmatched story: Switzerland approves Tesla Assisted Driving and rollout starts",
+          "category": "fsd",
+          "title": "Switzerland approves Tesla Assisted Driving and rollout starts",
+          "path": "/agent/repos/Tesla_Research/research/raw/findings-fsd.json"
+        }
+      ]
+    },
+    {
+      "path": "/agent/repos/Tesla_Research/research/raw/findings-optimus.json",
+      "category": "optimus",
+      "status": "ok",
+      "filed": 2,
+      "skipReason": null,
+      "errorCount": 0,
+      "warningCount": 0,
+      "issues": []
+    },
+    {
+      "path": "/agent/repos/Tesla_Research/research/raw/findings-fsdv15.json",
+      "category": "fsdv15",
+      "status": "ok",
+      "filed": 3,
+      "skipReason": null,
+      "errorCount": 0,
+      "warningCount": 0,
+      "issues": []
+    },
+    {
+      "path": "/agent/repos/Tesla_Research/research/raw/findings-productionDelivery.json",
+      "category": "productionDelivery",
+      "status": "ok",
+      "filed": 2,
+      "skipReason": null,
+      "errorCount": 0,
+      "warningCount": 2,
+      "issues": [
+        {
+          "level": "warning",
+          "code": "COVERAGE_GAP",
+          "message": "scout listed unmatched story: Tesla Semi 2026.44.25.9 adds fleet preconditioning; Indiana's first Megacharger opens",
+          "category": "productionDelivery",
+          "title": "Tesla Semi 2026.44.25.9 adds fleet preconditioning; Indiana's first Megacharger opens",
+          "path": "/agent/repos/Tesla_Research/research/raw/findings-productionDelivery.json"
+        },
+        {
+          "level": "warning",
+          "code": "COVERAGE_GAP",
+          "message": "scout listed unmatched story: Tesla launches Powershare V2L in France, limited to late-2026 Model 3 and Model Y",
+          "category": "productionDelivery",
+          "title": "Tesla launches Powershare V2L in France, limited to late-2026 Model 3 and Model Y",
+          "path": "/agent/repos/Tesla_Research/research/raw/findings-productionDelivery.json"
+        }
+      ]
+    },
+    {
+      "path": "/agent/repos/Tesla_Research/research/raw/findings-aiChip.json",
+      "category": "aiChip",
+      "status": "empty",
+      "filed": 0,
+      "skipReason": "No AI5 or AI6 tape-out, yield, sample, or shipment in the date window. Cars stay on AI4. Closest in-window items were a Samsung strategy recap with no new Tesla chip milestone, Terafab grant stories owned by terafab, and recaps of already-seen AI4.5 and Synopsys news.",
+      "errorCount": 0,
+      "warningCount": 0,
+      "issues": []
+    },
+    {
+      "path": "/agent/repos/Tesla_Research/research/raw/findings-battery4680.json",
+      "category": "battery4680",
+      "status": "empty",
+      "filed": 0,
+      "skipReason": "No significant new 4680 output, yield, dry-electrode, or cell-line development confirmed in the date range",
+      "errorCount": 0,
+      "warningCount": 0,
+      "issues": []
+    },
+    {
+      "path": "/agent/repos/Tesla_Research/research/raw/findings-terafab.json",
+      "category": "terafab",
+      "status": "empty",
+      "filed": 0,
+      "skipReason": "No significant Terafab construction, permit, JETI, or grant development in the date range. In-window hits were recaps of the Dec 18 Austin research-fab grant or a TSMC/A&M story with only a hiring aside.",
+      "errorCount": 0,
+      "warningCount": 1,
+      "issues": [
+        {
+          "level": "warning",
+          "code": "COVERAGE_GAP",
+          "message": "scout listed unmatched story: Tesla says Texas construction began on an Optimus factory, $8B chip fab, and $10.1B solar fab",
+          "category": "terafab",
+          "title": "Tesla says Texas construction began on an Optimus factory, $8B chip fab, and $10.1B solar fab",
+          "path": "/agent/repos/Tesla_Research/research/raw/findings-terafab.json"
+        }
+      ]
+    },
+    {
+      "path": "/agent/repos/Tesla_Research/research/raw/findings-jobPostings.json",
+      "category": "jobPostings",
+      "status": "ok",
+      "filed": 2,
+      "skipReason": null,
+      "errorCount": 0,
+      "warningCount": 1,
+      "issues": [
+        {
+          "level": "warning",
+          "code": "COVERAGE_GAP",
+          "message": "scout listed unmatched story: Giga Berlin expects thousands more hires as it prepares Cybercab production; Model Y leads Europe in November",
+          "category": "jobPostings",
+          "title": "Giga Berlin expects thousands more hires as it prepares Cybercab production; Model Y leads Europe in November",
+          "path": "/agent/repos/Tesla_Research/research/raw/findings-jobPostings.json"
+        }
+      ]
+    }
+  ]
+}
