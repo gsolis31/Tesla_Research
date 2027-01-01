@@ -1,0 +1,163 @@
+{
+  "categoryKey": "terafab",
+  "date": "2027-01-01",
+  "filed": 1,
+  "skipReason": null,
+  "status": "ok",
+  "searchLog": {
+    "queries": [
+      {
+        "q": "Terafab Tesla SpaceX December 2026 OR January 2027 construction permit",
+        "tool": "web_search",
+        "hits": 10
+      },
+      {
+        "q": "site:teslarati.com OR site:teslanorth.com Terafab OR \"chip fab\" OR \"North Campus\" December 2026",
+        "tool": "web_search",
+        "hits": 8
+      },
+      {
+        "q": "site:kbtx.com Terafab December 2026 OR January 2027",
+        "tool": "web_search",
+        "hits": 8
+      },
+      {
+        "q": "\"Giga Texas\" semiconductor fab OR terafab construction December 2026 Tesla $8 billion",
+        "tool": "web_search",
+        "hits": 8
+      },
+      {
+        "q": "Terafab Grimes County OR \"Anderson-Shiro\" JETI OR Abbott OR permit late December 2026",
+        "tool": "web_search",
+        "hits": 8
+      },
+      {
+        "q": "\"Terafab\" (groundbreaking OR \"steel\" OR \"permit\" OR \"satellite\" OR water) after:2026-12-26",
+        "tool": "web_search",
+        "hits": 8
+      }
+    ],
+    "fetched": [
+      {
+        "url": "https://teslanorth.com/2026/12/28/tesla-giga-texas-chip-fab-steel-walls-drone-photos",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://theinference.org/article/terafab-s-cleared-site-is-seven-times-bigger-since-july-and-the-bill-has-grown-with-it",
+        "kept": false,
+        "reason": "Cites the Express Dec 16 Sentinel-2 reading and restates known $16.8B/$119B filings; $113B is a pound conversion, not a new commitment."
+      },
+      {
+        "url": "https://www.express.co.uk/news/us/2277651/work-starts-worlds-largest-building",
+        "kept": false,
+        "reason": "Imagery dated Dec 16, before the window. Roof claim is hedged, EUV line says delayed from 2026 to 2026, and the construction photo is Austin, not Grimes County."
+      },
+      {
+        "url": "https://www.manchestereveningnews.co.uk/news/uk-news/worlds-largest-building-elon-musk-35116707",
+        "kept": false,
+        "reason": "Same Reach copy as the Express piece, including the Dec 16 acreage and the 2026-to-2026 EUV sentence."
+      },
+      {
+        "url": "https://time.news/tesla-spacex-begin-construction-terafab-complex",
+        "kept": false,
+        "reason": "Syndication of Express, Beinsure, and La Nacion. Restates the Aug 6 announcement and a Dec 1 filing start already on the record."
+      },
+      {
+        "url": "https://www.archyde.com/tesla-spacex-begin-construction-terafab-worlds-largest-building-texas",
+        "kept": false,
+        "reason": "Page returned only the headline. Search snippet repeats an October construction start and the $16.8B/$119B figures."
+      },
+      {
+        "url": "https://beinsure.com/news/elon-musks-terafab-in-texas-could-become-the-worlds-largest-building-project",
+        "kept": false,
+        "reason": "Fetch returned no article body. Search snippet matches the same Dec 16 851-acre satellite recap."
+      },
+      {
+        "url": "https://teslanorth.com/2026/12/31/tesla-2026-year-in-review",
+        "kept": false,
+        "reason": "Tesla's year-end list only repeats the March Terafab announcement. No December construction fact."
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=5ExFRujQgZw",
+        "kept": false,
+        "reason": "Page did not return the flight notes. Search description matches the same Dec 28 Tegtmeyer observations already reported by Tesla North."
+      },
+      {
+        "url": "https://x.com/JoeTegtmeyer/status/2137623066981335263",
+        "kept": false,
+        "reason": "Post page did not return text. Tesla North embeds the Dec 28 wording and is the cited source."
+      }
+    ],
+    "considered": [
+      {
+        "title": "Giga Texas chip fab shows steel, interior walls, and water trenches",
+        "url": "https://teslanorth.com/2026/12/28/tesla-giga-texas-chip-fab-steel-walls-drone-photos",
+        "decision": "file",
+        "reason": "New Dec 28 drone observations of walls, steel on three sides, and water trenches at the Austin research fab. Not the Dec 21 construction-began item."
+      },
+      {
+        "title": "Musk's Terafab chip complex grows to 851 acres with a $113 billion price tag",
+        "url": "https://theinference.org/article/terafab-s-cleared-site-is-seven-times-bigger-since-july-and-the-bill-has-grown-with-it",
+        "decision": "skip",
+        "reason": "Secondary rewrite of Dec 16 imagery and previously filed cost figures. No new permit, payer, or shell confirmation."
+      },
+      {
+        "title": "Work starts on world's largest building",
+        "url": "https://www.express.co.uk/news/us/2277651/work-starts-worlds-largest-building",
+        "decision": "skip",
+        "reason": "Dec 16 Sentinel-2 reading published Dec 29. Acreage and a hedged roof were already circulating; the EUV sentence is garbled and the slip is older reporting."
+      },
+      {
+        "title": "World's biggest building will be nearly twice the size of Manchester city centre",
+        "url": "https://www.manchestereveningnews.co.uk/news/uk-news/worlds-largest-building-elon-musk-35116707",
+        "decision": "skip",
+        "reason": "Duplicate of the Express satellite recap."
+      },
+      {
+        "title": "Tesla and SpaceX begin construction on Terafab complex",
+        "url": "https://time.news/tesla-spacex-begin-construction-terafab-complex",
+        "decision": "skip",
+        "reason": "Content-farm restatement of the August announcement and known phase dates, not a new start this week."
+      },
+      {
+        "title": "Tesla 2026 year in review",
+        "url": "https://teslanorth.com/2026/12/31/tesla-2026-year-in-review",
+        "decision": "skip",
+        "reason": "Month-by-month recap. Terafab appears only as the March announcement."
+      },
+      {
+        "title": "KBTX Terafab section",
+        "url": "https://www.kbtx.com/news/terafab",
+        "decision": "skip",
+        "reason": "Section page. Newest listed story is the Dec 16 satellite item already in seenUrls."
+      },
+      {
+        "title": "Tesla and SpaceX expand Terafab chip project to $8B",
+        "url": "https://news.metal.com/newscontent/PSGPX6VBCV5MTYM5VW42GC2HFDGNR5L3MBEE2VA-tesla-and-spacex-expand-terafab-chip-project-to-8b-texas-grants-40m-for-500-jobs-near-austin",
+        "decision": "skip",
+        "reason": "Dec 21 rewrite of the $8 billion grant already in last week's critical news, and outside the Dec 27 window."
+      }
+    ],
+    "metricCandidates": [
+      {
+        "series": "terafabClearedAcres",
+        "count": 851,
+        "decision": "reject",
+        "reason": "Sentinel-2 cleared-acre reading dated Dec 16, republished by Express and content farms. Not a production count, and the image date is before this window."
+      },
+      {
+        "series": "terafabBuildoutCost",
+        "count": 113,
+        "decision": "reject",
+        "reason": "$113 billion is The Inference converting a previously reported pound figure. County filings already put full buildout near $119 billion. Not new committed spend."
+      },
+      {
+        "series": "gigaTexasResearchFabCost",
+        "count": 8,
+        "decision": "reject",
+        "reason": "$8 billion and the $40 million grant were recorded last week and did not change."
+      }
+    ]
+  }
+}

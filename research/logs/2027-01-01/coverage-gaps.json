@@ -1,0 +1,18 @@
+{
+  "date": "2027-01-01",
+  "status": "ok",
+  "candidates": 10,
+  "covered": 9,
+  "ignored": 0,
+  "gapCount": 1,
+  "gaps": [
+    {
+      "title": "Tesla reportedly canceling Cybertruck orders and raising Cyberbeast by $5,000",
+      "url": "https://www.teslaoracle.com/2027/01/01/tesla-tsla-is-reportedly-canceling-cybertruck-orders-pauses-the-production-line-hikes-cyberbeast-price-by-5k/",
+      "date": "2027-01-01",
+      "likelyCategory": "productionDelivery",
+      "whyItMightMatter": "Unconfirmed order cancellations plus a reported Cyberbeast hike; first Cybercab owner said the Giga Texas Cybertruck line was idle on 28 Dec",
+      "match": "gap"
+    }
+  ]
+}

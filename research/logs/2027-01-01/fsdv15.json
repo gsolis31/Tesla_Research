@@ -1,0 +1,203 @@
+{
+  "categoryKey": "fsdv15",
+  "date": "2027-01-01",
+  "filed": 3,
+  "skipReason": null,
+  "status": "ok",
+  "searchLog": {
+    "queries": [
+      {
+        "q": "Tesla FSD v15.2 OR v15.1.6 OR v15.1.7 rollout December 2026 OR January 2027",
+        "tool": "web_search",
+        "hits": 10
+      },
+      {
+        "q": "site:notateslaapp.com Tesla FSD v15 software update December 2026 OR January 2027",
+        "tool": "web_search",
+        "hits": 8
+      },
+      {
+        "q": "site:teslarati.com OR site:teslanorth.com FSD v15 OR \"full self-driving\" software update late December 2026",
+        "tool": "web_search",
+        "hits": 8
+      },
+      {
+        "q": "Tesla FSD \"billion miles\" OR HW3 \"v14.3\" OR \"v15\" wide release December 27 2026 OR January 2027",
+        "tool": "web_search",
+        "hits": 8
+      },
+      {
+        "q": "Tesla software update 2026.44.25 OR 2026.44.26 OR 2027.2 FSD release notes",
+        "tool": "web_search",
+        "hits": 8
+      },
+      {
+        "q": "Tesla FSD v15.2.1 2026.44.25.16 rollout wide release OR \"billion miles\" site:notateslaapp.com OR site:teslarati.com OR site:teslanorth.com",
+        "tool": "web_search",
+        "hits": 8
+      }
+    ],
+    "fetched": [
+      {
+        "url": "https://notateslaapp.com/news/5271/tesla-fsd-v1521-coming-before-new-year-with-speed-parking-improvements",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://teslanorth.com/2026/12/29/tesla-fsd-v15-2-1-model-y-l-speed-parking",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://teslanorth.com/2026/12/30/tesla-fsd-v15-2-1-rollout",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://teslarati.com/tesla-improving-tap-to-park-feature-among-other-complaints",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://notateslaapp.com/software-updates/version/2026.44.25.16/release-notes",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://driveteslacanada.ca/tesla-software-update-2026-44-25-16",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://notateslaapp.com/news/5277/tesla-fsd-v1521-will-include-a-new-home-charger-option-that-will-back-your-vehicle-in",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://teslanorth.com/2026/12/30/tesla-fsd-home-charger-option-garage",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://teslanorth.com/2026/12/27/tesla-fsd-railroad-crossing-musk-fix",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://notateslaapp.com/news/5284/tesla-fsd-will-soon-honk-at-other-drivers-and-pedestrians",
+        "kept": false,
+        "reason": "Coming soon with no version or date; same honk promise from 2024, not a ship"
+      },
+      {
+        "url": "https://notateslaapp.com/news/5269/tesla-fsd-v152-uses-cabin-camera-to-detect-seat-occupancy",
+        "kept": false,
+        "reason": "Single-owner anecdote, not in the v15.2 release notes"
+      },
+      {
+        "url": "https://teslanorth.com/tesla-software-update-changelog",
+        "kept": false,
+        "reason": "Living index; 2026.46.25.4 names no new FSD version beyond v15.2.1"
+      }
+    ],
+    "considered": [
+      {
+        "title": "FSD v15.2.1 starts on 2026.44.25.16 for a few HW4 cars",
+        "url": "https://teslanorth.com/2026/12/30/tesla-fsd-v15-2-1-rollout",
+        "decision": "file",
+        "reason": "New point release in the window; notes unchanged and not a confirmed wide release"
+      },
+      {
+        "title": "Phil Duan says v15.2.1 model is finalized before the new year",
+        "url": "https://notateslaapp.com/news/5271/tesla-fsd-v1521-coming-before-new-year-with-speed-parking-improvements",
+        "decision": "skip",
+        "reason": "Folded into the v15.2.1 rollout item; the ship, not the promise, is the dated fact"
+      },
+      {
+        "title": "Home charger parking option promised, absent from v15.2.1 notes",
+        "url": "https://teslanorth.com/2026/12/30/tesla-fsd-home-charger-option-garage",
+        "decision": "file",
+        "reason": "Distinct Dec 30 Duan reply; Not a Tesla App assigns it to v15.2.1, the notes do not"
+      },
+      {
+        "title": "FSD v15.2 stuck at a railroad crossing; fix not shipped",
+        "url": "https://teslanorth.com/2026/12/27/tesla-fsd-railroad-crossing-musk-fix",
+        "decision": "file",
+        "reason": "In-window software behavior on v15.2; Musk named no build"
+      },
+      {
+        "title": "Ashok says FSD auto-honk is coming soon",
+        "url": "https://notateslaapp.com/news/5284/tesla-fsd-will-soon-honk-at-other-drivers-and-pedestrians",
+        "decision": "skip",
+        "reason": "Two-word roadmap reply with no version; not a release"
+      },
+      {
+        "title": "FSD v15.2 cabin camera seatbelt warning from a phone",
+        "url": "https://notateslaapp.com/news/5269/tesla-fsd-v152-uses-cabin-camera-to-detect-seat-occupancy",
+        "decision": "skip",
+        "reason": "One owner, not in the release notes, and v15.2 itself was already filed"
+      },
+      {
+        "title": "2026.46.25.4 Holiday Update with FSD (Supervised)",
+        "url": "https://teslanorth.com/tesla-software-update-changelog",
+        "decision": "skip",
+        "reason": "Changelog row only; newest named FSD build remains v15.2.1"
+      },
+      {
+        "title": "Teslascope five-minute waves of about 12,540 then 11,330 v15.2 cars",
+        "url": "https://www.reevaalife.com/blogs/tesla-news/tesla-fsd-v15-2-rollout-model-y-cybertruck",
+        "decision": "skip",
+        "reason": "Secondary tracker waves of v15.2, already filed as early access; not a Tesla wide-release confirmation"
+      },
+      {
+        "title": "JerryRigEverything HW3 FSD refund demand",
+        "url": "https://evxl.co/2026/12/27/jerryrigeverything-tesla-apology-30000-fsd-hw3-refunds",
+        "decision": "skip",
+        "reason": "Commentary; no new Tesla software fact, and HW3 staying on v14.3 Lite is already in critical news"
+      },
+      {
+        "title": "FSD country launches and Austria block",
+        "url": "https://notateslaapp.com/news/5279/tesla-fsd-hits-speed-bump-in-austria-despite-eu-approval",
+        "decision": "skip",
+        "reason": "Country approvals belong to fsd, not fsdv15"
+      },
+      {
+        "title": "AI4 Model S and X FSD v15.1.6 holiday update",
+        "url": "https://teslanorth.com/2026/12/23/tesla-model-s-x-fsd-v15-1-6-holiday-update",
+        "decision": "skip",
+        "reason": "Already in recentKeyChanges and before the date window"
+      },
+      {
+        "title": "FSD v15.2 Tap to Go and Grok controls",
+        "url": "https://notateslaapp.com/news/5263/tesla-releases-fsd-v152-with-tap-to-drive-and-grok-fsd-controls",
+        "decision": "skip",
+        "reason": "seenUrl and recentKeyChange; no new feature beyond the later v15.2.1 build"
+      }
+    ],
+    "metricCandidates": [
+      {
+        "series": "fsdTrackerInstalls",
+        "count": 4,
+        "decision": "reject",
+        "reason": "Teslascope evening snapshot of four v15.2.1 installs on Dec 30, not a production or in-service total"
+      },
+      {
+        "series": "fsdTrackerInstalls",
+        "count": 646,
+        "decision": "reject",
+        "reason": "Not a Tesla App sample (about 11% of cars connected to that tracker) on Jan 1, not Tesla's fleet"
+      },
+      {
+        "series": "fsdTrackerInstalls",
+        "count": 176,
+        "decision": "reject",
+        "reason": "TeslaFi sample cited by Drive Tesla (1.4% of 12,261 tracked cars), not an official fleet count"
+      },
+      {
+        "series": "fsdRolloutWave",
+        "count": 12540,
+        "decision": "reject",
+        "reason": "Secondary report of a Teslascope five-minute v15.2 wave; not a new version and not a Tesla census"
+      }
+    ]
+  }
+}

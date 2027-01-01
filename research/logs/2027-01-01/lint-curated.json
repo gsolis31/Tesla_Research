@@ -1,0 +1,24 @@
+{
+  "date": "2027-01-01",
+  "errorCount": 0,
+  "warningCount": 1,
+  "file": {
+    "path": "research/findings/2027-01-01.json",
+    "category": "curated",
+    "status": "ok",
+    "filed": 25,
+    "skipReason": null,
+    "errorCount": 0,
+    "warningCount": 1,
+    "issues": [
+      {
+        "level": "warning",
+        "code": "MORE_NEGATIVE_THAN_STATUS",
+        "message": "3 negative vs 2 positive signals but status=positive",
+        "category": "fsd",
+        "title": "Tesla Opened a Paid FSD Supervised Subscription in Saudi Arabia",
+        "path": "research/findings/2027-01-01.json"
+      }
+    ]
+  }
+}

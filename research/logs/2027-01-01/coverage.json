@@ -1,0 +1,174 @@
+{
+  "date": "2027-01-01",
+  "weekOf": "2026-12-28",
+  "dateFrom": "2026-12-27",
+  "dateTo": "2027-01-01",
+  "candidates": [
+    {
+      "title": "NHTSA upgrades Tesla door-handle probe to an engineering analysis covering 3.7 million vehicles",
+      "url": "https://electrek.co/2026/12/29/nhtsa-tesla-door-handle-probe-3-7-million-cars/",
+      "date": "2026-12-29",
+      "likelyCategory": "unknown",
+      "whyItMightMatter": "PE25010 closed and EA26008 opened on nearly every US Tesla; 34 complaints, 29 alleged entrapments, Tesla incident totals confidential, recall-request stage"
+    },
+    {
+      "title": "Texas driverless roster passes 3,000 after 219 more Cybercabs",
+      "url": "https://teslanorth.com/2027/01/01/tesla-robotaxi-fleet-texas-3000-cybercabs/",
+      "date": "2027-01-01",
+      "likelyCategory": "cybercab",
+      "whyItMightMatter": "Registry at 3,081 (2,347 Cybercabs, 734 Model Ys); registered is not in service, and the estimated-mile counter was about 21.0 million"
+    },
+    {
+      "title": "MKBHD's Cybercab skips highways, heavy rain, and temperatures under 28F",
+      "url": "https://electrek.co/2026/12/30/tesla-cybercab-mkbhd-no-highways-28-degrees/",
+      "date": "2026-12-30",
+      "likelyCategory": "cybercab",
+      "whyItMightMatter": "Third private delivery still geofenced, capped at 50 mph, with a $31,380 sticker before tax and a required $299 autonomy subscription"
+    },
+    {
+      "title": "Tesla posts Q4 delivery consensus of 481,871, about 2,000 short of a record year",
+      "url": "https://teslanorth.com/2026/12/30/tesla-q4-2026-delivery-consensus-annual-record/",
+      "date": "2026-12-30",
+      "likelyCategory": "productionDelivery",
+      "whyItMightMatter": "Company-compiled 28-analyst average needs 483,901 to beat 2023; median would clear it, and storage consensus is 16.8 GWh. Deliveries not reported yet"
+    },
+    {
+      "title": "Tesla shows Optimus Gen 3 running with no teleoperation",
+      "url": "https://www.teslarati.com/tesla-optimus-gen-3-autonomous/",
+      "date": "2026-12-31",
+      "likelyCategory": "optimus",
+      "whyItMightMatter": "Official debut claims onboard cameras and compute only; on-screen disclaimer says it is not for sale and external timing is still unconfirmed"
+    },
+    {
+      "title": "Robotaxi counter passes an estimated 20 million unsupervised miles",
+      "url": "https://teslanorth.com/2026/12/30/tesla-robotaxi-counter-20-million-estimated-miles/",
+      "date": "2026-12-30",
+      "likelyCategory": "cybercab",
+      "whyItMightMatter": "Second 10 million took 27 days, but Tesla estimates pace rather than summing odometers and published safety data still stop at 18 Oct / 3.1 million miles"
+    },
+    {
+      "title": "FSD Supervised launches in Saudi Arabia at about $112 a month",
+      "url": "https://teslanorth.com/2026/12/31/tesla-fsd-saudi-arabia-launch-subscription/",
+      "date": "2026-12-31",
+      "likelyCategory": "fsd",
+      "whyItMightMatter": "First Middle East subscription market (SAR 419, no purchase option); same week Tesla only teased Thailand and Malaysia"
+    },
+    {
+      "title": "FSD engineering lead says v15.2.1 is finalized for speed and parking",
+      "url": "https://www.teslarati.com/tesla-improving-tap-to-park-feature-among-other-complaints/",
+      "date": "2026-12-29",
+      "likelyCategory": "fsdv15",
+      "whyItMightMatter": "Phil Duan said the v15.2.1 model was finalized 29 Dec, aimed at Model Y L speed and Tap to Park, and would roll out before the new year"
+    },
+    {
+      "title": "Tesla reportedly canceling Cybertruck orders and raising Cyberbeast by $5,000",
+      "url": "https://www.teslaoracle.com/2027/01/01/tesla-tsla-is-reportedly-canceling-cybertruck-orders-pauses-the-production-line-hikes-cyberbeast-price-by-5k/",
+      "date": "2027-01-01",
+      "likelyCategory": "productionDelivery",
+      "whyItMightMatter": "Unconfirmed order cancellations plus a reported Cyberbeast hike; first Cybercab owner said the Giga Texas Cybertruck line was idle on 28 Dec"
+    },
+    {
+      "title": "Musk says Cybercab terms will allow pets, not only service animals",
+      "url": "https://www.teslarati.com/tesla-cybercab-pets-rules-musk/",
+      "date": "2026-12-30",
+      "likelyCategory": "cybercab",
+      "whyItMightMatter": "Posted rider rules still ban non-service animals and Musk gave no effective date; riders would still own cleaning fees"
+    }
+  ],
+  "searchLog": {
+    "queries": [
+      {
+        "q": "Tesla site:teslarati.com December 27 OR December 28 OR December 29 OR December 30 OR December 31 2026 OR January 2027",
+        "tool": "web_search",
+        "hits": 10
+      },
+      {
+        "q": "Tesla Cybercab OR robotaxi OR FSD OR Optimus OR 4680 OR AI5 site:teslanorth.com December 2026 OR January 2027",
+        "tool": "web_search",
+        "hits": 10
+      },
+      {
+        "q": "Tesla site:teslaoracle.com December 28 OR December 29 OR December 30 OR December 31 2026 OR January 1 2027",
+        "tool": "web_search",
+        "hits": 8
+      },
+      {
+        "q": "Tesla NHTSA OR NTSB Cybercab OR FSD OR Optimus investigation December 2026 OR January 2027",
+        "tool": "web_search",
+        "hits": 8
+      },
+      {
+        "q": "Tesla Q4 2026 deliveries robotaxi FSD Optimus AI5 4680 Terafab December 28 OR December 29 OR December 30 OR December 31 2026 OR January 1 2027",
+        "tool": "web_search",
+        "hits": 10
+      },
+      {
+        "q": "Tesla Q4 2026 production deliveries site:ir.tesla.com OR site:electrek.co December 2026 January 2027",
+        "tool": "web_search",
+        "hits": 8
+      }
+    ],
+    "fetched": [
+      {
+        "url": "https://www.teslarati.com/tesla-optimus-gen-3-autonomous/",
+        "kept": true
+      },
+      {
+        "url": "https://electrek.co/2026/12/29/nhtsa-tesla-door-handle-probe-3-7-million-cars/",
+        "kept": true
+      },
+      {
+        "url": "https://www.teslaoracle.com/2027/01/01/tesla-tsla-is-reportedly-canceling-cybertruck-orders-pauses-the-production-line-hikes-cyberbeast-price-by-5k/",
+        "kept": true
+      },
+      {
+        "url": "https://www.teslarati.com/tesla-improving-tap-to-park-feature-among-other-complaints/",
+        "kept": true
+      },
+      {
+        "url": "https://www.teslaoracle.com/2026/12/29/tesla-fsd-tad-user-faces-safety-critical-intervention-after-15000-km-of-self-driving/",
+        "kept": false
+      },
+      {
+        "url": "https://teslanorth.com/2026/12/31/tesla-2026-year-in-review/",
+        "kept": false
+      },
+      {
+        "url": "https://driveteslacanada.ca/news/tesla-2026-year-in-review/",
+        "kept": false
+      },
+      {
+        "url": "https://electrek.co/2026/12/28/tesla-q4-2026-deliveries-483900-record/",
+        "kept": false
+      },
+      {
+        "url": "https://tickeron.com/blogs/tesla-tsla-faces-a-q4-delivery-test-as-valuation-and-robotaxi-timelines-collide-82316/",
+        "kept": false
+      },
+      {
+        "url": "https://victorcaballero.com/tesla-cybercab-robotaxi-weekly-update-december-31-2026/",
+        "kept": false
+      },
+      {
+        "url": "https://teslanorth.com/2027/01/01/tesla-robotaxi-fleet-texas-3000-cybercabs/",
+        "kept": true
+      },
+      {
+        "url": "https://electrek.co/2026/12/30/tesla-cybercab-mkbhd-no-highways-28-degrees/",
+        "kept": true
+      },
+      {
+        "url": "https://teslanorth.com/2026/12/30/tesla-q4-2026-delivery-consensus-annual-record/",
+        "kept": true
+      },
+      {
+        "url": "https://teslanorth.com/2026/12/30/tesla-robotaxi-counter-20-million-estimated-miles/",
+        "kept": true
+      },
+      {
+        "url": "https://teslanorth.com/2026/12/31/tesla-fsd-saudi-arabia-launch-subscription/",
+        "kept": true
+      }
+    ]
+  }
+}

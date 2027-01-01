@@ -1,0 +1,317 @@
+{
+  "categoryKey": "fsd",
+  "date": "2027-01-01",
+  "filed": 4,
+  "skipReason": null,
+  "status": "ok",
+  "searchLog": {
+    "queries": [
+      {
+        "q": "Tesla FSD Assisted Driving EU approval January 2027 Official Journal RDW",
+        "tool": "web_search",
+        "hits": 8
+      },
+      {
+        "q": "Tesla NHTSA FSD investigation EA26-002 PE25-012 December 2026 January 2027",
+        "tool": "web_search",
+        "hits": 6
+      },
+      {
+        "q": "Tesla Korea FSD China-built exemption review December 2026 January 2027",
+        "tool": "web_search",
+        "hits": 5
+      },
+      {
+        "q": "Tesla FSD country approval site:teslarati.com OR site:teslanorth.com December 2026 OR January 2027",
+        "tool": "web_search",
+        "hits": 8
+      },
+      {
+        "q": "Tesla Germany Assisted Driving rollout software December 2026 2027",
+        "tool": "web_search",
+        "hits": 6
+      },
+      {
+        "q": "Tesla FSD approval UK Japan Australia Sweden Norway Spain December 27 2026 OR January 2027",
+        "tool": "web_search",
+        "hits": 6
+      }
+    ],
+    "fetched": [
+      {
+        "url": "https://teslanorth.com/2026/12/30/tesla-assisted-driving-austria-not-allowed-eu-approval",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://notateslaapp.com/news/5267/tesla-fsd-launches-in-sweden-coming-soon-to-the-middle-east",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://teslanorth.com/2026/12/31/tesla-fsd-saudi-arabia-launch-subscription",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://teslanorth.com/2026/12/30/tesla-fsd-thailand-malaysia-coming-soon",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://evcompared.co.uk/news/tesla-fsd-europe-tracker",
+        "kept": false,
+        "reason": "secondary Europe tally; Sweden and Austria filed from primary pages"
+      },
+      {
+        "url": "https://notanfsdtracker.com/japan",
+        "kept": false,
+        "reason": "27 December standards update is not an FSD approval"
+      },
+      {
+        "url": "https://fsdasiawatch.com/briefing/2026-12-27",
+        "kept": false,
+        "reason": "Asia scoreboard unchanged; Taiwan test plan announced 24 December"
+      },
+      {
+        "url": "https://teslanorth.com/2026/12/24/tesla-fsd-taiwan-road-tests-december-28",
+        "kept": false,
+        "reason": "published before the window"
+      },
+      {
+        "url": "https://teslanorth.com/2026/12/28/tesla-assisted-driving-sweden-approval",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://motor1.com/news/820144/japan-driverless-car-rules-tesla",
+        "kept": false,
+        "reason": "driverless-equipment rule, not an FSD approval"
+      },
+      {
+        "url": "https://notanfsdtracker.com/eu-tracker",
+        "kept": false,
+        "reason": "tracker; Sweden filed from Transportstyrelsen"
+      },
+      {
+        "url": "https://try.vin/recalls/investigations/ea26002",
+        "kept": false,
+        "reason": "EA26-002 still open; no new action"
+      },
+      {
+        "url": "https://ttnews.com/articles/nhtsa-tesla-door-handles",
+        "kept": false,
+        "reason": "door-handle probe, not FSD; page blocked"
+      },
+      {
+        "url": "https://diplomatic-council.org/en/tesla-assisted-driving-in-the-eu-status-after-the-committee-vote-and-the-next-steps",
+        "kept": false,
+        "reason": "23 December Germany recap already filed"
+      },
+      {
+        "url": "https://transportstyrelsen.se/sv/om-oss/det-har-ar-transportstyrelsen/forskning-och-innovation/automatiserade-vagtransporter/teslas-forarassistanssystem-tad",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://notanfsdtracker.com/austria",
+        "kept": false,
+        "reason": "tracker still on the July note; ministry page is newer"
+      },
+      {
+        "url": "https://notanfsdtracker.com/sweden",
+        "kept": false,
+        "reason": "secondary; primary agency page used"
+      },
+      {
+        "url": "https://transportstyrelsen.se/sv/om-oss/det-har-ar-transportstyrelsen/forskning-och-innovation/automatiserade-vagtransporter/transportstyrelsens-syn-pa-avancerade-forarstodssystem-i-sverige",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://infothek.bmimi.gv.at/neue-rechtliche-entwicklungen-bei-fahrerassistenzsystemen",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://maccus.fr/en/tesla-fsd-eu-approval-vote",
+        "kept": false,
+        "reason": "15 December vote recap"
+      },
+      {
+        "url": "https://veltyx.de/en/post/tesla-assisted-driving-eu-vote-what-happens-next",
+        "kept": false,
+        "reason": "Germany rollout already filed; no new Commission act"
+      },
+      {
+        "url": "https://temagazin.de/tesla/tesla-fsd-deutschland",
+        "kept": false,
+        "reason": "corroborates Sweden and the 29 December Austria note already filed"
+      },
+      {
+        "url": "https://tad-tracker.eu/en",
+        "kept": false,
+        "reason": "Sweden exemption case number not on the agency page"
+      },
+      {
+        "url": "https://notanfsdtracker.com/elon-musk-tesla-fsd-uk-approval-march-2027",
+        "kept": false,
+        "reason": "Musk UK forecast is 15 December; no new VCA application"
+      },
+      {
+        "url": "https://x.com/muskonomy/status/2137669934046187825",
+        "kept": false,
+        "reason": "41-country claim treats waiting EU states as approved"
+      },
+      {
+        "url": "https://roboticsprogress.com/robots/tesla-fsd-supervised",
+        "kept": false,
+        "reason": "v15 notes belong to fsdv15; NHTSA items are older"
+      },
+      {
+        "url": "https://notanfsdtracker.com/south-korea",
+        "kept": false,
+        "reason": "China-built review still open; last change 24 December"
+      },
+      {
+        "url": "https://elbilen.se/nyheter/beskedet-transportstyrelsen-godkanner-tesla-tad-i-sverige",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://transportstyrelsen.se/sv/vagtrafik/fordon/teslas-forarassistanssystem-tad",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://automotorsport.se/nyheter/gront-ljus-for-tesla-tad-i-sverige-aven-for-bilar-som-redan-rullar",
+        "kept": false,
+        "reason": "page returned only a title; exemption case not verified"
+      }
+    ],
+    "considered": [
+      {
+        "title": "Sweden Accepted the Dutch Tesla Assisted Driving Approval",
+        "url": "https://transportstyrelsen.se/sv/om-oss/det-har-ar-transportstyrelsen/forskning-och-innovation/automatiserade-vagtransporter/teslas-forarassistanssystem-tad",
+        "decision": "file",
+        "reason": "Transportstyrelsen acceptance on 28 December is a new national recognition inside the window"
+      },
+      {
+        "title": "Austria Says Tesla Assisted Driving Stays Illegal After the EU Type Approval",
+        "url": "https://infothek.bmimi.gv.at/neue-rechtliche-entwicklungen-bei-fahrerassistenzsystemen",
+        "decision": "file",
+        "reason": "29 December ministry update says use remains illegal even after the expected January EU type approval"
+      },
+      {
+        "title": "Tesla Opened a Paid FSD Supervised Subscription in Saudi Arabia",
+        "url": "https://teslanorth.com/2026/12/31/tesla-fsd-saudi-arabia-launch-subscription",
+        "decision": "file",
+        "reason": "new country customer launch on 31 December; no regulator document cited"
+      },
+      {
+        "title": "Tesla Says FSD V14 Is Coming Soon in Thailand and Malaysia",
+        "url": "https://teslanorth.com/2026/12/30/tesla-fsd-thailand-malaysia-coming-soon",
+        "decision": "file",
+        "reason": "company announcement inside the window; approval not stated"
+      },
+      {
+        "title": "Germany Recognized Dutch TAD Approval",
+        "url": "https://teslanorth.com/2026/12/22/germany-tesla-assisted-driving-approval",
+        "decision": "skip",
+        "reason": "recentKeyChange and seenUrl; 22 December recognition already filed"
+      },
+      {
+        "title": "Switzerland Approved Tesla Assisted Driving",
+        "url": "https://swissinfo.ch/eng/various/tesla-receives-swiss-approval-for-driver-assistance-systems/92582040",
+        "decision": "skip",
+        "reason": "recentKeyChange; 21 December approval already filed"
+      },
+      {
+        "title": "Sweden exemption TSV 2026-13861 for cars already registered",
+        "url": "https://tad-tracker.eu/en",
+        "decision": "skip",
+        "reason": "tracker cites a 29 December grant, but Transportstyrelsen's public page still only describes an application path"
+      },
+      {
+        "title": "Japan driverless-vehicle exemption takes effect",
+        "url": "https://motor1.com/news/820144/japan-driverless-car-rules-tesla",
+        "decision": "skip",
+        "reason": "equipment rule for cars with no driver's seat; not an FSD Supervised approval, and FSD remains unapproved"
+      },
+      {
+        "title": "Taiwan FSD road tests cleared to start 28 December",
+        "url": "https://teslanorth.com/2026/12/24/tesla-fsd-taiwan-road-tests-december-28",
+        "decision": "skip",
+        "reason": "test-plan approval published 24 December, before the window; no in-window confirmation the drives started"
+      },
+      {
+        "title": "Korea China-built FSD exemption still under review",
+        "url": "https://notanfsdtracker.com/south-korea",
+        "decision": "skip",
+        "reason": "no new ministry action after 24 December; hot context already says the review is open"
+      },
+      {
+        "title": "NHTSA EA26-002 and PE25-012 still open",
+        "url": "https://try.vin/recalls/investigations/ea26002",
+        "decision": "skip",
+        "reason": "no new action in the window; hot context already records both probes as open"
+      },
+      {
+        "title": "NHTSA expands Tesla door-handle probe to 3.7 million vehicles",
+        "url": "https://ttnews.com/articles/nhtsa-tesla-door-handles",
+        "decision": "skip",
+        "reason": "door handles, not an FSD safety probe"
+      },
+      {
+        "title": "FSD v15.2.1 model finalized",
+        "url": "https://roboticsprogress.com/robots/tesla-fsd-supervised",
+        "decision": "skip",
+        "reason": "software version belongs to fsdv15"
+      },
+      {
+        "title": "Musk UK approval probably by March 2027",
+        "url": "https://notanfsdtracker.com/elon-musk-tesla-fsd-uk-approval-march-2027",
+        "decision": "skip",
+        "reason": "forecast is 15 December; VCA still has no public application newer than October"
+      },
+      {
+        "title": "FSD approved in 41 countries",
+        "url": "https://x.com/muskonomy/status/2137669934046187825",
+        "decision": "skip",
+        "reason": "counts France, Spain, Poland, and Austria as approved; Austria's ministry says use is still illegal"
+      },
+      {
+        "title": "RDW explanation of European type approval",
+        "url": "https://rdw.nl/en/news/2026/rdw-explanation-of-european-type-approval-for-tesla-assisted-driving",
+        "decision": "skip",
+        "reason": "seenUrl; 15 December explanation, no Official Journal publication this week"
+      }
+    ],
+    "metricCandidates": [
+      {
+        "series": "fsdApprovals",
+        "count": 14,
+        "decision": "reject",
+        "reason": "Compiled count of EU states with national recognition after Sweden. Not an official Tesla or Commission census, and merge does not append a count into the fsdApprovals country list. Sweden is the keyChange. latestMetric is still 6 active / Denmark and was not re-filed."
+      },
+      {
+        "series": "fsdApprovals",
+        "count": 41,
+        "decision": "reject",
+        "reason": "X post treats the 15 December vote as if the remaining EU members, including Austria, are already approved. BMIMI says Austrian use is still illegal."
+      },
+      {
+        "series": "fsdApprovals",
+        "count": 6,
+        "decision": "reject",
+        "reason": "hotContext latestMetric totalCountries 6 / Denmark 2026-06-09 did not change as an active-country series point. Do not re-file it."
+      },
+      {
+        "series": "fsdApprovals",
+        "count": 22,
+        "decision": "reject",
+        "reason": "BMIMI's 22-member vote tally is the 15 December committee result, not a new country-approval total."
+      }
+    ]
+  }
+}

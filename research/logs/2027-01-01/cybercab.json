@@ -1,0 +1,374 @@
+{
+  "categoryKey": "cybercab",
+  "date": "2027-01-01",
+  "filed": 8,
+  "skipReason": null,
+  "status": "ok",
+  "searchLog": {
+    "queries": [
+      {
+        "q": "Tesla Cybercab robotaxi December 27 OR 28 OR 29 OR 30 OR 31 2026",
+        "tool": "web_search",
+        "hits": 10
+      },
+      {
+        "q": "Tesla Cybercab OR robotaxi site:teslarati.com OR site:teslanorth.com OR site:teslaoracle.com December 2026 January 2027",
+        "tool": "web_search",
+        "hits": 8
+      },
+      {
+        "q": "Tesla robotaxi fleet Austin Dallas Miami geofence expansion late December 2026",
+        "tool": "web_search",
+        "hits": 8
+      },
+      {
+        "q": "\"Cybercab\" Tesla (production OR delivery OR \"Round Rock\" OR registry OR \"robotaxi\") \"2026\" OR \"2027\"",
+        "tool": "web_search",
+        "hits": 8
+      },
+      {
+        "q": "Tesla Cybercab MKBHD OR pets OR \"grab bar\" OR \"million miles\" OR Plano OR registry site:teslanorth.com OR site:teslarati.com December 2026",
+        "tool": "web_search",
+        "hits": 10
+      },
+      {
+        "q": "Tesla Texas robotaxi registry December 30 OR 31 2026 Cybercab 3000 OR 3081 OR sighting fleet robotaxi tracker",
+        "tool": "web_search",
+        "hits": 10
+      }
+    ],
+    "fetched": [
+      {
+        "url": "https://robotaxitracker.com/permits/texas",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://robotaxitracker.com/",
+        "kept": false,
+        "reason": "fleet page mixes operators; city numbers taken from city pages instead"
+      },
+      {
+        "url": "https://robotaxitracker.com/cities",
+        "kept": false,
+        "reason": "tracker-minimum totals mix Tesla with Waymo and Zoox"
+      },
+      {
+        "url": "https://robotaxitracker.com/methodology",
+        "kept": false,
+        "reason": "used to reject non-30-day city counts"
+      },
+      {
+        "url": "https://robotaxitracker.com/cities/austin",
+        "kept": false,
+        "reason": "seen-locally 858 is not a 30-day distinct floor"
+      },
+      {
+        "url": "https://robotaxitracker.com/cities/dallas",
+        "kept": false,
+        "reason": "seen-locally 263 is not a 30-day distinct floor"
+      },
+      {
+        "url": "https://robotaxitracker.com/cities/miami",
+        "kept": false,
+        "reason": "seen-locally 176 is not a 30-day distinct floor"
+      },
+      {
+        "url": "https://robotaxitracker.com/cities/houston",
+        "kept": false,
+        "reason": "seen-locally 94 is not a 30-day distinct floor"
+      },
+      {
+        "url": "https://robotaxitracker.com/cities/san-antonio",
+        "kept": false,
+        "reason": "seen-locally 37 is not a 30-day distinct floor"
+      },
+      {
+        "url": "https://robotaxitracker.com/cities/orlando",
+        "kept": false,
+        "reason": "seen-locally 10 is not a 30-day distinct floor"
+      },
+      {
+        "url": "https://robotaxitracker.com/cities/tampa",
+        "kept": false,
+        "reason": "seen-locally 27 is not a 30-day distinct floor"
+      },
+      {
+        "url": "https://robotaxitracker.com/cities/fort-worth",
+        "kept": false,
+        "reason": "no Tesla 30-day floor on the page"
+      },
+      {
+        "url": "https://robotaxitracker.com/cities/bay-area",
+        "kept": false,
+        "reason": "no updated Tesla sighting floor"
+      },
+      {
+        "url": "https://teslanorth.com/2026/12/29/mkbhd-cybercab-delivery-video-impractical/",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://teslanorth.com/2026/12/31/mkbhd-cybercab-home-new-jersey/",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://electrek.co/2026/12/30/tesla-cybercab-mkbhd-no-highways-28-degrees/",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://teslanorth.com/2027/01/01/tesla-robotaxi-fleet-texas-3000-cybercabs/",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://teslanorth.com/2026/12/27/tesla-robotaxi-counter-19-million-estimated-miles/",
+        "kept": false,
+        "reason": "superseded the same week by the January 1 counter reading"
+      },
+      {
+        "url": "https://teslanorth.com/2026/12/29/tesla-cybercab-many-small-improvements-musk/",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://teslanorth.com/2026/12/28/tesla-cybercab-grab-bars-accessibility/",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://teslanorth.com/2026/12/27/tesla-cybercabs-plano-texas-robotaxi-dallas/",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://teslanorth.com/2026/12/30/tesla-giga-berlin-cybercab-construction-permit/",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://teslanorth.com/2026/12/29/tesla-app-4-64-2-personal-cybercab-sharing/",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://www.teslarati.com/tesla-cybercab-pets-rules-musk/",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://teslanorth.com/2026/12/30/tesla-cybercab-pets-allowed-terms-musk/",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://teslanorth.com/2026/12/31/tesla-cybercab-50000-resale-restriction/",
+        "kept": false,
+        "reason": "November 12 order terms, already covered as ownership fine print"
+      },
+      {
+        "url": "https://teslanorth.com/2026/12/29/musk-mkbhd-cybercab/",
+        "kept": false,
+        "reason": "pre-confirmation post; delivery and limits are in the later video story"
+      }
+    ],
+    "considered": [
+      {
+        "title": "Third private Cybercab is capped at 50 mph and left Austin on a trailer",
+        "url": "https://teslanorth.com/2026/12/29/mkbhd-cybercab-delivery-video-impractical/",
+        "decision": "file",
+        "reason": "new owner delivery with operating limits inside the date window"
+      },
+      {
+        "title": "Texas roster hits 3,081 after 219 more Cybercab authorizations",
+        "url": "https://robotaxitracker.com/permits/texas",
+        "decision": "file",
+        "reason": "roster moved from 2,862 to 3,081"
+      },
+      {
+        "title": "Robotaxi mile counter passes 21 million as a pace estimate",
+        "url": "https://teslanorth.com/2027/01/01/tesla-robotaxi-fleet-texas-3000-cybercabs/",
+        "decision": "file",
+        "reason": "new counter reading on January 1; not an audited mile total"
+      },
+      {
+        "title": "Giga Berlin Cybercab permit is filed, not approved, and output is still 2029",
+        "url": "https://teslanorth.com/2026/12/30/tesla-giga-berlin-cybercab-construction-permit/",
+        "decision": "file",
+        "reason": "new partial-permit filing on December 30"
+      },
+      {
+        "title": "Cybercab grab bar is still a prototype, and other fixes have no date",
+        "url": "https://teslanorth.com/2026/12/29/tesla-cybercab-many-small-improvements-musk/",
+        "decision": "file",
+        "reason": "Earley and Musk posts this week; hardware not shipped"
+      },
+      {
+        "title": "Cybercabs are staged in Plano, which is still outside the Dallas map",
+        "url": "https://teslanorth.com/2026/12/27/tesla-cybercabs-plano-texas-robotaxi-dallas/",
+        "decision": "file",
+        "reason": "staging sighting inside the window; not a city launch"
+      },
+      {
+        "title": "Tesla app 4.64.2 shows Cybercab sharing, but the switch is still off",
+        "url": "https://teslanorth.com/2026/12/29/tesla-app-4-64-2-personal-cybercab-sharing/",
+        "decision": "file",
+        "reason": "new owner-app flag beyond the already filed 4.64.0 drop-off story"
+      },
+      {
+        "title": "Musk says Cybercab pet rules will change; the published ban still stands",
+        "url": "https://www.teslarati.com/tesla-cybercab-pets-rules-musk/",
+        "decision": "file",
+        "reason": "rider-rule promise on December 30; published rules unchanged"
+      },
+      {
+        "title": "Tesla's $29,990 Cybercab comes with a $50,000 resale catch",
+        "url": "https://teslanorth.com/2026/12/31/tesla-cybercab-50000-resale-restriction/",
+        "decision": "skip",
+        "reason": "TeslaNorth says the November 12 agreement is not new; fine print already seen"
+      },
+      {
+        "title": "Tesla's Robotaxi counter passes 19 million estimated miles",
+        "url": "https://teslanorth.com/2026/12/27/tesla-robotaxi-counter-19-million-estimated-miles/",
+        "decision": "skip",
+        "reason": "same pace-estimate counter, superseded by the January 1 reading"
+      },
+      {
+        "title": "Miami's $5 Cybercab rides look like they're over",
+        "url": "https://teslanorth.com/2026/12/26/tesla-cybercab-miami-5-dollar-fare-12-68-quote/",
+        "decision": "skip",
+        "reason": "published December 26, before the date window"
+      },
+      {
+        "title": "First private Cybercab delivery recaps",
+        "url": "https://teslarati.com/tesla-cybercab-drives-itself-owners-house-completing-first-delivery-autonomously/",
+        "decision": "skip",
+        "reason": "seenUrl; December 23 delivery already in recentKeyChanges"
+      },
+      {
+        "title": "Tesla says over 1,200 Cybercabs are registered in Austin",
+        "url": "https://cybercabtrackr.com/news/tesla-says-over-1200-cybercabs-registered-austin/",
+        "decision": "skip",
+        "reason": "city registration claim, not an in-service count; not used as cityFleet"
+      }
+    ],
+    "metricCandidates": [
+      {
+        "series": "robotaxiRegistered",
+        "count": 3081,
+        "decision": "file",
+        "reason": "TxDMV roster on Robotaxi Tracker permits/texas: 2,347 Cybercab + 734 Model Y, up from 2,862"
+      },
+      {
+        "series": "cityFleet",
+        "count": 858,
+        "decision": "reject",
+        "reason": "Austin seen-locally is not a 30-day distinct floor. Tracker methodology keeps a Texas car in the count through a sighting gap if it is still on the TxDMV list or Tesla's VIN lookup."
+      },
+      {
+        "series": "cityFleet",
+        "count": 1100,
+        "decision": "reject",
+        "reason": "Austin ~1,100 is a 12-week capture-recapture estimate (likely 970\u20131,200), not a sighting floor or a Tesla in-service figure"
+      },
+      {
+        "series": "cityFleet",
+        "count": 1754,
+        "decision": "reject",
+        "reason": "Austin Tesla VIN-lookup region assignment on January 1, not cars seen in service"
+      },
+      {
+        "series": "cityFleet",
+        "count": 1200,
+        "decision": "reject",
+        "reason": "Tesla year-end line that 1,200+ Cybercabs are registered in Austin is a registration claim, not a dispatch count"
+      },
+      {
+        "series": "cityFleet",
+        "count": 263,
+        "decision": "reject",
+        "reason": "Dallas seen-locally 263 uses the same registry-sticky rule, not a 30-day distinct floor. Prior floor was 231."
+      },
+      {
+        "series": "cityFleet",
+        "count": 490,
+        "decision": "reject",
+        "reason": "Dallas ~490 active-fleet figure is a capture-recapture estimate, not a floor"
+      },
+      {
+        "series": "cityFleet",
+        "count": 696,
+        "decision": "reject",
+        "reason": "Dallas\u2013Fort Worth combined VIN lookup is a Tesla region label, and it mixes two cities"
+      },
+      {
+        "series": "cityFleet",
+        "count": 176,
+        "decision": "reject",
+        "reason": "Miami seen-locally 176. Outside Texas the tracker counts every tracked vehicle because there is no retirement registry, so this is not a 30-day floor. Prior floor was 103."
+      },
+      {
+        "series": "cityFleet",
+        "count": 770,
+        "decision": "reject",
+        "reason": "Miami ~770 is a capture-recapture estimate with a 510\u20131,200 range, not a floor"
+      },
+      {
+        "series": "cityFleet",
+        "count": 94,
+        "decision": "reject",
+        "reason": "Houston seen-locally 94 is not a confirmed 30-day distinct floor. Prior floor was 89."
+      },
+      {
+        "series": "cityFleet",
+        "count": 37,
+        "decision": "reject",
+        "reason": "San Antonio seen-locally 37 is not a confirmed 30-day distinct floor. Prior floor was 36."
+      },
+      {
+        "series": "cityFleet",
+        "count": 10,
+        "decision": "reject",
+        "reason": "Orlando seen-locally 10 is not a 30-day floor. Prior floor was 11."
+      },
+      {
+        "series": "cityFleet",
+        "count": 27,
+        "decision": "reject",
+        "reason": "Tampa seen-locally 27 is not a 30-day floor. Prior floor was 29."
+      },
+      {
+        "series": "cityFleet",
+        "count": 66,
+        "decision": "reject",
+        "reason": "Fort Worth cities-index tracker minimum is 66 and the city page did not expose a Tesla 30-day distinct floor. Prior floor was 63."
+      },
+      {
+        "series": "cityFleet",
+        "count": 56,
+        "decision": "reject",
+        "reason": "Bay Area city page had no updated Tesla safety-monitor sighting floor. Prior 56 on 2026-12-12 stands."
+      },
+      {
+        "series": "cityFleet",
+        "count": 46,
+        "decision": "reject",
+        "reason": "Plano lot estimate of about 46 Cybercabs is a staging sighting, not a city in-service floor, and Plano is not a service city"
+      },
+      {
+        "series": "robotaxiFleet",
+        "count": 3670,
+        "decision": "reject",
+        "reason": "Homepage Tesla 3,670 is Texas plus Florida records, a registration mix, not a network in-service total"
+      },
+      {
+        "series": "cybercab",
+        "count": 6834,
+        "decision": "reject",
+        "reason": "Higher Cybercab VINs on the December 31 authorization list are registry entries, not a confirmed production count"
+      }
+    ]
+  }
+}

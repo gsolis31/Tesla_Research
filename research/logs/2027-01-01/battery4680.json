@@ -1,0 +1,98 @@
+{
+  "categoryKey": "battery4680",
+  "date": "2027-01-01",
+  "filed": 0,
+  "skipReason": "No significant 4680 news in the date range. The only in-window item is an unsourced crate sighting, and it does not change output, yield, or installed capacity.",
+  "status": "empty",
+  "searchLog": {
+    "queries": [
+      {
+        "q": "Tesla 4680 battery cell production December 2026 OR January 2027",
+        "tool": "web_search",
+        "hits": 8
+      },
+      {
+        "q": "Tesla 4680 \"dry electrode\" OR yield OR GWh \"Giga Texas\" OR Berlin OR Gr\u00fcnheide after:2026-12-26",
+        "tool": "web_search",
+        "hits": 8
+      },
+      {
+        "q": "site:teslarati.com 4680 battery December 2026 OR January 2027",
+        "tool": "web_search",
+        "hits": 5
+      },
+      {
+        "q": "site:teslanorth.com 4680 battery cell 2026",
+        "tool": "web_search",
+        "hits": 5
+      },
+      {
+        "q": "Tesla 4680 cell manufacturing chief OR \"battery production\" Matthews OR Kato Road OR \"Cell Giga\" December 2026",
+        "tool": "web_search",
+        "hits": 8
+      },
+      {
+        "q": "Tesla 4680 Schenck OR Tegtmeyer OR \"272 Wh/kg\" OR \"dust filter\" Giga Texas December 2026",
+        "tool": "web_search",
+        "hits": 8
+      }
+    ],
+    "fetched": [
+      {
+        "url": "https://theelectricviking.com/crate-delivery-at-giga-texas-reveals-tesla-s-major-4680-battery-expansion-plans",
+        "kept": false,
+        "reason": "One YouTube recap of a crate Joe Tegtmeyer only believes is a Schenck dust filter. No Tesla output, yield, or new GWh. The expansion line repeats the November Guilfoy post already in seenUrls."
+      },
+      {
+        "url": "https://amperboard.com/en/2026/12/tesla-4680-battery-chief-bonne-eggleston-leaves",
+        "kept": false,
+        "reason": "Jan 1 edit adds Panasonic's July 2025 Nevada capacity and US EV sales. The Eggleston exit is already in hot context."
+      },
+      {
+        "url": "https://eletric-vehicles.com/tesla/tesla-folds-4680-battery-unit-into-manufacturing-engineering-teams-report",
+        "kept": false,
+        "reason": "Published 2026-12-08, outside the window. Successor gap is already in criticalNews."
+      }
+    ],
+    "considered": [
+      {
+        "title": "Crate delivery at Giga Texas said to show 4680 expansion",
+        "url": "https://theelectricviking.com/crate-delivery-at-giga-texas-reveals-tesla-s-major-4680-battery-expansion-plans",
+        "decision": "skip",
+        "reason": "In window but one secondary outlet. Suspected dust filter is not a production step. >40 GWh and the North America ranking are already filed."
+      },
+      {
+        "title": "Bonne Eggleston exit recap updated 1 January",
+        "url": "https://amperboard.com/en/2026/12/tesla-4680-battery-chief-bonne-eggleston-leaves",
+        "decision": "skip",
+        "reason": "Update does not name a successor, a yield, or a new Tesla cell count. Exit already covered."
+      },
+      {
+        "title": "Tesla folds 4680 unit into manufacturing and engineering",
+        "url": "https://eletric-vehicles.com/tesla/tesla-folds-4680-battery-unit-into-manufacturing-engineering-teams-report",
+        "decision": "skip",
+        "reason": "2026-12-08, outside 2026-12-27 to 2027-01-01. No new fact versus criticalNews."
+      }
+    ],
+    "metricCandidates": [
+      {
+        "series": "battery4680",
+        "count": 272,
+        "decision": "reject",
+        "reason": "272 Wh/kg is an unsourced Electric Viking claim, not a Tesla production or GWh figure, and it conflicts with earlier reporting of about 244 Wh/kg."
+      },
+      {
+        "series": "battery4680",
+        "count": 40,
+        "decision": "reject",
+        "reason": "More than 40 GWh is the same Texas installed capacity already in hot context, not a new run rate this week."
+      },
+      {
+        "series": "battery4680",
+        "count": 41,
+        "decision": "reject",
+        "reason": "Panasonic Nevada about 41 GWh is a July 2025 supplier figure used as a comparison, not Tesla 4680 output."
+      }
+    ]
+  }
+}

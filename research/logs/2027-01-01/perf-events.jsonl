@@ -1,0 +1,25 @@
+{"event": "start", "runId": "r20270101T224519-a72c80", "stage": "configGeneration", "ts": "2027-01-01T22:45:19.021Z"}
+{"durationSeconds": 0.112, "event": "end", "mode": "--all", "runId": "r20270101T224519-a72c80", "stage": "configGeneration", "status": "ok", "ts": "2027-01-01T22:45:19.134Z"}
+{"event": "start", "runId": "r20270101T224519-a72c80", "stage": "research", "ts": "2027-01-01T22:45:23.616Z"}
+{"event": "start", "runId": "r20270101T224519-a72c80", "stage": "coverageScout", "ts": "2027-01-01T22:45:23.969Z"}
+{"event": "end", "runId": "r20270101T224519-a72c80", "stage": "research", "ts": "2027-01-01T22:51:56.639Z"}
+{"event": "start", "runId": "r20270101T224519-a72c80", "stage": "rawLint", "ts": "2027-01-01T22:51:57.074Z"}
+{"durationSeconds": 0.117, "event": "end", "exitCode": 0, "runId": "r20270101T224519-a72c80", "stage": "rawLint", "status": "ok", "ts": "2027-01-01T22:51:57.193Z"}
+{"event": "start", "runId": "r20270101T224519-a72c80", "stage": "curatorPreparation", "ts": "2027-01-01T22:52:00.216Z"}
+{"cacheHits": 2, "draftKeyChanges": 25, "duplicatesRemoved": 0, "durationSeconds": 0.185, "event": "end", "mustFix": 0, "runId": "r20270101T224519-a72c80", "stage": "curatorPreparation", "status": "ok", "ts": "2027-01-01T22:52:00.404Z"}
+{"event": "start", "runId": "r20270101T224519-a72c80", "stage": "curatorExecution", "ts": "2027-01-01T22:52:00.834Z"}
+{"event": "end", "runId": "r20270101T224519-a72c80", "stage": "curatorExecution", "ts": "2027-01-01T22:57:29.164Z"}
+{"event": "start", "runId": "r20270101T224519-a72c80", "stage": "curatedLint", "ts": "2027-01-01T22:57:36.698Z"}
+{"durationSeconds": 0.045, "event": "end", "exitCode": 0, "runId": "r20270101T224519-a72c80", "stage": "curatedLint", "status": "ok", "ts": "2027-01-01T22:57:36.744Z"}
+{"event": "start", "runId": "r20270101T224519-a72c80", "stage": "merge", "ts": "2027-01-01T22:57:36.771Z"}
+{"durationSeconds": 0.283, "event": "end", "exitCode": 0, "runId": "r20270101T224519-a72c80", "stage": "merge", "status": "ok", "ts": "2027-01-01T22:57:37.041Z"}
+{"event": "start", "runId": "r20270101T224519-a72c80", "stage": "urlCache", "ts": "2027-01-01T22:57:37.043Z"}
+{"durationSeconds": 0.921, "event": "end", "exitCode": 0, "runId": "r20270101T224519-a72c80", "stage": "urlCache", "status": "ok", "ts": "2027-01-01T22:57:37.965Z"}
+{"event": "start", "runId": "r20270101T224519-a72c80", "stage": "archive", "ts": "2027-01-01T22:57:37.969Z"}
+{"durationSeconds": 0.282, "event": "end", "exitCode": 0, "runId": "r20270101T224519-a72c80", "stage": "archive", "status": "ok", "ts": "2027-01-01T22:57:38.250Z"}
+{"event": "start", "runId": "r20270101T224519-a72c80", "stage": "pythonValidate", "ts": "2027-01-01T22:57:38.252Z"}
+{"durationSeconds": 0.155, "event": "end", "exitCode": 0, "runId": "r20270101T224519-a72c80", "stage": "pythonValidate", "status": "ok", "ts": "2027-01-01T22:57:38.408Z"}
+{"event": "start", "runId": "r20270101T224519-a72c80", "stage": "zodValidate", "ts": "2027-01-01T22:57:38.409Z"}
+{"durationSeconds": 4.893, "event": "end", "exitCode": 0, "runId": "r20270101T224519-a72c80", "stage": "zodValidate", "status": "ok", "ts": "2027-01-01T22:57:43.304Z"}
+{"event": "start", "runId": "r20270101T224519-a72c80", "stage": "build", "ts": "2027-01-01T22:57:43.305Z"}
+{"durationSeconds": 17.874, "event": "end", "exitCode": 0, "runId": "r20270101T224519-a72c80", "stage": "build", "status": "ok", "ts": "2027-01-01T22:58:01.181Z"}

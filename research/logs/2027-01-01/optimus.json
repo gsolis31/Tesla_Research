@@ -1,0 +1,168 @@
+{
+  "categoryKey": "optimus",
+  "date": "2027-01-01",
+  "filed": 1,
+  "skipReason": null,
+  "status": "ok",
+  "searchLog": {
+    "queries": [
+      {
+        "q": "Tesla Optimus production December 2026 OR January 2027",
+        "tool": "web_search",
+        "hits": 10
+      },
+      {
+        "q": "site:teslarati.com Optimus December 2026 OR January 2027",
+        "tool": "web_search",
+        "hits": 8
+      },
+      {
+        "q": "site:teslanorth.com Optimus December 2026 OR January 2027",
+        "tool": "web_search",
+        "hits": 8
+      },
+      {
+        "q": "site:optimusk.blog Optimus 2026",
+        "tool": "web_search",
+        "hits": 5
+      },
+      {
+        "q": "Tesla Optimus Gen 3 OR V3 OR Fremont OR \"Giga Texas\" factory December 27 2026 OR December 28 OR December 29 OR December 30 OR December 31",
+        "tool": "web_search",
+        "hits": 8
+      },
+      {
+        "q": "Tesla Optimus Gen 3 Elluswamy OR EMAG closed OR \"production\" December 31 2026 OR January 1 2027",
+        "tool": "web_search",
+        "hits": 6
+      }
+    ],
+    "fetched": [
+      {
+        "url": "https://teslarati.com/tesla-optimus-gen-3-autonomous",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://teslanorth.com/2026/12/31/tesla-optimus-gen-3-video-soccer",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://teslanorth.com/2027/01/01/tesla-optimus-gen-3-industrial-work-homes",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003837/exhibit991.htm",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://teslanorth.com/2026/12/31/tesla-2026-year-in-review",
+        "kept": false,
+        "reason": "year recap; Gen 3 mention is the same December 31 video"
+      },
+      {
+        "url": "https://www.comparemyrobot.com/guides/tesla-optimus-mass-production-uk",
+        "kept": false,
+        "reason": "December 27 review of the October early ramp and December 3 remarks; no new output figure, and it predates the Gen 3 video"
+      },
+      {
+        "url": "https://www.techi.com/tesla-optimus-gen-3-video-outside-customers-2027",
+        "kept": false,
+        "reason": "secondary retelling of the same December 31 videos"
+      },
+      {
+        "url": "https://www.watchpreviously.com/news/tesla-optimus-gen-3-soccer-december-31",
+        "kept": false,
+        "reason": "same Gen 3 videos; score and hardware color details already in tier-1 coverage"
+      },
+      {
+        "url": "https://servospace.io/news/tesla-optimus-gen-3-unveiled-autonomous-demo-no-teleop",
+        "kept": false,
+        "reason": "aggregator of the same reveal plus the costume argument"
+      },
+      {
+        "url": "https://www.humanoidsdaily.com/news/tesla-optimus-gen-3-humans-in-suits-reactions",
+        "kept": false,
+        "reason": "viewer costume dispute; the outlet found no evidence of suits and it is not a separate production change"
+      },
+      {
+        "url": "https://eletric-vehicles.com/tesla/tesla-ai-chief-laughs-off-claims-optimus-video-shows-humans-in-suits",
+        "kept": false,
+        "reason": "same costume dispute; Elluswamy's reply does not change sale or output status"
+      }
+    ],
+    "considered": [
+      {
+        "title": "Tesla shows Optimus Gen 3 on video; robot still not for sale",
+        "url": "https://teslarati.com/tesla-optimus-gen-3-autonomous",
+        "decision": "file",
+        "reason": "First public Gen 3 videos on December 31, inside the window, and still not a sale or a production count."
+      },
+      {
+        "title": "Tesla's Optimus Has to Do These Tough Jobs Before It Gets to Your Home",
+        "url": "https://teslanorth.com/2027/01/01/tesla-optimus-gen-3-industrial-work-homes",
+        "decision": "skip",
+        "reason": "Elluswamy's factory-construction-mining-before-homes line is folded into the Gen 3 item. It is a sequence, not a new deployment."
+      },
+      {
+        "title": "Tesla Had a Wild 2026. Here's Every Big Moment, Month by Month",
+        "url": "https://teslanorth.com/2026/12/31/tesla-2026-year-in-review",
+        "decision": "skip",
+        "reason": "Year recap. The Optimus close is the same Gen 3 video."
+      },
+      {
+        "title": "Tesla Optimus Mass Production: December 2026 Update and 2027 Outlook",
+        "url": "https://www.comparemyrobot.com/guides/tesla-optimus-mass-production-uk",
+        "decision": "skip",
+        "reason": "Restates the October early ramp and the December 3 scale comment. No new weekly count."
+      },
+      {
+        "title": "Tesla Optimus Production Report by P Equity",
+        "url": "https://www.nextbigfuture.com/2026/12/tesla-optimus-production-report-by-p-equity.html",
+        "decision": "skip",
+        "reason": "seenUrl, published December 26, before this window."
+      },
+      {
+        "title": "Tesla Gets Green Light to Buy German Assets for Optimus",
+        "url": "https://teslanorth.com/2026/12/23/tesla-emag-germany-optimus-acquisition-approved",
+        "decision": "skip",
+        "reason": "seenUrl. No report this week that the EMAG purchase closed."
+      },
+      {
+        "title": "Tesla reportedly plans to lift Optimus output to as many as 2,500 units per week",
+        "url": "https://cryptobriefing.com/tesla-optimus-output-2500-units-per-week",
+        "decision": "skip",
+        "reason": "seenUrl from December 12. Not a new confirmed count."
+      },
+      {
+        "title": "Viewers Think Optimus Gen 3 Is Humans in Suits",
+        "url": "https://www.humanoidsdaily.com/news/tesla-optimus-gen-3-humans-in-suits-reactions",
+        "decision": "skip",
+        "reason": "Social-media costume theory. Humanoids Daily found no evidence of suits. Used only as a caveat on the unverified autonomy claim."
+      }
+    ],
+    "metricCandidates": [
+      {
+        "series": "optimus",
+        "count": 1000,
+        "decision": "reject",
+        "reason": "Unconfirmed weekly rate from the December 12-26 P Equity cycle, already filed. No new official count this week."
+      },
+      {
+        "series": "optimus",
+        "count": 2500,
+        "decision": "reject",
+        "reason": "Reported late-December stress-test target, not confirmed output and not a new figure in this window."
+      },
+      {
+        "series": "optimus",
+        "count": 1000000,
+        "decision": "reject",
+        "reason": "Fremont line rating and long-term ambition, not robots built."
+      }
+    ]
+  }
+}

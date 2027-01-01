@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-12-27",
+  "lastUpdated": "2027-01-01",
   "urls": {
     "https://electrek.co/2026/07/06/tesla-cybercab-production-before-autonomy": {
       "originalUrl": "https://electrek.co/2026/07/06/tesla-cybercab-production-before-autonomy/",
@@ -3204,7 +3204,7 @@
     "https://robottraining.jobs/research/tesla-optimus-hiring-data": {
       "originalUrl": "https://robottraining.jobs/research/tesla-optimus-hiring-data",
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-12-27",
+      "lastSeen": "2027-01-01",
       "category": "Job Postings",
       "title": "Robot-training listings net +5 in four weeks, not a ramp"
     },
@@ -3449,7 +3449,7 @@
     "https://robotaxitracker.com/permits/texas": {
       "originalUrl": "https://robotaxitracker.com/permits/texas",
       "firstSeen": "2026-12-12",
-      "lastSeen": "2026-12-12",
+      "lastSeen": "2027-01-01",
       "category": "Cybercab Production",
       "title": "Texas roster hits 2,295, and the added 337 are all Cybercab authorizations"
     },
@@ -3837,23 +3837,184 @@
       "lastSeen": "2026-12-27",
       "category": "Terafab In-House Chip Manufacturing",
       "title": "Tesla says Giga Texas chip-fab construction began in 2026; no production date"
+    },
+    "https://teslanorth.com/2026/12/29/mkbhd-cybercab-delivery-video-impractical": {
+      "originalUrl": "https://teslanorth.com/2026/12/29/mkbhd-cybercab-delivery-video-impractical/",
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "category": "Cybercab Production",
+      "title": "Third private Cybercab is capped at 50 mph and left Austin on a trailer"
+    },
+    "https://teslanorth.com/2027/01/01/tesla-robotaxi-fleet-texas-3000-cybercabs": {
+      "originalUrl": "https://teslanorth.com/2027/01/01/tesla-robotaxi-fleet-texas-3000-cybercabs/",
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "category": "Cybercab Production",
+      "title": "Robotaxi mile counter passes 21 million as a pace estimate"
+    },
+    "https://teslanorth.com/2026/12/30/tesla-giga-berlin-cybercab-construction-permit": {
+      "originalUrl": "https://teslanorth.com/2026/12/30/tesla-giga-berlin-cybercab-construction-permit/",
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "category": "Cybercab Production",
+      "title": "Giga Berlin Cybercab permit is filed, not approved, and output is still 2029"
+    },
+    "https://teslanorth.com/2026/12/29/tesla-cybercab-many-small-improvements-musk": {
+      "originalUrl": "https://teslanorth.com/2026/12/29/tesla-cybercab-many-small-improvements-musk/",
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "category": "Cybercab Production",
+      "title": "Cybercab grab bar is still a prototype, and other fixes have no date"
+    },
+    "https://teslanorth.com/2026/12/27/tesla-cybercabs-plano-texas-robotaxi-dallas": {
+      "originalUrl": "https://teslanorth.com/2026/12/27/tesla-cybercabs-plano-texas-robotaxi-dallas/",
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "category": "Cybercab Production",
+      "title": "Cybercabs are staged in Plano, which is still outside the Dallas map"
+    },
+    "https://teslanorth.com/2026/12/29/tesla-app-4-64-2-personal-cybercab-sharing": {
+      "originalUrl": "https://teslanorth.com/2026/12/29/tesla-app-4-64-2-personal-cybercab-sharing/",
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "category": "Cybercab Production",
+      "title": "Tesla app 4.64.2 shows Cybercab sharing, but the switch is still off"
+    },
+    "https://www.teslarati.com/tesla-cybercab-pets-rules-musk": {
+      "originalUrl": "https://www.teslarati.com/tesla-cybercab-pets-rules-musk/",
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "category": "Cybercab Production",
+      "title": "Musk says Cybercab pet rules will change; the published ban still stands"
+    },
+    "https://transportstyrelsen.se/sv/om-oss/det-har-ar-transportstyrelsen/forskning-och-innovation/automatiserade-vagtransporter/teslas-forarassistanssystem-tad": {
+      "originalUrl": "https://transportstyrelsen.se/sv/om-oss/det-har-ar-transportstyrelsen/forskning-och-innovation/automatiserade-vagtransporter/teslas-forarassistanssystem-tad",
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "category": "FSD Country Approvals",
+      "title": "Sweden Accepted the Dutch Tesla Assisted Driving Approval"
+    },
+    "https://infothek.bmimi.gv.at/neue-rechtliche-entwicklungen-bei-fahrerassistenzsystemen": {
+      "originalUrl": "https://infothek.bmimi.gv.at/neue-rechtliche-entwicklungen-bei-fahrerassistenzsystemen",
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "category": "FSD Country Approvals",
+      "title": "Austria Says Tesla Assisted Driving Stays Illegal After the EU Type Approval"
+    },
+    "https://teslanorth.com/2026/12/31/tesla-fsd-saudi-arabia-launch-subscription": {
+      "originalUrl": "https://teslanorth.com/2026/12/31/tesla-fsd-saudi-arabia-launch-subscription",
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "category": "FSD Country Approvals",
+      "title": "Tesla Opened a Paid FSD Supervised Subscription in Saudi Arabia"
+    },
+    "https://teslanorth.com/2026/12/30/tesla-fsd-thailand-malaysia-coming-soon": {
+      "originalUrl": "https://teslanorth.com/2026/12/30/tesla-fsd-thailand-malaysia-coming-soon",
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "category": "FSD Country Approvals",
+      "title": "Tesla Says FSD V14 Is Coming Soon in Thailand and Malaysia"
+    },
+    "https://teslarati.com/tesla-optimus-gen-3-autonomous": {
+      "originalUrl": "https://teslarati.com/tesla-optimus-gen-3-autonomous",
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "category": "Optimus Production",
+      "title": "Tesla shows Optimus Gen 3 on video; robot still not for sale"
+    },
+    "https://teslanorth.com/2026/12/30/tesla-fsd-v15-2-1-rollout": {
+      "originalUrl": "https://teslanorth.com/2026/12/30/tesla-fsd-v15-2-1-rollout",
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "category": "FSD v15 Software",
+      "title": "FSD v15.2.1 reaches a few HW4 cars; speed and parking fixes are not in the notes"
+    },
+    "https://teslanorth.com/2026/12/30/tesla-fsd-home-charger-option-garage": {
+      "originalUrl": "https://teslanorth.com/2026/12/30/tesla-fsd-home-charger-option-garage",
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "category": "FSD v15 Software",
+      "title": "Home charger parking is promised; v15.2.1 notes still omit it"
+    },
+    "https://teslanorth.com/2026/12/27/tesla-fsd-railroad-crossing-musk-fix": {
+      "originalUrl": "https://teslanorth.com/2026/12/27/tesla-fsd-railroad-crossing-musk-fix",
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "category": "FSD v15 Software",
+      "title": "FSD v15.2 sat at open tracks for 9 minutes; the fix is not in a build"
+    },
+    "https://teslanorth.com/2026/12/30/tesla-q4-2026-delivery-consensus-annual-record": {
+      "originalUrl": "https://teslanorth.com/2026/12/30/tesla-q4-2026-delivery-consensus-annual-record",
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "category": "Vehicle Production & Delivery",
+      "title": "Tesla's compiled Q4 consensus averages 481,871, still short of a record"
+    },
+    "https://cnevpost.com/2026/12/30/tesla-giga-shanghai-rolls-off-1-millionth-vehicle-2026": {
+      "originalUrl": "https://cnevpost.com/2026/12/30/tesla-giga-shanghai-rolls-off-1-millionth-vehicle-2026",
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "category": "Vehicle Production & Delivery",
+      "title": "Giga Shanghai builds its millionth 2026 car while China retail stays down"
+    },
+    "https://teslanorth.com/2027/01/01/tesla-france-2026-record-year-registrations": {
+      "originalUrl": "https://teslanorth.com/2027/01/01/tesla-france-2026-record-year-registrations",
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "category": "Vehicle Production & Delivery",
+      "title": "France registrations reach 70,492, a new Tesla record"
+    },
+    "https://teslanorth.com/2027/01/01/tesla-norway-2026-final-registrations-toyota": {
+      "originalUrl": "https://teslanorth.com/2027/01/01/tesla-norway-2026-final-registrations-toyota",
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "category": "Vehicle Production & Delivery",
+      "title": "Norway final tally: Tesla still first, registrations down 10.8%"
+    },
+    "https://teslanorth.com/2026/12/29/tesla-china-extends-seven-promos-january-2027": {
+      "originalUrl": "https://teslanorth.com/2026/12/29/tesla-china-extends-seven-promos-january-2027",
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "category": "Vehicle Production & Delivery",
+      "title": "Tesla extends China discounts and 0% financing through January"
+    },
+    "https://teslanorth.com/2027/01/01/tesla-thailand-price-increase-ev-tax-2027": {
+      "originalUrl": "https://teslanorth.com/2027/01/01/tesla-thailand-price-increase-ev-tax-2027",
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "category": "Vehicle Production & Delivery",
+      "title": "Thailand's import tax lifts Tesla prices about 45% on January 1"
+    },
+    "https://teslanorth.com/2027/01/01/tesla-south-korea-price-increase-january-2027": {
+      "originalUrl": "https://teslanorth.com/2027/01/01/tesla-south-korea-price-increase-january-2027",
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "category": "Vehicle Production & Delivery",
+      "title": "Korea raises four Tesla trims as the full EV subsidy cap falls"
+    },
+    "https://teslanorth.com/2026/12/28/tesla-giga-texas-chip-fab-steel-walls-drone-photos": {
+      "originalUrl": "https://teslanorth.com/2026/12/28/tesla-giga-texas-chip-fab-steel-walls-drone-photos",
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "category": "Terafab In-House Chip Manufacturing",
+      "title": "Giga Texas chip fab shows steel, interior walls, and water trenches"
     }
   },
   "stats": {
-    "totalUrls": 548,
+    "totalUrls": 571,
     "categoryCounts": {
       "Research": 9,
-      "Optimus Production": 44,
-      "Cybercab Production": 103,
-      "FSD v15 Software": 62,
-      "Vehicle Production & Delivery": 96,
+      "Optimus Production": 45,
+      "Cybercab Production": 110,
+      "FSD v15 Software": 65,
+      "Vehicle Production & Delivery": 103,
       "unknown": 52,
-      "FSD Country Approvals": 65,
+      "FSD Country Approvals": 69,
       "4680 Battery Cell Production": 14,
       "Terafab Manufacturing": 4,
       "AI Chip Production": 25,
       "Job Postings": 32,
-      "Terafab In-House Chip Manufacturing": 42
+      "Terafab In-House Chip Manufacturing": 43
     }
   }
 }

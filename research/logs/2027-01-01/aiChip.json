@@ -1,0 +1,148 @@
+{
+  "categoryKey": "aiChip",
+  "date": "2027-01-01",
+  "filed": 0,
+  "skipReason": "No significant news found in date range",
+  "status": "empty",
+  "searchLog": {
+    "queries": [
+      {
+        "q": "Tesla AI5 OR AI6 OR Dojo chip December 2026 OR January 2027",
+        "tool": "web_search",
+        "hits": 10
+      },
+      {
+        "q": "site:teslarati.com Tesla AI5 OR AI6 OR Dojo OR \"AI chip\" December 2026 OR January 2027",
+        "tool": "web_search",
+        "hits": 8
+      },
+      {
+        "q": "site:teslanorth.com Tesla AI5 OR AI6 OR Dojo OR Samsung OR TSMC December 2026 OR January 2027",
+        "tool": "web_search",
+        "hits": 8
+      },
+      {
+        "q": "Tesla Samsung TSMC 2nm AI5 OR AI6 tape-out OR yield OR sample late December 2026",
+        "tool": "web_search",
+        "hits": 8
+      },
+      {
+        "q": "Tesla AI5 OR AI6 OR \"AI chip\" OR Dojo OR tape-out OR Synopsys December 27 OR December 28 OR December 29 OR December 30 OR December 31 2026",
+        "tool": "web_search",
+        "hits": 8
+      },
+      {
+        "q": "site:teslaoracle.com OR site:notateslaapp.com OR site:teslarati.com AI5 OR AI6 OR \"Taylor\" OR Dojo \"December 2026\" OR \"January 2027\"",
+        "tool": "web_search",
+        "hits": 8
+      }
+    ],
+    "fetched": [
+      {
+        "url": "https://brighterfinance.com/blog/what-do-tesla-and-spacex-plan-for-ai5-data-centers-and-starship-in-2027",
+        "kept": false,
+        "reason": "Dec 27 video recap of Nov 30 and Dec 3 AI5 volume comments; no new chip fact"
+      },
+      {
+        "url": "https://electrek.co/2026/12/28/tesla-ai4-self-driving-computer-backup-patents",
+        "kept": false,
+        "reason": "Sole writeup of applications published Dec 24, before the window; not a tape-out"
+      },
+      {
+        "url": "https://patents.justia.com/patent/20260413758",
+        "kept": false,
+        "reason": "USPTO application published Dec 24, before dateFrom; does not name AI4/AI5/AI6"
+      },
+      {
+        "url": "https://patents.justia.com/patent/20260413743",
+        "kept": false,
+        "reason": "Companion failover application, same Dec 24 publication, before the window"
+      },
+      {
+        "url": "https://ground.news/article/tesla-still-doesnt-know-how-much-compute-self-driving-needs",
+        "kept": false,
+        "reason": "Aggregator of the Electrek patent piece, not an independent source"
+      },
+      {
+        "url": "https://mt.co.kr/en/industry/2026/12/29/2026122915174537357",
+        "kept": false,
+        "reason": "Samsung Taylor hiring; Tesla mention is the existing July supply contract, no new yield or shipment"
+      },
+      {
+        "url": "https://cryptobriefing.com/samsung-hires-engineers-texas-2nm-fab",
+        "kept": false,
+        "reason": "Rewrite of MoneyToday; Tesla appears only as a hiring competitor"
+      },
+      {
+        "url": "https://nextwavesinsight.com/tesla-ai5-custom-silicon-tapeout-timeline",
+        "kept": false,
+        "reason": "Dec 29 refresh of the April 2026 AI5 tape-out; December AI6 tape-out is still a target, not a completed milestone"
+      },
+      {
+        "url": "https://teslanorth.com/2026/12/30/spacex-1-2-million-nvidia-blackwell-chips-musk",
+        "kept": false,
+        "reason": "SpaceX Nvidia GPU count, not Tesla AI5, AI6, or Dojo"
+      },
+      {
+        "url": "https://beinsure.com/news/elon-musks-terafab-in-texas-could-become-the-worlds-largest-building-project",
+        "kept": false,
+        "reason": "Terafab construction and site size; owned by terafab"
+      },
+      {
+        "url": "https://teslarati.com/tesla-optimus-gen-3-autonomous",
+        "kept": false,
+        "reason": "Optimus Gen 3 demo; onboard compute is not identified as a new chip"
+      },
+      {
+        "url": "https://teslanorth.com/2027/01/01/tesla-optimus-gen-3-industrial-work-homes",
+        "kept": false,
+        "reason": "Optimus job sequence, not silicon"
+      }
+    ],
+    "considered": [
+      {
+        "title": "Tesla files patents for the self-driving backup it says AI4 already has",
+        "url": "https://electrek.co/2026/12/28/tesla-ai4-self-driving-computer-backup-patents",
+        "decision": "skip",
+        "reason": "Applications 20260413758 and 20260413743 published Dec 24, before dateFrom. They are unpublished-until-then filings from June 2026, not a tape-out, sample, or production change, and Electrek is the only news writeup."
+      },
+      {
+        "title": "Samsung hires yield experts as Taylor prepares for 2nm mass production",
+        "url": "https://mt.co.kr/en/industry/2026/12/29/2026122915174537357",
+        "decision": "skip",
+        "reason": "Dec 29 staffing story. T1 mass production is still next year. The Tesla line is last July's contract, with no new AI5 or AI6 yield, sample, or shipment. Crypto Briefing only rewrites it."
+      },
+      {
+        "title": "What do Tesla and SpaceX plan for AI5 in 2027",
+        "url": "https://brighterfinance.com/blog/what-do-tesla-and-spacex-plan-for-ai5-data-centers-and-starship-in-2027",
+        "decision": "skip",
+        "reason": "Dec 27 show notes restate the Nov 30 and Dec 3 Q2 2027 AI5 volume target. No new design or foundry fact."
+      },
+      {
+        "title": "Tesla AI5 taped out two years late",
+        "url": "https://nextwavesinsight.com/tesla-ai5-custom-silicon-tapeout-timeline",
+        "decision": "skip",
+        "reason": "Updated Dec 29 but still describes the April 15, 2026 tape-out. AI6's December 2026 tape-out is listed as a target to watch, not as done. Engineering samples are still described as expected, not shipped."
+      },
+      {
+        "title": "SpaceX now has over 1.2 million Nvidia Blackwell chips running",
+        "url": "https://teslanorth.com/2026/12/30/spacex-1-2-million-nvidia-blackwell-chips-musk",
+        "decision": "skip",
+        "reason": "Dec 30 Musk post is SpaceX training GPUs, not a Tesla inference chip or Dojo program update."
+      },
+      {
+        "title": "Elon Musk's Terafab in Texas could become the world's largest building project",
+        "url": "https://beinsure.com/news/elon-musks-terafab-in-texas-could-become-the-worlds-largest-building-project",
+        "decision": "skip",
+        "reason": "Dec 30 site-construction recap. Terafab construction is owned by terafab, not aiChip."
+      },
+      {
+        "title": "Tesla flexes Optimus Gen 3 autonomy",
+        "url": "https://teslarati.com/tesla-optimus-gen-3-autonomous",
+        "decision": "skip",
+        "reason": "Dec 31 robot demo. It says onboard cameras and AI compute and does not name AI4, AI5, or AI6."
+      }
+    ],
+    "metricCandidates": []
+  }
+}

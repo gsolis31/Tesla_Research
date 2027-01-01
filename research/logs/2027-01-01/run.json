@@ -1,0 +1,150 @@
+{
+  "date": "2027-01-01",
+  "weekOf": "2026-12-28",
+  "stage": "curated",
+  "agents": {
+    "cybercab": {
+      "status": "ok",
+      "filed": 8,
+      "queries": 6,
+      "fetched": 27,
+      "considered": 13,
+      "skipped": 5,
+      "lintErrors": 0,
+      "lintWarnings": 0,
+      "skipReason": null,
+      "errorCodes": []
+    },
+    "fsd": {
+      "status": "ok",
+      "filed": 4,
+      "queries": 6,
+      "fetched": 30,
+      "considered": 16,
+      "skipped": 12,
+      "lintErrors": 0,
+      "lintWarnings": 1,
+      "skipReason": null,
+      "errorCodes": []
+    },
+    "optimus": {
+      "status": "ok",
+      "filed": 1,
+      "queries": 6,
+      "fetched": 11,
+      "considered": 8,
+      "skipped": 7,
+      "lintErrors": 0,
+      "lintWarnings": 0,
+      "skipReason": null,
+      "errorCodes": []
+    },
+    "fsdv15": {
+      "status": "ok",
+      "filed": 3,
+      "queries": 6,
+      "fetched": 12,
+      "considered": 12,
+      "skipped": 9,
+      "lintErrors": 0,
+      "lintWarnings": 0,
+      "skipReason": null,
+      "errorCodes": []
+    },
+    "productionDelivery": {
+      "status": "ok",
+      "filed": 7,
+      "queries": 6,
+      "fetched": 20,
+      "considered": 13,
+      "skipped": 6,
+      "lintErrors": 0,
+      "lintWarnings": 1,
+      "skipReason": null,
+      "errorCodes": []
+    },
+    "aiChip": {
+      "status": "empty",
+      "filed": 0,
+      "queries": 6,
+      "fetched": 12,
+      "considered": 7,
+      "skipped": 7,
+      "lintErrors": 0,
+      "lintWarnings": 0,
+      "skipReason": "No significant news found in date range",
+      "errorCodes": []
+    },
+    "battery4680": {
+      "status": "empty",
+      "filed": 0,
+      "queries": 6,
+      "fetched": 3,
+      "considered": 3,
+      "skipped": 3,
+      "lintErrors": 0,
+      "lintWarnings": 0,
+      "skipReason": "No significant 4680 news in the date range. The only in-window item is an unsourced crate sighting, and it does not change output, yield, or installed capacity.",
+      "errorCodes": []
+    },
+    "terafab": {
+      "status": "ok",
+      "filed": 1,
+      "queries": 6,
+      "fetched": 10,
+      "considered": 8,
+      "skipped": 7,
+      "lintErrors": 0,
+      "lintWarnings": 0,
+      "skipReason": null,
+      "errorCodes": []
+    },
+    "jobPostings": {
+      "status": "ok",
+      "filed": 1,
+      "queries": 6,
+      "fetched": 11,
+      "considered": 10,
+      "skipped": 9,
+      "lintErrors": 0,
+      "lintWarnings": 0,
+      "skipReason": null,
+      "errorCodes": []
+    }
+  },
+  "lint": {
+    "rawErrors": 0,
+    "rawWarnings": 2,
+    "report": "/Users/gonzalosolis/Research/research/logs/2027-01-01/lint-raw.json",
+    "curatedErrors": 0,
+    "curatedWarnings": 1,
+    "curatedReport": "/Users/gonzalosolis/Research/research/logs/2027-01-01/lint-curated.json"
+  },
+  "coverage": {
+    "status": "ok",
+    "candidates": 10,
+    "covered": 9,
+    "ignored": 0,
+    "gapCount": 1,
+    "queries": 6,
+    "gaps": [
+      {
+        "title": "Tesla reportedly canceling Cybertruck orders and raising Cyberbeast by $5,000",
+        "url": "https://www.teslaoracle.com/2027/01/01/tesla-tsla-is-reportedly-canceling-cybertruck-orders-pauses-the-production-line-hikes-cyberbeast-price-by-5k/",
+        "likelyCategory": "productionDelivery"
+      }
+    ]
+  },
+  "curator": {
+    "accepted": 25,
+    "duplicatesRemoved": 0,
+    "sentimentCorrected": 0,
+    "weakClaimsRejected": 0,
+    "totalKeyChanges": 25,
+    "lintErrors": 0,
+    "lintWarnings": 1,
+    "errorCodes": [],
+    "skipReason": null,
+    "trends": 4
+  }
+}

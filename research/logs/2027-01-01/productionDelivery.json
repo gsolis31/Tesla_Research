@@ -1,0 +1,255 @@
+{
+  "categoryKey": "productionDelivery",
+  "date": "2027-01-01",
+  "filed": 7,
+  "skipReason": null,
+  "status": "ok",
+  "searchLog": {
+    "queries": [
+      {
+        "q": "Tesla Q4 2026 deliveries production January 2027",
+        "tool": "web_search",
+        "hits": 8
+      },
+      {
+        "q": "Tesla December 2026 China CPCA wholesale sales deliveries",
+        "tool": "web_search",
+        "hits": 6
+      },
+      {
+        "q": "Tesla Europe December 2026 registrations ACEA OR KBA site:teslanorth.com OR site:teslarati.com",
+        "tool": "web_search",
+        "hits": 5
+      },
+      {
+        "q": "Tesla Semi delivery OR production December 2026 OR January 2027",
+        "tool": "web_search",
+        "hits": 5
+      },
+      {
+        "q": "Tesla Q4 2026 delivery estimate consensus December 27 2026 OR January 2027",
+        "tool": "web_search",
+        "hits": 6
+      },
+      {
+        "q": "Tesla Model Y OR Model 3 sales launch OR price OR inventory late December 2026 site:teslanorth.com OR site:teslarati.com OR site:ir.tesla.com",
+        "tool": "web_search",
+        "hits": 6
+      }
+    ],
+    "fetched": [
+      {
+        "url": "https://driveteslacanada.ca/news/tesla-q4-2026-delivery-consensus",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://www.notateslaapp.com/news/5280/tesla-q4-2026-deliveries-what-to-expect-on-jan-2",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://theevreport.com/tesla-q4-2026-delivery-consensus",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://evxl.co/2026/12/30/tesla-own-q4-consensus-481871-short-of-record-year",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://carnewschina.com/2026/12/30/tesla-china-builds-1-million-evs-in-364-days-breaking-its-annual-production-record",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://evxl.co/2026/12/31/tesla-giga-shanghai-1-million-cars-2026-exports",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://teslanorth.com/2026/12/29/tesla-model-y-norway-2026-record-year",
+        "kept": false,
+        "reason": "preliminary through Dec 28, superseded by OFV final"
+      },
+      {
+        "url": "https://teslanorth.com/2026/12/29/tesla-china-extends-seven-promos-january-2027",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://teslanorth.com/2026/12/30/giga-texas-new-teslas-packed-lots-year-end",
+        "kept": false,
+        "reason": "drone photos, no vehicle count"
+      },
+      {
+        "url": "https://teslanorth.com/2026/12/31/tesla-europe-sales-christmas-week-2026",
+        "kept": false,
+        "reason": "partial unofficial tracker; official France and Norway prints filed instead"
+      },
+      {
+        "url": "https://ir.tesla.com/press-release/delivery-consensus-fourth-quarter-2026",
+        "kept": false,
+        "reason": "IR page returned access denied; same table confirmed by three outlets"
+      },
+      {
+        "url": "https://teslanorth.com/2026/12/30/tesla-q4-2026-delivery-consensus-annual-record",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://teslanorth.com/2026/12/30/tesla-giga-shanghai-million-cars-2026",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://cnevpost.com/2026/12/30/tesla-giga-shanghai-rolls-off-1-millionth-vehicle-2026",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://teslanorth.com/2027/01/01/tesla-france-2026-record-year-registrations",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://teslanorth.com/2027/01/01/tesla-south-korea-price-increase-january-2027",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://driveteslacanada.ca/news/giga-shanghai-1-million-2026",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://electrek.co/2026/12/28/tesla-q4-2026-deliveries-483900-record",
+        "kept": false,
+        "reason": "Visible Alpha 479,600 published before the Dec 29 company consensus"
+      },
+      {
+        "url": "https://teslanorth.com/2027/01/01/tesla-norway-2026-final-registrations-toyota",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://teslanorth.com/2027/01/01/tesla-thailand-price-increase-ev-tax-2027",
+        "kept": true,
+        "reason": null
+      }
+    ],
+    "considered": [
+      {
+        "title": "Tesla's compiled Q4 consensus averages 481,871, still short of a record",
+        "url": "https://teslanorth.com/2026/12/30/tesla-q4-2026-delivery-consensus-annual-record",
+        "decision": "file",
+        "reason": "Dec 29 company-compiled consensus is new versus last week's 477,000-479,600 street cluster; Q4 print still unpublished"
+      },
+      {
+        "title": "Giga Shanghai builds its millionth 2026 car while China retail stays down",
+        "url": "https://cnevpost.com/2026/12/30/tesla-giga-shanghai-rolls-off-1-millionth-vehicle-2026",
+        "decision": "file",
+        "reason": "Dec 30 calendar-year build milestone, distinct from the Dec 7 cumulative 5 millionth car"
+      },
+      {
+        "title": "France registrations reach 70,492, a new Tesla record",
+        "url": "https://teslanorth.com/2027/01/01/tesla-france-2026-record-year-registrations",
+        "decision": "file",
+        "reason": "Jan 1 PFA/AAA full-year France print inside the window"
+      },
+      {
+        "title": "Norway final tally: Tesla still first, registrations down 10.8%",
+        "url": "https://teslanorth.com/2027/01/01/tesla-norway-2026-final-registrations-toyota",
+        "decision": "file",
+        "reason": "OFV final on Jan 1 shows a completed year-over-year decline"
+      },
+      {
+        "title": "Tesla extends China discounts and 0% financing through January",
+        "url": "https://teslanorth.com/2026/12/29/tesla-china-extends-seven-promos-january-2027",
+        "decision": "file",
+        "reason": "Year-end incentive deadline was pushed out, a demand signal ahead of the Q4 print"
+      },
+      {
+        "title": "Thailand's import tax lifts Tesla prices about 45% on January 1",
+        "url": "https://teslanorth.com/2027/01/01/tesla-thailand-price-increase-ev-tax-2027",
+        "decision": "file",
+        "reason": "Imported-EV excise rose from 10% to 35% and Tesla's order prices reset the same day"
+      },
+      {
+        "title": "Korea raises four Tesla trims as the full EV subsidy cap falls",
+        "url": "https://teslanorth.com/2027/01/01/tesla-south-korea-price-increase-january-2027",
+        "decision": "file",
+        "reason": "Jan 1 price changes plus a lower full-subsidy cap in a market that already passed 100,000 imports"
+      },
+      {
+        "title": "Tesla Model Y Outsells Its Closest Rival Nearly 3 to 1 in Norway",
+        "url": "https://teslanorth.com/2026/12/29/tesla-model-y-norway-2026-record-year",
+        "decision": "skip",
+        "reason": "preliminary through Dec 28; OFV final on Jan 1 superseded it and showed Tesla down 10.8%"
+      },
+      {
+        "title": "Tesla Sales More Than Doubled Over Christmas Week in Parts of Europe",
+        "url": "https://teslanorth.com/2026/12/31/tesla-europe-sales-christmas-week-2026",
+        "decision": "skip",
+        "reason": "Pircher sample covers about 60% of Europe, was down 53% week over week, and is not an ACEA or national final"
+      },
+      {
+        "title": "Giga Texas Is Overflowing With New Teslas Right Before the Year Ends",
+        "url": "https://teslanorth.com/2026/12/30/giga-texas-new-teslas-packed-lots-year-end",
+        "decision": "skip",
+        "reason": "one observer, no vehicle count, and Cybercab rows belong to cybercab"
+      },
+      {
+        "title": "Tesla needs 483,900 Q4 deliveries to match its 2023 record",
+        "url": "https://electrek.co/2026/12/28/tesla-q4-2026-deliveries-483900-record",
+        "decision": "skip",
+        "reason": "uses the pre-Dec 29 Visible Alpha consensus of 479,600; JPMorgan's 496,000 estimate was already filed"
+      },
+      {
+        "title": "Tesla delivered four of 50 ordered Semi trucks to IMC Logistics",
+        "url": "https://theinference.org/article/tesla-s-semi-has-paying-customers-now-and-they-are-counting-the-trucks-tesla-won-t",
+        "decision": "skip",
+        "reason": "restates the Dec 26 Washington Post account; the extra five or six December trucks were still an expectation, not a confirmed delivery"
+      },
+      {
+        "title": "Tesla China November wholesale",
+        "url": "https://cnevpost.com/2026/12/02/tesla-china-nov-2026-wholesale-sales",
+        "decision": "skip",
+        "reason": "seenUrl and outside the Dec 27-Jan 1 window; December CPCA is still blank"
+      }
+    ],
+    "metricCandidates": [
+      {
+        "series": "quarterlyData",
+        "count": 481871,
+        "decision": "reject",
+        "reason": "company-compiled analyst average for Q4 2026, not the official production or delivery print"
+      },
+      {
+        "series": "quarterlyData",
+        "count": 484831,
+        "decision": "reject",
+        "reason": "median analyst estimate, not a reported delivery total"
+      },
+      {
+        "series": "quarterlyData",
+        "count": 1000000,
+        "decision": "reject",
+        "reason": "Shanghai calendar-year builds, not global quarterly production"
+      },
+      {
+        "series": "quarterlyData",
+        "count": 70492,
+        "decision": "reject",
+        "reason": "France full-year registrations, not the global quarterly series"
+      },
+      {
+        "series": "quarterlyData",
+        "count": 30572,
+        "decision": "reject",
+        "reason": "Norway full-year registrations, not the global quarterly series"
+      }
+    ]
+  }
+}

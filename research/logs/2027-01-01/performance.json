@@ -1,0 +1,564 @@
+{
+  "schemaVersion": 1,
+  "date": "2027-01-01",
+  "runId": "r20270101T224519-a72c80",
+  "generatedAt": "2027-01-01T22:58:01.206Z",
+  "partial": true,
+  "failures": [
+    {
+      "stage": "coverageScout",
+      "status": "incomplete",
+      "exitCode": null,
+      "blocking": false
+    }
+  ],
+  "stages": {
+    "configGeneration": {
+      "status": "ok",
+      "durationSeconds": 0.112,
+      "startedAt": "2027-01-01T22:45:19.021Z",
+      "finishedAt": "2027-01-01T22:45:19.134Z",
+      "source": "event",
+      "attempts": [
+        {
+          "startedAt": "2027-01-01T22:45:19.021Z",
+          "finishedAt": "2027-01-01T22:45:19.134Z",
+          "durationSeconds": 0.112,
+          "status": "ok",
+          "source": "event",
+          "mode": "--all"
+        }
+      ],
+      "quality": "measured"
+    },
+    "research": {
+      "status": "ok",
+      "durationSeconds": 393.023,
+      "startedAt": "2027-01-01T22:45:23.616Z",
+      "finishedAt": "2027-01-01T22:51:56.639Z",
+      "source": "event",
+      "attempts": [
+        {
+          "startedAt": "2027-01-01T22:45:23.616Z",
+          "finishedAt": "2027-01-01T22:51:56.639Z",
+          "durationSeconds": 393.023,
+          "status": "ok",
+          "source": "event"
+        }
+      ],
+      "quality": "measured"
+    },
+    "coverageScout": {
+      "status": "incomplete",
+      "durationSeconds": 210.844,
+      "startedAt": "2027-01-01T22:45:23.969Z",
+      "finishedAt": "2027-01-01T22:48:54.813Z",
+      "source": "output_mtime",
+      "attempts": [
+        {
+          "startedAt": "2027-01-01T22:45:23.969Z",
+          "finishedAt": null,
+          "durationSeconds": null,
+          "status": "incomplete",
+          "source": "event"
+        }
+      ],
+      "quality": "measured",
+      "note": "Scout completion is the time coverage.json was written. The research-wave end mark is the parallel wall clock, not the scout's finish."
+    },
+    "rawLint": {
+      "status": "ok",
+      "durationSeconds": 0.117,
+      "startedAt": "2027-01-01T22:51:57.074Z",
+      "finishedAt": "2027-01-01T22:51:57.193Z",
+      "source": "event",
+      "attempts": [
+        {
+          "startedAt": "2027-01-01T22:51:57.074Z",
+          "finishedAt": "2027-01-01T22:51:57.193Z",
+          "durationSeconds": 0.117,
+          "status": "ok",
+          "source": "event",
+          "exitCode": 0
+        }
+      ],
+      "quality": "measured",
+      "exitCode": 0
+    },
+    "curatorPreparation": {
+      "status": "ok",
+      "durationSeconds": 0.185,
+      "startedAt": "2027-01-01T22:52:00.216Z",
+      "finishedAt": "2027-01-01T22:52:00.404Z",
+      "source": "event",
+      "attempts": [
+        {
+          "startedAt": "2027-01-01T22:52:00.216Z",
+          "finishedAt": "2027-01-01T22:52:00.404Z",
+          "durationSeconds": 0.185,
+          "status": "ok",
+          "source": "event",
+          "cacheHits": 2,
+          "draftKeyChanges": 25,
+          "mustFix": 0,
+          "duplicatesRemoved": 0
+        }
+      ],
+      "quality": "measured"
+    },
+    "curatorExecution": {
+      "status": "ok",
+      "durationSeconds": 328.33,
+      "startedAt": "2027-01-01T22:52:00.834Z",
+      "finishedAt": "2027-01-01T22:57:29.164Z",
+      "source": "event",
+      "attempts": [
+        {
+          "startedAt": "2027-01-01T22:52:00.834Z",
+          "finishedAt": "2027-01-01T22:57:29.164Z",
+          "durationSeconds": 328.33,
+          "status": "ok",
+          "source": "event"
+        }
+      ],
+      "quality": "measured"
+    },
+    "curatedLint": {
+      "status": "ok",
+      "durationSeconds": 0.045,
+      "startedAt": "2027-01-01T22:57:36.698Z",
+      "finishedAt": "2027-01-01T22:57:36.744Z",
+      "source": "event",
+      "attempts": [
+        {
+          "startedAt": "2027-01-01T22:57:36.698Z",
+          "finishedAt": "2027-01-01T22:57:36.744Z",
+          "durationSeconds": 0.045,
+          "status": "ok",
+          "source": "event",
+          "exitCode": 0
+        }
+      ],
+      "quality": "measured",
+      "exitCode": 0
+    },
+    "merge": {
+      "status": "ok",
+      "durationSeconds": 0.283,
+      "startedAt": "2027-01-01T22:57:36.771Z",
+      "finishedAt": "2027-01-01T22:57:37.041Z",
+      "source": "event",
+      "attempts": [
+        {
+          "startedAt": "2027-01-01T22:57:36.771Z",
+          "finishedAt": "2027-01-01T22:57:37.041Z",
+          "durationSeconds": 0.283,
+          "status": "ok",
+          "source": "event",
+          "exitCode": 0
+        }
+      ],
+      "quality": "measured",
+      "exitCode": 0
+    },
+    "urlCache": {
+      "status": "ok",
+      "durationSeconds": 0.921,
+      "startedAt": "2027-01-01T22:57:37.043Z",
+      "finishedAt": "2027-01-01T22:57:37.965Z",
+      "source": "event",
+      "attempts": [
+        {
+          "startedAt": "2027-01-01T22:57:37.043Z",
+          "finishedAt": "2027-01-01T22:57:37.965Z",
+          "durationSeconds": 0.921,
+          "status": "ok",
+          "source": "event",
+          "exitCode": 0
+        }
+      ],
+      "quality": "measured",
+      "exitCode": 0
+    },
+    "archive": {
+      "status": "ok",
+      "durationSeconds": 0.282,
+      "startedAt": "2027-01-01T22:57:37.969Z",
+      "finishedAt": "2027-01-01T22:57:38.250Z",
+      "source": "event",
+      "attempts": [
+        {
+          "startedAt": "2027-01-01T22:57:37.969Z",
+          "finishedAt": "2027-01-01T22:57:38.250Z",
+          "durationSeconds": 0.282,
+          "status": "ok",
+          "source": "event",
+          "exitCode": 0
+        }
+      ],
+      "quality": "measured",
+      "exitCode": 0
+    },
+    "pythonValidate": {
+      "status": "ok",
+      "durationSeconds": 0.155,
+      "startedAt": "2027-01-01T22:57:38.252Z",
+      "finishedAt": "2027-01-01T22:57:38.408Z",
+      "source": "event",
+      "attempts": [
+        {
+          "startedAt": "2027-01-01T22:57:38.252Z",
+          "finishedAt": "2027-01-01T22:57:38.408Z",
+          "durationSeconds": 0.155,
+          "status": "ok",
+          "source": "event",
+          "exitCode": 0
+        }
+      ],
+      "quality": "measured",
+      "exitCode": 0
+    },
+    "zodValidate": {
+      "status": "ok",
+      "durationSeconds": 4.893,
+      "startedAt": "2027-01-01T22:57:38.409Z",
+      "finishedAt": "2027-01-01T22:57:43.304Z",
+      "source": "event",
+      "attempts": [
+        {
+          "startedAt": "2027-01-01T22:57:38.409Z",
+          "finishedAt": "2027-01-01T22:57:43.304Z",
+          "durationSeconds": 4.893,
+          "status": "ok",
+          "source": "event",
+          "exitCode": 0
+        }
+      ],
+      "quality": "measured",
+      "exitCode": 0
+    },
+    "build": {
+      "status": "ok",
+      "durationSeconds": 17.874,
+      "startedAt": "2027-01-01T22:57:43.305Z",
+      "finishedAt": "2027-01-01T22:58:01.181Z",
+      "source": "event",
+      "attempts": [
+        {
+          "startedAt": "2027-01-01T22:57:43.305Z",
+          "finishedAt": "2027-01-01T22:58:01.181Z",
+          "durationSeconds": 17.874,
+          "status": "ok",
+          "source": "event",
+          "exitCode": 0
+        }
+      ],
+      "quality": "measured",
+      "exitCode": 0
+    },
+    "validation": {
+      "status": "ok",
+      "durationSeconds": 5.048,
+      "startedAt": "2027-01-01T22:57:38.252Z",
+      "finishedAt": "2027-01-01T22:57:43.304Z",
+      "source": "event",
+      "attempts": [],
+      "parts": {
+        "pythonValidate": {
+          "status": "ok",
+          "durationSeconds": 0.155,
+          "startedAt": "2027-01-01T22:57:38.252Z",
+          "finishedAt": "2027-01-01T22:57:38.408Z",
+          "source": "event",
+          "attempts": [
+            {
+              "startedAt": "2027-01-01T22:57:38.252Z",
+              "finishedAt": "2027-01-01T22:57:38.408Z",
+              "durationSeconds": 0.155,
+              "status": "ok",
+              "source": "event",
+              "exitCode": 0
+            }
+          ],
+          "quality": "measured",
+          "exitCode": 0
+        },
+        "zodValidate": {
+          "status": "ok",
+          "durationSeconds": 4.893,
+          "startedAt": "2027-01-01T22:57:38.409Z",
+          "finishedAt": "2027-01-01T22:57:43.304Z",
+          "source": "event",
+          "attempts": [
+            {
+              "startedAt": "2027-01-01T22:57:38.409Z",
+              "finishedAt": "2027-01-01T22:57:43.304Z",
+              "durationSeconds": 4.893,
+              "status": "ok",
+              "source": "event",
+              "exitCode": 0
+            }
+          ],
+          "quality": "measured",
+          "exitCode": 0
+        }
+      },
+      "exitCode": 0
+    }
+  },
+  "researchWave": {
+    "elapsedSeconds": 393.023,
+    "elapsedSource": "event",
+    "quality": "measured",
+    "cumulativeSeconds": 2073.646,
+    "cumulativeComplete": true,
+    "slowest": {
+      "category": "productionDelivery",
+      "durationSeconds": 377.696
+    },
+    "fastest": {
+      "category": "battery4680",
+      "durationSeconds": 95.052
+    },
+    "waitingSeconds": 15.327,
+    "spreadSeconds": 282.644
+  },
+  "researchers": {
+    "cybercab": {
+      "status": "ok",
+      "durationSeconds": 300.418,
+      "startedAt": "2027-01-01T22:45:23.616Z",
+      "finishedAt": "2027-01-01T22:50:24.033Z",
+      "source": "shared_start_mtime",
+      "quality": "estimated",
+      "searches": 6,
+      "urlsFetched": 27,
+      "urlsDiscovered": 54,
+      "previouslySeenUrls": 0,
+      "filed": 8,
+      "tokens": null,
+      "estimatedCost": null
+    },
+    "fsd": {
+      "status": "ok",
+      "durationSeconds": 349.889,
+      "startedAt": "2027-01-01T22:45:23.616Z",
+      "finishedAt": "2027-01-01T22:51:13.505Z",
+      "source": "shared_start_mtime",
+      "quality": "estimated",
+      "searches": 6,
+      "urlsFetched": 30,
+      "urlsDiscovered": 39,
+      "previouslySeenUrls": 0,
+      "filed": 4,
+      "tokens": null,
+      "estimatedCost": null
+    },
+    "optimus": {
+      "status": "ok",
+      "durationSeconds": 160.871,
+      "startedAt": "2027-01-01T22:45:23.616Z",
+      "finishedAt": "2027-01-01T22:48:04.487Z",
+      "source": "shared_start_mtime",
+      "quality": "estimated",
+      "searches": 6,
+      "urlsFetched": 11,
+      "urlsDiscovered": 45,
+      "previouslySeenUrls": 0,
+      "filed": 1,
+      "tokens": null,
+      "estimatedCost": null
+    },
+    "fsdv15": {
+      "status": "ok",
+      "durationSeconds": 236.564,
+      "startedAt": "2027-01-01T22:45:23.616Z",
+      "finishedAt": "2027-01-01T22:49:20.180Z",
+      "source": "shared_start_mtime",
+      "quality": "estimated",
+      "searches": 6,
+      "urlsFetched": 12,
+      "urlsDiscovered": 50,
+      "previouslySeenUrls": 0,
+      "filed": 3,
+      "tokens": null,
+      "estimatedCost": null
+    },
+    "productionDelivery": {
+      "status": "ok",
+      "durationSeconds": 377.696,
+      "startedAt": "2027-01-01T22:45:23.616Z",
+      "finishedAt": "2027-01-01T22:51:41.311Z",
+      "source": "shared_start_mtime",
+      "quality": "estimated",
+      "searches": 6,
+      "urlsFetched": 20,
+      "urlsDiscovered": 36,
+      "previouslySeenUrls": 0,
+      "filed": 7,
+      "tokens": null,
+      "estimatedCost": null
+    },
+    "aiChip": {
+      "status": "empty",
+      "durationSeconds": 166.572,
+      "startedAt": "2027-01-01T22:45:23.616Z",
+      "finishedAt": "2027-01-01T22:48:10.187Z",
+      "source": "shared_start_mtime",
+      "quality": "estimated",
+      "searches": 6,
+      "urlsFetched": 12,
+      "urlsDiscovered": 50,
+      "previouslySeenUrls": 0,
+      "filed": 0,
+      "tokens": null,
+      "estimatedCost": null
+    },
+    "battery4680": {
+      "status": "empty",
+      "durationSeconds": 95.052,
+      "startedAt": "2027-01-01T22:45:23.616Z",
+      "finishedAt": "2027-01-01T22:46:58.668Z",
+      "source": "shared_start_mtime",
+      "quality": "estimated",
+      "searches": 6,
+      "urlsFetched": 3,
+      "urlsDiscovered": 42,
+      "previouslySeenUrls": 1,
+      "filed": 0,
+      "tokens": null,
+      "estimatedCost": null
+    },
+    "terafab": {
+      "status": "ok",
+      "durationSeconds": 176.905,
+      "startedAt": "2027-01-01T22:45:23.616Z",
+      "finishedAt": "2027-01-01T22:48:20.520Z",
+      "source": "shared_start_mtime",
+      "quality": "estimated",
+      "searches": 6,
+      "urlsFetched": 10,
+      "urlsDiscovered": 50,
+      "previouslySeenUrls": 0,
+      "filed": 1,
+      "tokens": null,
+      "estimatedCost": null
+    },
+    "jobPostings": {
+      "status": "ok",
+      "durationSeconds": 209.679,
+      "startedAt": "2027-01-01T22:45:23.616Z",
+      "finishedAt": "2027-01-01T22:48:53.295Z",
+      "source": "shared_start_mtime",
+      "quality": "estimated",
+      "searches": 6,
+      "urlsFetched": 11,
+      "urlsDiscovered": 51,
+      "previouslySeenUrls": 1,
+      "filed": 1,
+      "tokens": null,
+      "estimatedCost": null
+    }
+  },
+  "activity": {
+    "searches": {
+      "researchers": 54,
+      "scout": 6,
+      "total": 60,
+      "byResearcher": {
+        "cybercab": 6,
+        "fsd": 6,
+        "optimus": 6,
+        "fsdv15": 6,
+        "productionDelivery": 6,
+        "aiChip": 6,
+        "battery4680": 6,
+        "terafab": 6,
+        "jobPostings": 6
+      }
+    },
+    "urls": {
+      "fetched": 136,
+      "discovered": 471
+    },
+    "cache": {
+      "previouslySeenUrls": 2,
+      "actualCacheHits": null,
+      "skippedFetches": null,
+      "avoidedRequests": null,
+      "curatorPreviouslySeen": 2
+    },
+    "findings": {
+      "submitted": 25,
+      "accepted": 25,
+      "rejected": 0,
+      "duplicated": 0,
+      "modified": 0,
+      "modifiedMeans": "sentimentCorrected"
+    },
+    "validation": {
+      "rawErrors": 0,
+      "rawWarnings": 2,
+      "curatedErrors": 0,
+      "curatedWarnings": 1,
+      "retries": 0
+    },
+    "tokens": null,
+    "estimatedCost": null
+  },
+  "totals": {
+    "startedAt": "2027-01-01T22:45:19.021Z",
+    "finishedAt": "2027-01-01T22:58:01.181Z",
+    "elapsedSeconds": 762.16,
+    "elapsedComplete": true,
+    "observedElapsedSeconds": 762.16,
+    "accountedSeconds": 746.22,
+    "accountedComplete": true,
+    "accountedMissing": [],
+    "cumulativeAgentSeconds": 2612.82,
+    "slowestStage": {
+      "stage": "research",
+      "label": "Research wave",
+      "durationSeconds": 393.023
+    },
+    "parallelNote": null
+  },
+  "comparable": true,
+  "comparableReason": null,
+  "sameDateRuns": [
+    {
+      "runId": "r20270101T224519-a72c80",
+      "elapsedSeconds": 762.16,
+      "elapsedComplete": true,
+      "comparable": true,
+      "comparableReason": null,
+      "partial": true
+    }
+  ],
+  "comparison": {
+    "previous": null,
+    "rollingFour": null,
+    "note": "No earlier complete run with a successful dashboard build.",
+    "baseline": "complete successful builds"
+  },
+  "notes": [
+    "Individual researcher durations are estimates. Each one starts at the shared research start mark and ends when that category's raw findings file was written.",
+    "The coverage scout duration ends when coverage.json was written. It is not the length of the research wave.",
+    "Token consumption and estimated cost are unavailable because the research logs do not record them.",
+    "Previously seen URLs were still fetched. Actual cache hits, skipped fetches, and avoided requests are unavailable because the logs do not record them.",
+    "Search counts and finding totals come from the current research logs. A later run on this date replaces those logs.",
+    "Wall clock runs from configuration start to a successful dashboard build. Cumulative agent time adds each researcher, the scout, and the curator. The nine researchers run together, so their sum is the agent time and the research wave row is the elapsed time."
+  ],
+  "instrumentation": {
+    "eventCount": 25,
+    "skippedEvents": 0,
+    "reportSeconds": 0.04
+  },
+  "unavailable": [
+    "tokens",
+    "estimatedCost",
+    "cache.actualCacheHits",
+    "cache.skippedFetches",
+    "cache.avoidedRequests"
+  ]
+}

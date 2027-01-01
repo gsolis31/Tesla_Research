@@ -1,0 +1,198 @@
+{
+  "categoryKey": "jobPostings",
+  "date": "2027-01-01",
+  "filed": 1,
+  "skipReason": null,
+  "status": "ok",
+  "searchLog": {
+    "queries": [
+      {
+        "q": "Tesla LinkedIn job postings AltIndex December 2026 January 2027",
+        "tool": "web_search",
+        "hits": 8
+      },
+      {
+        "q": "Tesla Optimus hiring robot training listings December 2026 site:robottraining.jobs",
+        "tool": "web_search",
+        "hits": 5
+      },
+      {
+        "q": "Tesla hiring Optimus AI robotics job postings December 28 2026 OR December 29 OR December 30 OR December 31 OR January 1 2027",
+        "tool": "web_search",
+        "hits": 8
+      },
+      {
+        "q": "Tesla Optimus hiring data robot training listings count December 30 2026 OR January 2027 site:robottraining.jobs",
+        "tool": "web_search",
+        "hits": 10
+      },
+      {
+        "q": "Tesla job postings \"7,264\" OR \"7285\" OR \"8413\" OR \"8,413\" OR \"8,408\" hiring December 2026 OR January 2027",
+        "tool": "web_search",
+        "hits": 10
+      },
+      {
+        "q": "Tesla hiring OR \"job posting\" OR careers Optimus OR robotaxi site:teslarati.com OR site:teslanorth.com OR site:teslaoracle.com December 2026",
+        "tool": "web_search",
+        "hits": 10
+      }
+    ],
+    "fetched": [
+      {
+        "url": "https://altindex.com/ticker/tsla/job-posts",
+        "kept": false,
+        "reason": "seenUrl; live count 7,264 is +3 vs 7,261 on 27 Dec, not a new print"
+      },
+      {
+        "url": "https://altindex.com/earnings-calendar/tsla",
+        "kept": false,
+        "reason": "Updated 1 Jan 2027 with the same 7,264 LinkedIn job-postings reading"
+      },
+      {
+        "url": "https://data.stapply.ai/sources/tesla",
+        "kept": false,
+        "reason": "Careers-site snapshot 8,413 on 1 Jan vs 8,408 cited for 26 Dec; +5 and a different series"
+      },
+      {
+        "url": "https://robottraining.jobs/research/tesla-optimus-hiring-data",
+        "kept": true,
+        "reason": null
+      },
+      {
+        "url": "https://www.foundrole.com/companies/tesla",
+        "kept": false,
+        "reason": "Third methodology (9,416 open on 1 Jan), topped by technician and sales roles, not the LinkedIn series"
+      },
+      {
+        "url": "https://www.jobzmall.com/news/tesla-adds-20-job-listings-across-key-markets",
+        "kept": false,
+        "reason": "20 mixed listings including service and sales; 8,368 open-role widget is unchanged from older posts"
+      },
+      {
+        "url": "https://jobdataapi.com/hiring/tesla/",
+        "kept": false,
+        "reason": "626 open and 0 new for every week since a single 19 Oct dump; crawler gap, not a hiring freeze"
+      },
+      {
+        "url": "https://jobs.hardwarefyi.com/companies/tesla",
+        "kept": false,
+        "reason": "Hardware subset capped at 100+; newest batch dated 21 Dec, before the window"
+      },
+      {
+        "url": "https://divulgavagas.com.br/us-openings/tesla-robotics-manufacturing-engineer-rotor-optimus-381135",
+        "kept": false,
+        "reason": "Single Optimus rotor role; same title already on the hardware board, not a count change"
+      },
+      {
+        "url": "https://ml-jobs.com/usa/tesla/",
+        "kept": false,
+        "reason": "53 US ML openings updated 31 Dec with no prior baseline, so no delta"
+      },
+      {
+        "url": "https://www.teslarati.com/tesla-optimus-gen-3-autonomous/",
+        "kept": false,
+        "reason": "Optimus Gen 3 demo; join-us line has no posting count and the product story is optimus"
+      }
+    ],
+    "considered": [
+      {
+        "title": "Robot-training listings at 181 on Dec 31, up from 177 but under the Dec 6 peak",
+        "url": "https://robottraining.jobs/research/tesla-optimus-hiring-data",
+        "decision": "file",
+        "reason": "Same board as the 25 Dec print of 177; 31 Dec snapshot is 181, with a dated December net decline from 207"
+      },
+      {
+        "title": "AltIndex LinkedIn postings at 7,264 on 1 Jan",
+        "url": "https://altindex.com/ticker/tsla/job-posts",
+        "decision": "skip",
+        "reason": "seenUrl; +3 versus 7,261 on 27 Dec is inside the live-counter noise already refused as a day-over-day"
+      },
+      {
+        "title": "Stapply careers-site dataset at 8,413 jobs",
+        "url": "https://data.stapply.ai/sources/tesla",
+        "decision": "skip",
+        "reason": "+5 versus the 8,408 careers-site figure cited for 26 Dec; not the LinkedIn series"
+      },
+      {
+        "title": "Foundrole: 5,663 US openings and slower 28-day adds",
+        "url": "https://www.foundrole.com/companies/tesla",
+        "decision": "skip",
+        "reason": "Different census (9,416 all-country) led by automotive technician and sales roles"
+      },
+      {
+        "title": "Tesla Adds 20 Job Listings Across Key Markets",
+        "url": "https://www.jobzmall.com/news/tesla-adds-20-job-listings-across-key-markets",
+        "decision": "skip",
+        "reason": "Small mixed batch that includes service, sales, and delivery; open-role total is a stale 8,368 widget"
+      },
+      {
+        "title": "jobdata API: 626 open posts and 0 new in 30 days",
+        "url": "https://jobdataapi.com/hiring/tesla/",
+        "decision": "skip",
+        "reason": "Weekly series is a one-time 19 Oct ingest then zeros, contradicted by other boards"
+      },
+      {
+        "title": "Hardware FYI 100+ Tesla hardware roles as of 1 Jan",
+        "url": "https://jobs.hardwarefyi.com/companies/tesla",
+        "decision": "skip",
+        "reason": "Partial board; last posted batch is 21 Dec, outside the window"
+      },
+      {
+        "title": "Robotics Manufacturing Engineer, Rotor, Optimus posted Dec 29",
+        "url": "https://divulgavagas.com.br/us-openings/tesla-robotics-manufacturing-engineer-rotor-optimus-381135",
+        "decision": "skip",
+        "reason": "One listing, not a hiring-count change"
+      },
+      {
+        "title": "ML Jobs at Tesla in the USA: 53 openings",
+        "url": "https://ml-jobs.com/usa/tesla/",
+        "decision": "skip",
+        "reason": "Stock of existing US ML reqs updated 31 Dec; no comparison count"
+      },
+      {
+        "title": "Tesla flexes Optimus Gen 3 autonomy with soccer demo",
+        "url": "https://www.teslarati.com/tesla-optimus-gen-3-autonomous/",
+        "decision": "skip",
+        "reason": "Product demo owned by optimus; hiring line has no job count"
+      }
+    ],
+    "metricCandidates": [
+      {
+        "series": "jobPostings",
+        "count": 7264,
+        "decision": "reject",
+        "reason": "AltIndex LinkedIn count 7,264 on the 2027-01-01 earnings page versus 7,261 on 2026-12-27 (+3). Same tracker, no confirmed day-over-day, inside prior noise. Engineering still 7%; autonomy/robotaxi six-month share 7% versus 6% is not a ramp."
+      },
+      {
+        "series": "robotTrainingListings",
+        "count": 181,
+        "decision": "reject",
+        "reason": "RobotTraining.jobs board census, not the LinkedIn jobPostings series. Filed as a keyChange only so it does not append onto the LinkedIn metric."
+      },
+      {
+        "series": "careersSite",
+        "count": 8413,
+        "decision": "reject",
+        "reason": "Stapply careers-site total 8,413 updated 2027-01-01 versus 8,408 cited for 26 Dec (+5). Different series from LinkedIn, and the prior 8,408 source is not confirmed as Stapply."
+      },
+      {
+        "series": "foundroleOpen",
+        "count": 9416,
+        "decision": "reject",
+        "reason": "Foundrole all-country total on 2027-01-01 (5,663 US + 3,753 other). Third methodology, led by technician and sales roles, not the tracked LinkedIn series."
+      },
+      {
+        "series": "jobdataapiOpen",
+        "count": 626,
+        "decision": "reject",
+        "reason": "90-day career-site subset dated 2027-01-01. Zero new posts every week after 19 Oct conflicts with other boards, so it is not a freeze."
+      },
+      {
+        "series": "mlJobsUsa",
+        "count": 53,
+        "decision": "reject",
+        "reason": "ml-jobs.com US list updated 31 Dec 2026. No prior count, so it is not a change in the tracked series."
+      }
+    ]
+  }
+}
